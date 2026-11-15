@@ -1826,5 +1826,545 @@
   {
     "thai": "อยากเรียนรู้เพิ่มเติม",
     "eng": "I want to learn more"
+  },
+  {
+    "thai": "มีอะไรบ้าง",
+    "eng": "What is there? What do you have?"
+  },
+  {
+    "thai": "ใครมาบ้าง",
+    "eng": "Who came?"
+  },
+  {
+    "thai": "ไปเที่ยวที่ไหนมาบ้าง",
+    "eng": "Where have you been travelling?"
+  },
+  {
+    "thai": "เป็นยังไงบ้าง",
+    "eng": "How is it going?"
+  },
+  {
+    "thai": "บางคนชอบ บางคนก็ไม่ชอบ",
+    "eng": "Some people like it, some don't."
+  },
+  {
+    "thai": "รถยนต์บางคัน",
+    "eng": "Some cars."
+  },
+  {
+    "thai": "บางวันก็ฝนตก บางวันก็แดดออก",
+    "eng": "Some days it rains, some days it's sunny."
+  },
+  {
+    "thai": "ฝนตกบ้าง แดดออกบ้าง",
+    "eng": "Some rain, some sun."
+  },
+  {
+    "thai": "รถยนต์สามคัน",
+    "eng": "Three cars."
+  },
+  {
+    "thai": "ผมลืมร่มไว้ในรถคันนั้น",
+    "eng": "I left my umbrella in that car."
+  },
+  {
+    "thai": "ผมก็ชอบ",
+    "eng": "I like it too."
+  },
+  {
+    "thai": "เขาก็ไปเหมือนกัน",
+    "eng": "He's going as well."
+  },
+  {
+    "thai": "อันนี้ก็อร่อย",
+    "eng": "This one is tasty too."
+  },
+  {
+    "thai": "กินข้าวแล้วก็ไปทำงาน",
+    "eng": "Eat, then go to work."
+  },
+  {
+    "thai": "อยากซื้อเสื้อผ้าใหม่",
+    "eng": "I want to buy new clothes."
+  },
+  {
+    "thai": "ซื้ออันนี้มาจากไหน",
+    "eng": "Where did you buy this?"
+  },
+  {
+    "thai": "ซื้อของที่ซูเปอร์มาร์เก็ต",
+    "eng": "Shopping at the supermarket."
+  },
+  {
+    "thai": "ร้านนี้ขายอะไร",
+    "eng": "What does this shop sell?"
+  },
+  {
+    "thai": "ขายหมดแล้ววันนี้",
+    "eng": "Sold out for today."
+  },
+  {
+    "thai": "กำลังรอรถตู้ไปพัทยาอยู่",
+    "eng": "Waiting for the minivan to Pattaya."
+  },
+  {
+    "thai": "คุยกันสนุกมาก",
+    "eng": "We had a fun chat."
+  },
+  {
+    "thai": "อยากคุยด้วยหน่อย",
+    "eng": "I'd like to talk with you a bit."
+  },
+  {
+    "thai": "ชีวิตในกรุงเทพฯ",
+    "eng": "Life in Bangkok."
+  },
+  {
+    "thai": "ขอถามอะไรหน่อยได้ไหม",
+    "eng": "Can I ask you something?"
+  },
+  {
+    "thai": "ถามทางหน่อยครับ",
+    "eng": "Can I ask the way?"
+  },
+  {
+    "thai": "เขายังไม่ได้ตอบข้อความ",
+    "eng": "He hasn't replied to the message yet."
+  },
+  {
+    "thai": "ตอบคำถามนี้ไม่ได้",
+    "eng": "I can't answer this question."
+  },
+  {
+    "thai": "ช่วยตอบหน่อยครับ",
+    "eng": "Please answer."
+  },
+  {
+    "thai": "เดินไปทำงานทุกวัน",
+    "eng": "I walk to work every day."
+  },
+  {
+    "thai": "เดินเล่นในสวน",
+    "eng": "Strolling in the park."
+  },
+  {
+    "thai": "จะเดินกลับบ้านคนเดียวเหรอ",
+    "eng": "Are you walking home alone?"
+  },
+  {
+    "thai": "เธอเดินลงไปรอข้างล่างก่อนนะ",
+    "eng": "Go down and wait downstairs first."
+  },
+  {
+    "thai": "วันอาทิตย์คุณชอบไปเดินตลาดนัดไหม",
+    "eng": "Do you like going to the flea market on Sundays?"
+  },
+  {
+    "thai": "อากาศร้อนแบบนี้ คุณไปเดินห้างดีกว่า",
+    "eng": "In heat like this, better go walk around the mall."
+  },
+  {
+    "thai": "อร่อยขนาดนี้เลยเหรอ",
+    "eng": "Is it really this tasty?"
+  },
+  {
+    "thai": "ไม่ยากขนาดนั้นหรอก",
+    "eng": "It's not that hard."
+  },
+  {
+    "thai": "ทำไมแพงขนาดนี้",
+    "eng": "Why is it so expensive?"
+  },
+  {
+    "thai": "เหนื่อยขนาดนั้นเลยเหรอ",
+    "eng": "Are you that tired?"
+  },
+  {
+    "thai": "ขับรถเป็นไหม",
+    "eng": "Can you drive?"
+  },
+  {
+    "thai": "อย่าขับเร็วเกินไป",
+    "eng": "Don't drive too fast."
+  },
+  {
+    "thai": "กำลังขับรถอยู่",
+    "eng": "I'm driving right now."
+  },
+  {
+    "thai": "นั่งตรงนี้ได้ไหม",
+    "eng": "Can I sit here?"
+  },
+  {
+    "thai": "นั่งแท็กซี่ไปสนามบิน",
+    "eng": "Take a taxi to the airport."
+  },
+  {
+    "thai": "นั่งรถไฟฟ้า",
+    "eng": "Take the skytrain."
+  },
+  {
+    "thai": "นั่งรถเมล์",
+    "eng": "Take the bus."
+  },
+  {
+    "thai": "นั่งทำงาน",
+    "eng": "Sit working."
+  },
+  {
+    "thai": "นั่งคุยกัน",
+    "eng": "Sit and chat."
+  },
+  {
+    "thai": "นั่งรอ",
+    "eng": "Sit and wait."
+  },
+  {
+    "thai": "นั่งดูทีวี",
+    "eng": "Sit watching TV."
+  },
+  {
+    "thai": "ช่วยสอนภาษาไทยหน่อย",
+    "eng": "Please teach me Thai."
+  },
+  {
+    "thai": "เล่นเกมออนไลน์",
+    "eng": "Play online games."
+  },
+  {
+    "thai": "ไปเที่ยวเล่นกันไหม",
+    "eng": "Shall we go out for fun?"
+  },
+  {
+    "thai": "เล่นกีตาร์เป็นไหม",
+    "eng": "Can you play guitar?"
+  },
+  {
+    "thai": "ช่วยเปิดประตูหน่อย",
+    "eng": "Please open the door."
+  },
+  {
+    "thai": "เปิดแอร์ได้ไหม",
+    "eng": "Can you turn on the AC?"
+  },
+  {
+    "thai": "ร้านเปิดกี่โมง",
+    "eng": "What time does the shop open?"
+  },
+  {
+    "thai": "อย่าลืมปิดไฟ",
+    "eng": "Don't forget to turn off the light."
+  },
+  {
+    "thai": "ปิดประตูด้วยครับ",
+    "eng": "Close the door, please."
+  },
+  {
+    "thai": "ร้านปิดวันอาทิตย์",
+    "eng": "The shop is closed on Sunday."
+  },
+  {
+    "thai": "ช่วยเปลี่ยนช่องทีวีหน่อยได้ไหม",
+    "eng": "Can you change the TV channel?"
+  },
+  {
+    "thai": "ยางรถแบน เราต้องเปลี่ยนยาง",
+    "eng": "The tyre is flat, we have to change it."
+  },
+  {
+    "thai": "อากาศวันนี้เปลี่ยนบ่อยมาก",
+    "eng": "The weather changes a lot today."
+  },
+  {
+    "thai": "เรามาถึงสุรินทร์เมื่อวานนี้",
+    "eng": "We arrived in Surin yesterday."
+  },
+  {
+    "thai": "อยู่ที่สุรินทร์",
+    "eng": "I'm in Surin."
+  },
+  {
+    "thai": "ทุกคนที่นี่พูดภาษาไทยได้",
+    "eng": "Everyone here can speak Thai."
+  },
+  {
+    "thai": "พ่อแม่ของแฟนพูดภาษาไทยได้",
+    "eng": "My partner's parents can speak Thai."
+  },
+  {
+    "thai": "เราจะพักอยู่ที่นี่สองวัน",
+    "eng": "We'll stay here two days."
+  },
+  {
+    "thai": "ผมชอบสุรินทร์มากกว่ากรุงเทพฯ",
+    "eng": "I like Surin more than Bangkok."
+  },
+  {
+    "thai": "พ่อแม่ของแฟนมีบ้าน",
+    "eng": "My partner's parents have a house."
+  },
+  {
+    "thai": "บางครั้งก็กินข้าวคนเดียว",
+    "eng": "Sometimes I eat alone."
+  },
+  {
+    "thai": "บางครั้งผมก็ตื่นสาย",
+    "eng": "Sometimes I wake up late."
+  },
+  {
+    "thai": "บางครั้งก็อยากอยู่บ้านเฉยๆ",
+    "eng": "Sometimes I just want to stay home."
+  },
+  {
+    "thai": "หนังเรื่องนี้เป็นยังไงบ้าง",
+    "eng": "How is this movie?"
+  },
+  {
+    "thai": "ใส่น้ำตาลนิดเดียว",
+    "eng": "Just a little sugar."
+  },
+  {
+    "thai": "รอนิดเดียว",
+    "eng": "Wait just a bit."
+  },
+  {
+    "thai": "ไม่ใส่ผักชี",
+    "eng": "No coriander."
+  },
+  {
+    "thai": "กาแฟไม่ใส่น้ำตาล",
+    "eng": "Coffee without sugar."
+  },
+  {
+    "thai": "ไม่ใส่ผงชูรส",
+    "eng": "No MSG."
+  },
+  {
+    "thai": "ใส่พริกสองเม็ดพอ",
+    "eng": "Two chilies is enough."
+  },
+  {
+    "thai": "ใส่น้ำแข็งเยอะๆ",
+    "eng": "Lots of ice."
+  },
+  {
+    "thai": "ใส่แว่นตาแล้วดูดีมาก",
+    "eng": "You look great with glasses on."
+  },
+  {
+    "thai": "อาบน้ำแล้วนอน",
+    "eng": "Shower, then sleep."
+  },
+  {
+    "thai": "ตัดผมสั้นแล้วดูเด็กลง",
+    "eng": "Short hair makes you look younger."
+  },
+  {
+    "thai": "เลี้ยวซ้ายแล้วตรงไป",
+    "eng": "Turn left, then go straight."
+  },
+  {
+    "thai": "คิดแล้วปวดหัว",
+    "eng": "Thinking about it gives me a headache."
+  },
+  {
+    "thai": "ใส่รองเท้าก่อนออกจากบ้าน",
+    "eng": "Put on shoes before leaving the house."
+  },
+  {
+    "thai": "ใส่เสื้อสีขาว",
+    "eng": "Wearing a white shirt."
+  },
+  {
+    "thai": "ใส่ถุงพลาสติกไหม",
+    "eng": "Do you want a plastic bag?"
+  },
+  {
+    "thai": "ใส่ถุงไหม",
+    "eng": "Do you want a bag?"
+  },
+  {
+    "thai": "ใส่รหัสผ่านผิด",
+    "eng": "Wrong password entered."
+  },
+  {
+    "thai": "รหัสผ่านผิด",
+    "eng": "Wrong password."
+  },
+  {
+    "thai": "ใส่ตู้เย็นไว้ด้วยนะ",
+    "eng": "Put it in the fridge, okay?"
+  },
+  {
+    "thai": "ใส่กระเป๋านะ",
+    "eng": "Put it in the bag."
+  },
+  {
+    "thai": "กินไปนิดเดียวเอง",
+    "eng": "I only ate a little."
+  },
+  {
+    "thai": "แพงกว่านิดเดียว",
+    "eng": "Only a little more expensive."
+  },
+  {
+    "thai": "หิวนิดหน่อย",
+    "eng": "A bit hungry."
+  },
+  {
+    "thai": "แพงนิดหน่อย",
+    "eng": "A bit expensive."
+  },
+  {
+    "thai": "เหนื่อยนิดหน่อย",
+    "eng": "A bit tired."
+  },
+  {
+    "thai": "หิวนิดนึง",
+    "eng": "A little hungry."
+  },
+  {
+    "thai": "เดี๋ยวนี้รถติดทุกวัน",
+    "eng": "Nowadays there's traffic every day."
+  },
+  {
+    "thai": "เดี๋ยวนี้ของแพงขึ้นมาก",
+    "eng": "Nowadays things have gotten much more expensive."
+  },
+  {
+    "thai": "เดี๋ยวนี้ไม่กินเผ็ดแล้ว",
+    "eng": "I don't eat spicy anymore these days."
+  },
+  {
+    "thai": "เมืองแรก",
+    "eng": "The first city."
+  },
+  {
+    "thai": "ลองครั้งแรก",
+    "eng": "Trying for the first time."
+  },
+  {
+    "thai": "กาแฟแก้วแรก",
+    "eng": "The first cup of coffee."
+  },
+  {
+    "thai": "คนสุดท้าย",
+    "eng": "The last person."
+  },
+  {
+    "thai": "รถไฟขบวนสุดท้าย",
+    "eng": "The last train."
+  },
+  {
+    "thai": "ต่อไปจะทำอะไร",
+    "eng": "What will you do next?"
+  },
+  {
+    "thai": "ต่อไปนี้จะไม่ทำแบบนี้อีกแล้ว",
+    "eng": "From now on I won't do this again."
+  },
+  {
+    "thai": "สถานีต่อไป สยาม",
+    "eng": "Next station, Siam."
+  },
+  {
+    "thai": "คนต่อไปเชิญครับ",
+    "eng": "Next person, please."
+  },
+  {
+    "thai": "เล่าต่อไปสิ กำลังสนุกเลย",
+    "eng": "Keep telling, it's getting fun."
+  },
+  {
+    "thai": "ต่อไปเราจะไปไหนกันดี",
+    "eng": "Where shall we go next?"
+  },
+  {
+    "thai": "กินอะไรดี",
+    "eng": "What should we eat?"
+  },
+  {
+    "thai": "ไปกี่โมงดี",
+    "eng": "What time should we go?"
+  },
+  {
+    "thai": "ซื้ออันไหนดี",
+    "eng": "Which one should I buy?"
+  },
+  {
+    "thai": "ทำยังไงดี",
+    "eng": "What should I do?"
+  },
+  {
+    "thai": "ใส่ชุดไหนดี",
+    "eng": "Which outfit should I wear?"
+  },
+  {
+    "thai": "เริ่มต้นยังไงดี",
+    "eng": "How should I begin?"
+  },
+  {
+    "thai": "เจอกันเร็วๆ นี้นะ",
+    "eng": "See you soon."
+  },
+  {
+    "thai": "เขากำลังจะแต่งงานเร็วๆ นี้",
+    "eng": "He's getting married soon."
+  },
+  {
+    "thai": "ร้านใหม่จะเปิดเร็วๆ นี้",
+    "eng": "The new shop opens soon."
+  },
+  {
+    "thai": "ผมจะไปเที่ยวเชียงใหม่เร็วๆ นี้",
+    "eng": "I'm going to Chiang Mai soon."
+  },
+  {
+    "thai": "อาหารร้านนี้อร่อยจริงๆ",
+    "eng": "The food here is really delicious."
+  },
+  {
+    "thai": "วันนี้เหนื่อยจริงๆ",
+    "eng": "I'm really tired today."
+  },
+  {
+    "thai": "ขอโทษจริงๆ นะ ลืมสนิทเลย",
+    "eng": "I'm really sorry, I completely forgot."
+  },
+  {
+    "thai": "ไม่รู้เรื่องนี้จริงๆ",
+    "eng": "I really don't know about this."
+  },
+  {
+    "thai": "จริงๆ แล้วผมไม่ชอบกินเผ็ด",
+    "eng": "Actually, I don't like spicy food."
+  },
+  {
+    "thai": "พูดจริงๆ นะ ไม่ได้ล้อเล่น",
+    "eng": "I'm serious, not joking."
+  },
+  {
+    "thai": "ช่วยได้เยอะจริงๆ ขอบคุณมาก",
+    "eng": "That helped a lot, thank you."
+  },
+  {
+    "thai": "มีอะไรพิเศษ",
+    "eng": "Anything special?"
+  },
+  {
+    "thai": "รอมาหลายชั่วโมงแล้ว",
+    "eng": "I've been waiting for hours."
+  },
+  {
+    "thai": "ไปเมืองไทยมาหลายครั้งแล้ว",
+    "eng": "I've been to Thailand many times."
+  },
+  {
+    "thai": "ไม่ได้เจอกันหลายปีเลย",
+    "eng": "We haven't met for years."
+  },
+  {
+    "thai": "ซื้อมาหลายอย่างเลย",
+    "eng": "I bought lots of things."
   }
 ]

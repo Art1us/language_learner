@@ -7462,5 +7462,677 @@
     "eng": "additional; further",
     "tier": 2,
     "complexity": 2
+  },
+  {
+    "thai": "บางคน",
+    "eng": "some people",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "บางวัน",
+    "eng": "some days",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "บางสิ่ง",
+    "eng": "some things",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ก็",
+    "eng": "also; then (linker)",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "รถยนต์",
+    "eng": "car (automobile)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ตอบ",
+    "eng": "to answer",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "เดินทาง",
+    "eng": "to travel",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เดินเล่น",
+    "eng": "to stroll",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ข้าง",
+    "eng": "side",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ล่าง",
+    "eng": "below, lower",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ข้างล่าง",
+    "eng": "downstairs, below",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ก่อน",
+    "eng": "before, first",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ตลาดนัด",
+    "eng": "flea market",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ห้าง",
+    "eng": "mall",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ขนาด",
+    "eng": "size; to this extent",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "นั่งรถ",
+    "eng": "to ride (a vehicle)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "รถไฟฟ้า",
+    "eng": "skytrain, electric train",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "นั่งเล่น",
+    "eng": "to sit around",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ประตู",
+    "eng": "door",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "วันอังคาร",
+    "eng": "Tuesday",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "วันพุธ",
+    "eng": "Wednesday",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "วันพฤหัส",
+    "eng": "Thursday (short)",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "วันศุกร์",
+    "eng": "Friday",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เปลี่ยน",
+    "eng": "to change",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ช่อง",
+    "eng": "channel; slot",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ยางรถ",
+    "eng": "tyre",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "เปลี่ยนเงิน",
+    "eng": "to exchange money",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เปลี่ยนงาน",
+    "eng": "to change jobs",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เปลี่ยนที่",
+    "eng": "to change places",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เปลี่ยนแปลง",
+    "eng": "to change (transform)",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ไม่บ่อย",
+    "eng": "not often",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สุรินทร์",
+    "eng": "Surin (province)",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "นิดนึง",
+    "eng": "a little bit",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "นิดเดียว",
+    "eng": "just a little",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "ผักชี",
+    "eng": "coriander",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "น้ำตาล",
+    "eng": "sugar",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เม็ด",
+    "eng": "grain, pill (classifier)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "พอ",
+    "eng": "enough",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "หนัง",
+    "eng": "movie; leather",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "น้ำแข็ง",
+    "eng": "ice",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "น้ำตา",
+    "eng": "tears",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "แว่นตา",
+    "eng": "glasses",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สั้น",
+    "eng": "short",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "เลี้ยว",
+    "eng": "to turn",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "สีขาว",
+    "eng": "white",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "รหัสผ่าน",
+    "eng": "password",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "รหัส",
+    "eng": "code",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ตู้เย็น",
+    "eng": "fridge",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เดี๋ยวนี้",
+    "eng": "nowadays; right now",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "แรก",
+    "eng": "first",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ครั้งแรก",
+    "eng": "first time",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "สุดท้าย",
+    "eng": "last, final",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ครั้งสุดท้าย",
+    "eng": "last time",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ขบวน",
+    "eng": "train (classifier), procession",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "เชิญ",
+    "eng": "please (invite)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เล่า",
+    "eng": "to tell, narrate",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เริ่มต้น",
+    "eng": "to begin",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เริ่ม",
+    "eng": "to start",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ชุด",
+    "eng": "outfit, set",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เร็วๆ นี้",
+    "eng": "soon",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เกิน",
+    "eng": "to exceed",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เดิม",
+    "eng": "original, former",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เลิก",
+    "eng": "to quit, break up",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เพลิน",
+    "eng": "absorbed, enjoyable",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "เขิน",
+    "eng": "shy, embarrassed",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "เบิก",
+    "eng": "to withdraw, claim",
+    "tier": 4,
+    "complexity": 1
+  },
+  {
+    "thai": "เมิน",
+    "eng": "to ignore",
+    "tier": 4,
+    "complexity": 1
+  },
+  {
+    "thai": "จริงๆ",
+    "eng": "really",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ล้อเล่น",
+    "eng": "to joke",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ลืมสนิท",
+    "eng": "clean forgot",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "พัฒนา",
+    "eng": "to develop",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "เฒ่า",
+    "eng": "old (person)",
+    "tier": 4,
+    "complexity": 1
+  },
+  {
+    "thai": "ผู้เฒ่า",
+    "eng": "elder",
+    "tier": 4,
+    "complexity": 2
+  },
+  {
+    "thai": "ประเสริฐ",
+    "eng": "excellent, noble",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "คำนวณ",
+    "eng": "to calculate",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ขอโทษ",
+    "eng": "sorry",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "กระดาษ",
+    "eng": "paper",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ฆ่า",
+    "eng": "to kill",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "ระฆัง",
+    "eng": "bell",
+    "tier": 4,
+    "complexity": 2
+  },
+  {
+    "thai": "เมฆ",
+    "eng": "cloud",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "ปัญญา",
+    "eng": "wisdom",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ปลาวาฬ",
+    "eng": "whale",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ฤดู",
+    "eng": "season",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ฤดูหนาว",
+    "eng": "winter",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "มกราคม",
+    "eng": "January",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "กุมภาพันธ์",
+    "eng": "February",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "มีนาคม",
+    "eng": "March",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เมษายน",
+    "eng": "April",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "พฤษภาคม",
+    "eng": "May",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "มิถุนายน",
+    "eng": "June",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "กรกฎาคม",
+    "eng": "July",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "สิงหาคม",
+    "eng": "August",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "กันยายน",
+    "eng": "September",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ตุลาคม",
+    "eng": "October",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "พฤศจิกายน",
+    "eng": "November",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ธันวาคม",
+    "eng": "December",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "หลาย",
+    "eng": "many, several",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "เลือก",
+    "eng": "to choose",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "มัว",
+    "eng": "blurry, dim",
+    "tier": 4,
+    "complexity": 1
+  },
+  {
+    "thai": "รั้ว",
+    "eng": "fence",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "ถั่ว",
+    "eng": "bean, nut",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "วัว",
+    "eng": "cow",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ครัว",
+    "eng": "kitchen",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ทั่ว",
+    "eng": "throughout",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "ถังแตก",
+    "eng": "broke (no money)",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ร่ม",
+    "eng": "umbrella",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "เสื้อผ้า",
+    "eng": "clothes",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ซูเปอร์มาร์เก็ต",
+    "eng": "supermarket",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "สนุก",
+    "eng": "fun",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ชีวิต",
+    "eng": "life",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สยาม",
+    "eng": "Siam (station)",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "ตื่นสาย",
+    "eng": "to wake up late",
+    "tier": 2,
+    "complexity": 2
   }
 ]
