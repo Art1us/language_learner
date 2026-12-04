@@ -3798,5 +3798,553 @@
   {
     "thai": "ในที่สุดก็หาทางออกเจอ",
     "eng": "Finally found the exit."
+  },
+  {
+    "thai": "เมืองหลวงของยูเครน",
+    "eng": "the capital of Ukraine"
+  },
+  {
+    "thai": "เคียฟเป็นเมืองหลวงของประเทศยูเครน",
+    "eng": "Kyiv is the capital of Ukraine"
+  },
+  {
+    "thai": "เอาจริงๆ นะครับ สิ่งที่ผมชอบที่สุดในเมืองไทยก็คือเรื่องอาหารกับผู้คนนี่แหละ อาหารไทยอร่อยมาก แถมหากินง่ายด้วย เดินออกจากบ้านไปนิดเดียวก็มีของกินเต็มไปหมด ไม่ว่าจะเป็นข้าวผัด ส้มตำ หรือก๋วยเตี๋ยว ราคาไม่แพงเลย แล้วก็เปิดกันยันดึก",
+    "eng": "Honestly, what I like most in Thailand is the food and the people. Thai food is delicious and easy to find: step out of the house and there is food everywhere, fried rice, som tam, noodles, cheap, and open till late"
+  },
+  {
+    "thai": "อีกอย่างที่ฝรั่งชอบมากก็คือคนไทยใจดี เป็นกันเอง เวลาผมพูดไทยผิดๆ ถูกๆ เขาก็ไม่หัวเราะ แถมยังช่วยสอนให้ด้วย ทำให้รู้สึกอบอุ่นเหมือนอยู่บ้านเลยครับ ถึงแม้อากาศจะร้อนไปหน่อย แล้วก็บางทีรถติดมาก แต่พอได้ไปเที่ยวทะเลสวยๆ หรือได้นั่งชิลตามคาเฟ่กับเพื่อนๆ มันก็คุ้มมากเลยครับ ผมเลยอยากอยู่เมืองไทยต่อนานๆ",
+    "eng": "Another thing foreigners love is that Thais are kind and friendly. When I speak broken Thai they don't laugh, they help teach me, so it feels warm like home. The weather is a bit hot and traffic is bad sometimes, but a beautiful beach or chilling in a cafe with friends makes it worth it, so I want to stay longer"
+  },
+  {
+    "thai": "ตรงนี้แหละ",
+    "eng": "right here (this exact spot)"
+  },
+  {
+    "thai": "อันนี้แหละที่ผมหาอยู่",
+    "eng": "this is exactly what I was looking for"
+  },
+  {
+    "thai": "ก็แบบนี้แหละ",
+    "eng": "that's just how it is"
+  },
+  {
+    "thai": "ก็คนไทยพูดเร็วแหละ",
+    "eng": "well, Thai people just speak fast"
+  },
+  {
+    "thai": "เขาเป็นคนเป็นกันเองมาก",
+    "eng": "he is a very easygoing person"
+  },
+  {
+    "thai": "พูดไทยผิดๆ ถูกๆ",
+    "eng": "to speak broken Thai"
+  },
+  {
+    "thai": "นอกจากนี้ การใช้ชีวิตในกรุงเทพฯ ก็สะดวกสบายสุดๆ ไปเลยครับ แค่เดินไม่กี่ก้าวก็เจอเซเว่นฯ แล้ว ซึ่งในเซเว่นฯ มีของขายแทบทุกอย่าง ทั้งของกิน เครื่องดื่ม ยา หรือของใช้จำเป็น เปิดยี่สิบสี่ชั่วโมง หิวตอนตีสามก็ลงมาซื้อได้ตลอด ส่วนเรื่องอาหารก็มีให้เลือกเยอะมาก ตั้งแต่อาหารตามสั่งข้างทางราคาหลักสิบ ไปจนถึงร้านอาหารดีๆ ในห้าง เรียกว่าเลือกกินได้ตามงบเลยครับ แถมการเดินทางก็ง่าย มีทั้งบีทีเอส เอ็มอาร์ที วินมอเตอร์ไซค์ แล้วก็เรียกแกร็บได้ตลอดเวลา ค่าครองชีพก็ไม่แรง อยู่ง่ายและสบายมากๆ ครับ",
+    "eng": "Besides, life in Bangkok is super convenient. A few steps and there's a 7-Eleven with almost everything: food, drinks, medicine, essentials, open 24 hours, hungry at 3am and you can still go buy. Food ranges from roadside made-to-order dishes for tens of baht to nice mall restaurants, any budget. Getting around is easy: BTS, MRT, motorbike taxis, Grab anytime. Cost of living isn't high; easy and comfortable"
+  },
+  {
+    "thai": "เหมือนคุยกับเพื่อนเก่า",
+    "eng": "like talking with an old friend"
+  },
+  {
+    "thai": "เหมือนรู้จักกันมานาน",
+    "eng": "as if we had known each other for a long time"
+  },
+  {
+    "thai": "เหมือนได้พักผ่อนจริงๆ",
+    "eng": "it feels like a real rest"
+  },
+  {
+    "thai": "เหมือนฝนจะตก",
+    "eng": "it looks like it's going to rain"
+  },
+  {
+    "thai": "เหมือนเขาไม่เข้าใจ",
+    "eng": "it seems he doesn't understand"
+  },
+  {
+    "thai": "พูดไทยชัดเหมือนคนไทย",
+    "eng": "speaks Thai as clearly as a Thai person"
+  },
+  {
+    "thai": "รสชาติเหมือนที่เคยกินเลย",
+    "eng": "tastes just like what I used to eat"
+  },
+  {
+    "thai": "รู้สึกเหมือนกับอยู่บ้านเลย",
+    "eng": "feels just like being at home"
+  },
+  {
+    "thai": "ผมยังพูดไทยผิดๆ ถูกๆ อยู่เลยครับ",
+    "eng": "I still speak broken Thai"
+  },
+  {
+    "thai": "พูดไทยได้นิดหน่อยครับ ผิดๆ ถูกๆ แต่พอสื่อสารได้",
+    "eng": "I speak a little Thai, not perfectly, but enough to communicate"
+  },
+  {
+    "thai": "จำได้ผิดๆ ถูกๆ",
+    "eng": "I remember it only partly right"
+  },
+  {
+    "thai": "การเที่ยวในเอเชียเป็นเรื่องที่สนุกและสะดวกมากครับ เพราะประเทศต่างๆ อยู่ไม่ไกลกัน ใช้เวลาเดินทางไม่นาน และค่าใช้จ่ายก็ไม่แพงเกินไป เราสามารถเลือกเที่ยวได้หลายแบบ เช่น ไปกินอาหารอร่อยๆ ที่เวียดนาม เดินเล่นในเมืองที่ญี่ปุ่น หรือไปนั่งคาเฟ่สวยๆ ที่เกาหลี นอกจากจะได้พักผ่อนแล้ว เรายังได้เรียนรู้วัฒนธรรมใหม่ๆ และเจอผู้คนที่เป็นกันเองอีกด้วย ถึงแม้บางประเทศจะพูดภาษาต่างกัน แต่ก็สื่อสารกันได้ไม่ยากเลยครับ",
+    "eng": "Travelling in Asia is fun and convenient: countries are close, travel is short and not too expensive. You can choose many kinds of trips: eating in Vietnam, strolling cities in Japan, cafes in Korea. Besides resting, you learn new cultures and meet friendly people. Even though some countries speak different languages, communicating isn't hard"
+  },
+  {
+    "thai": "ถึงแม้บางประเทศจะพูดภาษาต่างกัน",
+    "eng": "even though some countries speak different languages"
+  },
+  {
+    "thai": "เดินทางไปต่างประเทศ",
+    "eng": "to travel abroad"
+  },
+  {
+    "thai": "ผมสามารถพูดภาษาไทยได้นิดหน่อยครับ",
+    "eng": "I can speak a little Thai"
+  },
+  {
+    "thai": "เราสามารถเดินไปจากที่นี่ได้",
+    "eng": "we can walk there from here"
+  },
+  {
+    "thai": "วันนี้ผมไม่สามารถไปประชุมได้",
+    "eng": "I can't attend the meeting today"
+  },
+  {
+    "thai": "เขาไม่สามารถกินอาหารเผ็ดได้",
+    "eng": "he can't eat spicy food"
+  },
+  {
+    "thai": "จริงๆ แล้วสำหรับผม การเที่ยวในไทยสนุกมาก โดยเฉพาะแถวภาคเหนือหรือภาคอีสาน ตอนที่ไปเที่ยวผมไม่ค่อยวางแผนอะไรมาก แต่ถ้าว่างก็ชอบแวะร้านเล็กๆ ข้างทาง เพราะว่าอาหารอร่อยและราคาก็ไม่แพง บางทีก็เลยกินเยอะเกินไป จนต้องเดินย่อยก่อนกลับที่พัก ส่วนใหญ่คนแถวนั้นเป็นกันเองมาก ถึงแม้บางครั้งจะสื่อสารกันได้แค่คำง่ายๆ แต่ก็คุยกันรู้เรื่องครับ ช่วงนี้อากาศเริ่มเย็นแล้ว ก็น่าจะไปเที่ยวภูเขาดูหมอกตอนเช้า อาจจะชวนเพื่อนไปด้วยกันหลายคน น่าจะสนุกดีครับ",
+    "eng": "Actually, for me travelling in Thailand is great fun, especially the North and Isan. I don't plan much; when free I stop at small roadside shops because the food is good and cheap, sometimes I eat too much and have to walk it off. People there are very friendly; even with only simple words we understand each other. It's getting cool now, so I'll probably go to the mountains to see morning mist, maybe with several friends. Should be fun"
+  },
+  {
+    "thai": "เฉพาะคนไทย",
+    "eng": "Thais only"
+  },
+  {
+    "thai": "อันนี้เฉพาะคุณ",
+    "eng": "this one is just for you"
+  },
+  {
+    "thai": "ที่นี่รับเฉพาะเงินสด",
+    "eng": "cash only here"
+  },
+  {
+    "thai": "ใช้เฉพาะในห้องนี้เท่านั้น",
+    "eng": "for use in this room only"
+  },
+  {
+    "thai": "เขาชอบอาหารไทยโดยเฉพาะต้มยำกุ้ง",
+    "eng": "he likes Thai food, especially tom yum goong"
+  },
+  {
+    "thai": "คุณเท่านั้นที่รู้",
+    "eng": "only you know"
+  },
+  {
+    "thai": "เหลือแค่สองชิ้นเท่านั้น",
+    "eng": "only two pieces left"
+  },
+  {
+    "thai": "รอห้านาทีเท่านั้น",
+    "eng": "wait only five minutes"
+  },
+  {
+    "thai": "แค่ห้าสิบบาทเอง",
+    "eng": "just fifty baht"
+  },
+  {
+    "thai": "รอแค่ห้านาที",
+    "eng": "wait just five minutes"
+  },
+  {
+    "thai": "มีแค่สองคน",
+    "eng": "there are only two people"
+  },
+  {
+    "thai": "ขอน้ำเปล่าแค่แก้วเดียว",
+    "eng": "just one glass of water, please"
+  },
+  {
+    "thai": "แค่ถามเฉยๆ",
+    "eng": "just asking"
+  },
+  {
+    "thai": "แค่ดูเฉยๆ ครับ",
+    "eng": "just looking"
+  },
+  {
+    "thai": "แค่คิดก็เหนื่อยแล้ว",
+    "eng": "just thinking about it is tiring"
+  },
+  {
+    "thai": "แค่เดินไปก็ถึงแล้ว",
+    "eng": "you can just walk there"
+  },
+  {
+    "thai": "แค่กินข้าวด้วยกันก็มีความสุขแล้ว",
+    "eng": "just eating together makes me happy"
+  },
+  {
+    "thai": "เอาแค่นี้ครับ",
+    "eng": "that's all, thanks"
+  },
+  {
+    "thai": "ไกลแค่ไหน",
+    "eng": "how far"
+  },
+  {
+    "thai": "นานแค่ไหน",
+    "eng": "how long"
+  },
+  {
+    "thai": "เผ็ดแค่ไหน",
+    "eng": "how spicy"
+  },
+  {
+    "thai": "ยากแค่ไหน",
+    "eng": "how hard"
+  },
+  {
+    "thai": "สำคัญแค่ไหน",
+    "eng": "how important"
+  },
+  {
+    "thai": "จากที่นี่ไปสนามบินไกลแค่ไหนครับ",
+    "eng": "how far is it from here to the airport"
+  },
+  {
+    "thai": "ส้มตำร้านนี้เผ็ดแค่ไหน",
+    "eng": "how spicy is the som tam at this place"
+  },
+  {
+    "thai": "คุณชอบเมืองไทยแค่ไหน",
+    "eng": "how much do you like Thailand"
+  },
+  {
+    "thai": "เหนื่อยแค่ไหนก็ต้องสู้",
+    "eng": "however tired, you have to keep fighting"
+  },
+  {
+    "thai": "แพงแค่ไหนเขาก็ซื้อ",
+    "eng": "however expensive, he buys it anyway"
+  },
+  {
+    "thai": "ยุ่งแค่ไหนก็อย่าลืมกินข้าวนะ",
+    "eng": "however busy you are, don't forget to eat"
+  },
+  {
+    "thai": "ยากแค่ไหนผมก็จะลองดู",
+    "eng": "however hard it is, I'll give it a try"
+  },
+  {
+    "thai": "เขาน่าจะถึงบ้านแล้ว",
+    "eng": "he should be home by now"
+  },
+  {
+    "thai": "เขาน่าจะมาถึงแล้ว",
+    "eng": "he has probably arrived"
+  },
+  {
+    "thai": "พรุ่งนี้ฝนน่าจะตก",
+    "eng": "it will probably rain tomorrow"
+  },
+  {
+    "thai": "ร้านนี้น่าจะอร่อย",
+    "eng": "this place is probably good"
+  },
+  {
+    "thai": "คนนั้นน่าจะเป็นครู",
+    "eng": "that person is probably a teacher"
+  },
+  {
+    "thai": "ราคานี้น่าจะแพง",
+    "eng": "this price is probably expensive"
+  },
+  {
+    "thai": "วันนี้เขาไม่น่าจะมา",
+    "eng": "he probably won't come today"
+  },
+  {
+    "thai": "ไม่ต้องห่วง ไม่น่าจะยาก",
+    "eng": "don't worry, it shouldn't be hard"
+  },
+  {
+    "thai": "ร้านนี้ต้องอร่อยแน่ๆ",
+    "eng": "this place must be delicious for sure"
+  },
+  {
+    "thai": "พรุ่งนี้รถต้องติดแน่ๆ",
+    "eng": "traffic will definitely be bad tomorrow"
+  },
+  {
+    "thai": "เขาต้องลืมแน่ๆ",
+    "eng": "he must have forgotten for sure"
+  },
+  {
+    "thai": "เดี๋ยวผมโทรหาคุณแน่ๆ",
+    "eng": "I'll call you for sure"
+  },
+  {
+    "thai": "คุณต้องชอบแน่ๆ",
+    "eng": "you'll definitely like it"
+  },
+  {
+    "thai": "ปีหน้าผมจะไปเที่ยวไทยอีกแน่ๆ",
+    "eng": "next year I'll definitely visit Thailand again"
+  },
+  {
+    "thai": "ถ้าไม่เอาร่มไป ต้องเปียกแน่ๆ",
+    "eng": "if you don't take an umbrella you'll get wet for sure"
+  },
+  {
+    "thai": "เวลาชาวต่างชาติมาเที่ยวหรือมาอยู่เมืองไทย ส่วนใหญ่จะชอบอะไรคล้ายๆ กัน อย่างแรกเลยคือเรื่องอาหาร หลายคนติดใจอาหารไทยมาก โดยเฉพาะส้มตำ ผัดไทย และข้าวเหนียวมะม่วง เพราะว่าทั้งอร่อยและราคาไม่แพง ตอนเย็นๆ ก็มักจะไปเดินตลาดกลางคืน เพื่อหาของกินเล่นและซื้อของฝากน่ารักๆ",
+    "eng": "When foreigners visit or live in Thailand, most like similar things. First is food: many are hooked on Thai food, especially som tam, pad thai and mango sticky rice, tasty and cheap. In the evening they often walk night markets for snacks and cute souvenirs"
+  },
+  {
+    "thai": "นอกจากเรื่องกินแล้ว การเที่ยวธรรมชาติก็เป็นอีกอย่างที่คนต่างชาติชอบมาก บางคนชอบขึ้นเหนือไปเชียงใหม่เพื่อดูภูเขาและอากาศเย็นๆ ส่วนบางคนก็เลือกไปทะเลทางใต้ เช่น ภูเก็ตหรือกระบี่ เพราะว่าน้ำทะเลใสและบรรยากาศดีมาก ตอนกลางวันก็อาจจะไปดำน้ำ นอนอาบแดด หรือเช่ามอเตอร์ไซค์ขี่เล่นรอบเกาะ",
+    "eng": "Besides eating, nature trips are another thing foreigners love. Some go north to Chiang Mai for mountains and cool air; others pick the southern sea like Phuket or Krabi for clear water and great atmosphere. By day they may dive, sunbathe, or rent a motorbike to ride around the island"
+  },
+  {
+    "thai": "ให้เช่าที่ดิน แปลงนี้",
+    "eng": "this plot of land for rent"
+  },
+  {
+    "thai": "อีกอย่างที่ขาดไม่ได้เลยก็คือการนวดแผนไทย หลังจากเดินเที่ยวมาทั้งวัน ถ้าได้นวดเท้าหรือนวดตัวสักชั่วโมง ก็จะรู้สึกสบายตัวและหายเหนื่อยทันที จริงๆ แล้วชาวต่างชาติหลายคนไม่ได้มาแค่เที่ยว แต่ยังชอบมาเรียนทำอาหารไทย เรียนมวยไทย หรือฝึกพูดภาษาไทยกับคนท้องถิ่นด้วย เพราะว่าคนไทยใจดีและเป็นกันเอง ก็เลยทำให้หลายคนหลงรักเมืองไทยจนไม่อยากกลับบ้านเลย",
+    "eng": "Another must is Thai massage: after a day of walking, an hour of foot or body massage makes you feel good and the tiredness is gone at once. Many foreigners don't just visit; they learn Thai cooking, Muay Thai, or practise Thai with locals, because Thais are kind and friendly, so many fall in love with Thailand and don't want to go home"
+  },
+  {
+    "thai": "เขาเรียนภาษาไทยเพื่อสื่อสารกับคนท้องถิ่น",
+    "eng": "he studies Thai to communicate with locals"
+  },
+  {
+    "thai": "เขาทำงานหนักเพื่อครอบครัว",
+    "eng": "he works hard for his family"
+  },
+  {
+    "thai": "เก็บเงินเพื่อที่จะไปเที่ยวญี่ปุ่น",
+    "eng": "saving money in order to travel to Japan"
+  },
+  {
+    "thai": "ทำแบบนี้เพื่ออะไร",
+    "eng": "what are you doing this for"
+  },
+  {
+    "thai": "ซื้อถั่วมากินเล่นระหว่างดูหนัง",
+    "eng": "bought nuts to snack on while watching a movie"
+  },
+  {
+    "thai": "อย่าโกรธนะ แค่พูดเล่น",
+    "eng": "don't be angry, just kidding"
+  },
+  {
+    "thai": "การขี่มอเตอร์ไซค์ในเมืองไทยเป็นประสบการณ์ที่ทั้งสนุกและสะดวกสบายมาก โดยเฉพาะเวลาไปเที่ยวตามเกาะหรือจังหวัดที่มีธรรมชาติสวยๆ อย่างเชียงใหม่ ภูเก็ต หรือเกาะสมุย เพราะว่าการมีมอเตอร์ไซค์ส่วนตัวทำให้เดินทางไปไหนมาไหนได้อิสระ อยากแวะถ่ายรูปหรือจอดกินข้าวข้างทางตรงไหนก็ทำได้ทันที แถมค่าเช่ายังไม่แพงเลย แค่วันละประมาณสองร้อยถึงสามร้อยบาทเท่านั้น",
+    "eng": "Riding a motorbike in Thailand is fun and convenient, especially on islands or scenic provinces like Chiang Mai, Phuket or Samui. Having your own bike gives freedom to go anywhere, stop for photos or roadside food at once, and rental is cheap, only about 200 to 300 baht a day"
+  },
+  {
+    "thai": "อย่างไรก็ตาม การขี่มอเตอร์ไซค์ในไทยก็ต้องระวังเป็นพิเศษเหมือนกัน โดยเฉพาะในเมืองใหญ่อย่างกรุงเทพฯ ที่รถติดหนักมากและมีรถวิ่งกันเยอะตลอดเวลา คนขับรถที่นี่ค่อนข้างใจร้อนและชอบเปลี่ยนเลนกะทันหัน บางทีก็มีรถโผล่ออกมาจากซอยเล็กๆ แบบไม่ทันตั้งตัว นอกจากนี้ สภาพถนนในบางพื้นที่อาจจะมีหลุมหรือทรายบนถนน ซึ่งอาจทำให้ลื่นล้มได้ง่ายถ้าขี่เร็วเกินไป",
+    "eng": "However, riding in Thailand needs extra care, especially in big cities like Bangkok with heavy traffic. Drivers here are rather impatient and change lanes suddenly; cars pop out of small sois unexpectedly. Also some roads have potholes or sand, which can make you slip and fall if you ride too fast"
+  },
+  {
+    "thai": "เพราะฉะนั้น ถ้าอยากขี่มอเตอร์ไซค์ในไทยให้ปลอดภัย สิ่งสำคัญที่สุดคือต้องใส่หมวกกันน็อกทุกครั้ง อย่าขี่เร็วเกินไป และควรมีใบขับขี่สากลติดตัวไว้ด้วย เผื่อเจอด่านตรวจของตำรวจ ถ้าขับขี่อย่างมีสติและไม่ประมาท การขี่มอเตอร์ไซค์ชมวิวในเมืองไทยก็จะเป็นความทรงจำที่ดีมากๆ อย่างแน่นอน",
+    "eng": "So, to ride safely in Thailand, the most important thing is to always wear a helmet, not ride too fast, and carry an international driving licence in case of a police checkpoint. If you ride mindfully and carefully, a scenic motorbike ride in Thailand will surely be a great memory"
+  },
+  {
+    "thai": "จากกรุงเทพฯ ไปเชียงใหม่ใช้เวลาขับรถประมาณเก้าชั่วโมง",
+    "eng": "driving from Bangkok to Chiang Mai takes about nine hours"
+  },
+  {
+    "thai": "ค่าเช่าห้องที่นี่เดือนละประมาณแปดพันบาท",
+    "eng": "room rent here is about eight thousand baht a month"
+  },
+  {
+    "thai": "ผลไม้เมืองร้อนอย่างทุเรียนกับมังคุดอร่อยมาก",
+    "eng": "tropical fruits like durian and mangosteen are delicious"
+  },
+  {
+    "thai": "เขาพูดภาษาไทยได้อย่างเป็นธรรมชาติ",
+    "eng": "he speaks Thai naturally"
+  },
+  {
+    "thai": "ไก่ย่างกับข้าวเหนียวเข้ากันอย่างลงตัว",
+    "eng": "grilled chicken and sticky rice go together perfectly"
+  },
+  {
+    "thai": "ค่าครองชีพในกรุงเทพฯ ค่อนข้างสูงถ้าเทียบกับต่างจังหวัด",
+    "eng": "the cost of living in Bangkok is rather high compared with the provinces"
+  },
+  {
+    "thai": "อาหารจานนี้รสชาติค่อนข้างเผ็ดนะ กินได้ไหม",
+    "eng": "this dish is rather spicy, can you eat it"
+  },
+  {
+    "thai": "โรงแรมนี้ค่อนข้างเก่า แต่สะอาดและพนักงานบริการดีมาก",
+    "eng": "this hotel is rather old, but clean and the staff are great"
+  },
+  {
+    "thai": "ภาษาอังกฤษเป็นภาษาสากลที่ใช้สื่อสารกันทั่วโลก",
+    "eng": "English is an international language used worldwide"
+  },
+  {
+    "thai": "ถ้าอยากเช่ารถขับในต่างประเทศ ต้องทำใบขับขี่สากลก่อน",
+    "eng": "to rent a car abroad you need an international driving licence first"
+  },
+  {
+    "thai": "ร้านนี้ขายทั้งอาหารไทยและอาหารสากล",
+    "eng": "this restaurant serves both Thai and international food"
+  },
+  {
+    "thai": "สวัสดีครับคุณตา",
+    "eng": "hello, grandpa"
+  },
+  {
+    "thai": "ผมฝากเนื้อฝากตัวด้วยนะครับ",
+    "eng": "please take me under your wing (polite, on first meeting)"
+  },
+  {
+    "thai": "ถ้ามีอะไรให้ผมช่วย บอกได้เลยนะครับ",
+    "eng": "if there's anything I can help with, just tell me"
+  },
+  {
+    "thai": "ผู้หญิงคนนี้",
+    "eng": "this woman"
+  },
+  {
+    "thai": "แฟนผมสวยที่สุดเลย",
+    "eng": "my girlfriend is the most beautiful"
+  },
+  {
+    "thai": "เหลืออีกกี่กิโลเมตรจะถึงสุรินทร์ครับ",
+    "eng": "how many kilometres left to Surin"
+  },
+  {
+    "thai": "สุรินทร์เป็นจังหวัดที่สวยที่สุดในประเทศไทยเลยครับ",
+    "eng": "Surin is the most beautiful province in Thailand"
+  },
+  {
+    "thai": "คุณตาชอบกินอาหารอะไรที่สุดในสุรินทร์ครับ",
+    "eng": "grandpa, what food do you like most in Surin"
+  },
+  {
+    "thai": "ช่วงนี้งานของคุณตาเป็นยังไงบ้างครับ",
+    "eng": "how is your work going these days, grandpa"
+  },
+  {
+    "thai": "แวะปั๊มหน้าได้ไหมครับ",
+    "eng": "can we stop at the next gas station"
+  },
+  {
+    "thai": "ผมอยากพูดภาษาไทยล้วนๆ เลยครับ",
+    "eng": "I want to speak only Thai"
+  },
+  {
+    "thai": "ช่วยพูดภาษาไทยกับผมล้วนๆ เลยนะครับ ถ้ามีคำผมไม่เข้าใจ ช่วยอธิบายเป็นภาษาไทยให้ผมหน่อยนะครับ",
+    "eng": "please speak only Thai with me; if there's a word I don't understand, please explain it in Thai"
+  },
+  {
+    "thai": "ผมอยากพัฒนาภาษาไทยของผมครับ",
+    "eng": "I want to improve my Thai"
+  },
+  {
+    "thai": "ถ้าผมพูดผิด ช่วยแก้ให้ผมด้วยนะครับ",
+    "eng": "if I say something wrong, please correct me"
+  },
+  {
+    "thai": "คุณตามาจากจังหวัดอะไรครับ",
+    "eng": "which province are you from, grandpa"
+  },
+  {
+    "thai": "ที่นั่นมีอะไรพิเศษหรือมีของดีอะไรบ้างครับ",
+    "eng": "what's special there, what is it known for"
+  },
+  {
+    "thai": "คุณตาชอบอยู่ที่ไหนมากกว่ากันครับ ระหว่างกรุงเทพฯ กับสุรินทร์",
+    "eng": "where do you prefer living, Bangkok or Surin"
+  },
+  {
+    "thai": "คุณตาคิดว่าคนที่สุรินทร์กับคนที่กรุงเทพฯ ที่ไหนใจดีกว่ากันครับ",
+    "eng": "do you think people in Surin or Bangkok are kinder"
+  },
+  {
+    "thai": "เมื่อสิบถึงยี่สิบปีก่อน ชีวิตในกรุงเทพฯ เป็นยังไงบ้างครับคุณตา",
+    "eng": "what was life in Bangkok like ten or twenty years ago, grandpa"
+  },
+  {
+    "thai": "ในช่วงไม่กี่ปีที่ผ่านมา กรุงเทพฯ เปลี่ยนแปลงไปเยอะไหมครับ มีอะไรเปลี่ยนไปบ้างครับคุณตา",
+    "eng": "has Bangkok changed a lot in the last few years, what has changed"
+  },
+  {
+    "thai": "คุณตาชอบเล่นฟุตบอลไหมครับ แล้วทำไมคุณตาถึงชอบทีมแมนเชสเตอร์ ยูไนเต็ด ครับ",
+    "eng": "do you like playing football, grandpa, and why do you like Manchester United"
+  },
+  {
+    "thai": "โห คุณตาเก่งจังเลยครับ",
+    "eng": "wow, you're so good, grandpa"
+  },
+  {
+    "thai": "ถ่ายรูปด้วยกันไหมครับคุณตา",
+    "eng": "shall we take a photo together, grandpa"
+  },
+  {
+    "thai": "ขอโทษนะครับ เมื่อกี้ผมฟังไม่ทัน",
+    "eng": "sorry, I didn't catch that just now"
+  },
+  {
+    "thai": "คุณตาช่วยพูดช้าๆ หน่อยได้ไหมครับ",
+    "eng": "could you speak a bit slower, grandpa"
+  },
+  {
+    "thai": "ภาษาไทยผมยังไม่ค่อยเก่งนะครับ",
+    "eng": "my Thai isn't very good yet"
+  },
+  {
+    "thai": "คุณตาเข้าใจที่ผมพูดไหมครับ",
+    "eng": "do you understand what I'm saying, grandpa"
+  },
+  {
+    "thai": "ไม่เป็นไรครับ สบายมาก",
+    "eng": "no problem, it's fine"
+  },
+  {
+    "thai": "เมื่อก่อนคุณตาทำงานอะไรครับ",
+    "eng": "what did you do for work before, grandpa"
+  },
+  {
+    "thai": "สมัยก่อนกรุงเทพฯ เป็นยังไงบ้างครับ",
+    "eng": "what was Bangkok like in the old days"
+  },
+  {
+    "thai": "วันๆ หนึ่งคุณตาทำอะไรบ้างครับ",
+    "eng": "what do you do in a typical day, grandpa"
+  },
+  {
+    "thai": "คุณตาชอบดูมวยไหมครับ",
+    "eng": "do you like watching boxing, grandpa"
+  },
+  {
+    "thai": "คุณตาหิวหรือยังครับ",
+    "eng": "are you hungry yet, grandpa"
+  },
+  {
+    "thai": "คุณตากินเผ็ดได้ไหมครับ",
+    "eng": "can you eat spicy food, grandpa"
+  },
+  {
+    "thai": "อันนี้เรียกว่าอะไรครับ",
+    "eng": "what is this called"
+  },
+  {
+    "thai": "อันนี้กินยังไงครับ",
+    "eng": "how do you eat this"
+  },
+  {
+    "thai": "คุณตาชอบดื่มชาหรือกาแฟครับ",
+    "eng": "do you prefer tea or coffee, grandpa"
+  },
+  {
+    "thai": "ใกล้ถึงสุรินทร์หรือยังครับ",
+    "eng": "are we almost at Surin"
   }
 ]

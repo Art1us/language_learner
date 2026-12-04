@@ -1,13 +1,12 @@
 :root {
-  --bg: #f6f4ef; --card: #ffffff; --fg: #1d1d1b; --muted: #6b6a66; --line: #e3e0d8;
-  --accent: #2a6f97; --accent-fg: #fff; --ok: #2e7d4f; --bad: #b3372e; --warn: #9a6700;
-  --M: #2a6f97; --H: #b3372e; --L: #2e7d4f;
+  --bg: light-dark(#f6f4ef, #16181c); --card: light-dark(#ffffff, #22252b); --fg: light-dark(#1d1d1b, #ecebe6); --muted: light-dark(#6b6a66, #9b9a94); --line: light-dark(#e3e0d8, #34373e);
+  --accent: light-dark(#2a6f97, #6fb1d8); --accent-fg: light-dark(#fff, #0f1a22); --ok: light-dark(#2e7d4f, #6cc08b); --bad: light-dark(#b3372e, #ef7b72); --warn: light-dark(#9a6700, #e3b341);
+  --M: light-dark(#2a6f97, #6fb1d8); --H: light-dark(#b3372e, #ef7b72); --L: light-dark(#2e7d4f, #6cc08b);
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
-  color-scheme: light dark;
+  color-scheme: light dark; /* follows the system until the home-page toggle sets data-theme */
 }
-@media (prefers-color-scheme: dark) {
-  :root { --bg: #16181c; --card: #22252b; --fg: #ecebe6; --muted: #9b9a94; --line: #34373e; --accent: #6fb1d8; --accent-fg: #0f1a22; --ok: #6cc08b; --bad: #ef7b72; --warn: #e3b341; --M: #6fb1d8; --H: #ef7b72; --L: #6cc08b; }
-}
+[data-theme="light"] { color-scheme: light; }
+[data-theme="dark"] { color-scheme: dark; }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--fg); -webkit-font-smoothing: antialiased; }
 main { max-width: 560px; margin: 0 auto; padding: 16px; }
@@ -41,6 +40,7 @@ kbd { font: inherit; font-size: .7em; opacity: .6; border: 1px solid currentColo
 .bar > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }
 .bar .btn, .bar .muted { flex: none; }
 .bar .btn { padding: 8px 10px; }
+.bar h1 { min-width: 0; white-space: normal; text-align: left; font-size: clamp(1.2rem, 5.2vw, 2rem); } /* shrinks, then wraps, so the home header fits a phone */
 .big-letter { text-align: center; font-size: clamp(120px, 40vw, 180px); line-height: 1.3; position: relative; }
 
 .chips-group { margin-top: 12px; }
@@ -86,7 +86,7 @@ kbd { font: inherit; font-size: .7em; opacity: .6; border: 1px solid currentColo
 .seg { display: inline-flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 12px 0; }
 .seg button { font: inherit; min-height: 44px; padding: 8px 16px; border: 0; background: var(--card); color: var(--fg); cursor: pointer; }
 .seg button.on { background: var(--accent); color: var(--accent-fg); }
-.seg.lang { margin: 0; } .seg.lang button { min-height: 36px; padding: 4px 12px; font-size: .9rem; }
+.seg.lang { margin: 0 0 0 auto; flex: none; } .seg.lang button { min-height: 36px; padding: 4px 12px; font-size: .9rem; }
 .modes { display: grid; gap: 12px; }
 .mode { font: inherit; text-align: left; display: grid; gap: 4px; padding: 16px; border-radius: 16px; border: 1px solid var(--line); background: var(--card); color: var(--fg); cursor: pointer; }
 .mode strong { font-size: 1.2rem; }

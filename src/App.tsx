@@ -102,6 +102,14 @@ export default function App() {
   const [levels, setLevels] = useState([1, 2, 3])
   const [learnRev, setLearnRev] = useState(false)
   const [textbook, setTextbook] = useState(false)
+  // saved choice is applied by the inline script in index.html; no choice = follow the system
+  const [dark, setDark] = useState(() => { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches })
+  const setTheme = (d: boolean) => {
+    const t = d ? 'dark' : 'light'
+    document.documentElement.dataset.theme = t
+    try { localStorage.setItem('thai-consonants-theme', t) } catch { /* no storage */ }
+    setDark(d)
+  }
   useEffect(() => {
     document.documentElement.dataset.font = textbook ? 'textbook' : 'system'
     document.documentElement.dataset.lang = lang
@@ -155,6 +163,9 @@ export default function App() {
               </button>
             ))}
           </div>
+          <button className="btn subtle" aria-label={dark ? 'Switch to light theme' : 'Switch to dark theme'} onClick={() => setTheme(!dark)}>
+            {dark ? '☀️' : '🌙'}
+          </button>
         </header>
         <p className="muted">{km ? 'Word splitting' : '40 letters'} · progress saved in this browser</p>
         <div className="modes">

@@ -9036,6 +9036,12 @@
     "complexity": 1
   },
   {
+    "thai": "ช้อน",
+    "eng": "spoon",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
     "thai": "ถ่ายภาพ",
     "eng": "to take photos",
     "tier": 2,
@@ -10161,6 +10167,780 @@
     "thai": "ตีห้า",
     "eng": "5 am",
     "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ทิศตะวันออก",
+    "eng": "the east (direction)",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ยูเครน",
+    "eng": "Ukraine",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เคียฟ",
+    "eng": "Kyiv",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "แหละ",
+    "eng": "emphatic particle (exactly, indeed)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "นี่แหละ",
+    "eng": "this is it; exactly this",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เป็นกันเอง",
+    "eng": "friendly; easygoing",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ผิดๆ ถูกๆ",
+    "eng": "half right half wrong; haphazardly",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เหมือน",
+    "eng": "like; similar to; as if",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เหมือนกับ",
+    "eng": "just like; the same as",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "สื่อสาร",
+    "eng": "to communicate",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "จำเป็น",
+    "eng": "necessary",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ของใช้",
+    "eng": "everyday items; supplies",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "อาหารตามสั่ง",
+    "eng": "made-to-order food",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ราคาหลักสิบ",
+    "eng": "priced in the tens of baht",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ห้างสรรพสินค้า",
+    "eng": "department store",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ต่างๆ",
+    "eng": "various",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "โดยเฉพาะ",
+    "eng": "especially",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "แค่",
+    "eng": "just; only",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "แค่นี้",
+    "eng": "just this; that's all",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "สำคัญ",
+    "eng": "important",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "น่าจะ",
+    "eng": "probably; should be",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ไม่เป็นไร",
+    "eng": "never mind; it's okay",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "ไม่ต้องรีบ",
+    "eng": "no rush",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "ช่างมันเถอะ",
+    "eng": "forget it; let it be",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ตามสบาย",
+    "eng": "take it easy; as you like",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "แน่นอน",
+    "eng": "of course; certainly",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "แน่ๆ",
+    "eng": "for sure; definitely",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ทวีป",
+    "eng": "continent",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "ทวีปเอเชีย",
+    "eng": "Asia (continent)",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ทวีปยุโรป",
+    "eng": "Europe",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ทวีปแอฟริกา",
+    "eng": "Africa",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ทวีปออสเตรเลีย",
+    "eng": "Australia (continent)",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ทวีปแอนตาร์กติกา",
+    "eng": "Antarctica",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "สแกนดิเนเวีย",
+    "eng": "Scandinavia",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "รัสเซีย",
+    "eng": "Russia",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "มาเลเซีย",
+    "eng": "Malaysia",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "อินโดนีเซีย",
+    "eng": "Indonesia",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ประเทศเยอรมนี",
+    "eng": "Germany",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ประเทศอิตาลี",
+    "eng": "Italy",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ภาษาเยอรมัน",
+    "eng": "German (language)",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ประเทศโปรตุเกส",
+    "eng": "Portugal",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ประเทศเนเธอร์แลนด์",
+    "eng": "Netherlands",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ประเทศโปแลนด์",
+    "eng": "Poland",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ประเทศตุรกี",
+    "eng": "Turkey (country)",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ประเทศเม็กซิโก",
+    "eng": "Mexico",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ประเทศนิวซีแลนด์",
+    "eng": "New Zealand",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "โตเกียว",
+    "eng": "Tokyo",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "เวียงจันทน์",
+    "eng": "Vientiane",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "พนมเปญ",
+    "eng": "Phnom Penh",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "กัวลาลัมเปอร์",
+    "eng": "Kuala Lumpur",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ซิดนีย์",
+    "eng": "Sydney",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ภาค",
+    "eng": "region (of a country)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ภาคเหนือ",
+    "eng": "the North (of Thailand)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ภาคกลาง",
+    "eng": "the Central region",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ภาคอีสาน",
+    "eng": "Isan; the Northeast",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ภาคใต้",
+    "eng": "the South",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เชียงราย",
+    "eng": "Chiang Rai",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "กาญจนบุรี",
+    "eng": "Kanchanaburi",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "กระบี่",
+    "eng": "Krabi",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "เกาะเต่า",
+    "eng": "Koh Tao",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "เกาะพะงัน",
+    "eng": "Koh Phangan",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "เกาะช้าง",
+    "eng": "Koh Chang",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ดอยอินทนนท์",
+    "eng": "Doi Inthanon",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "เกาะพีพี",
+    "eng": "Koh Phi Phi",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "แม่น้ำ",
+    "eng": "river",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "แม่น้ำโขง",
+    "eng": "Mekong River",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "แม่น้ำเจ้าพระยา",
+    "eng": "Chao Phraya River",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "เพื่อ",
+    "eng": "for; in order to",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "คล้ายๆ",
+    "eng": "similar; kind of alike",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เสื้อราชปะแตน",
+    "eng": "Raj-pattern jacket (Thai formal wear)",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "โจงกระเบน",
+    "eng": "chong kraben (traditional wrap trousers)",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "เช่น",
+    "eng": "for example; such as",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "กว้าง",
+    "eng": "wide",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เมตร",
+    "eng": "metre",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "หาย",
+    "eng": "to disappear; to be lost; to recover",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ทันที",
+    "eng": "immediately",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เนื้อ",
+    "eng": "meat; flesh",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เมื่อ",
+    "eng": "when (conjunction)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เหงื่อ",
+    "eng": "sweat",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เลื่อน",
+    "eng": "to postpone; to slide",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เลือด",
+    "eng": "blood",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "นอนเล่น",
+    "eng": "to lie around; to lounge",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ขับรถเล่น",
+    "eng": "to go for a drive",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "กินเล่น",
+    "eng": "to snack; to eat for fun",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ถ่ายรูปเล่น",
+    "eng": "to take photos for fun",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "พูดเล่น",
+    "eng": "to joke; just kidding",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "คิดเล่นๆ",
+    "eng": "just idly thinking",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ทำเล่นๆ",
+    "eng": "to do half-heartedly; just for fun",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ถามเล่นๆ",
+    "eng": "just asking for fun",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ครอบครัว",
+    "eng": "family",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ประสบการณ์",
+    "eng": "experience",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "อิสระ",
+    "eng": "free; independent",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ค่อนข้าง",
+    "eng": "rather; quite",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เปลี่ยนเลน",
+    "eng": "to change lanes",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "กะทันหัน",
+    "eng": "sudden; abruptly",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ลื่นล้ม",
+    "eng": "to slip and fall",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "อาจ",
+    "eng": "may; might (formal)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ซึ่ง",
+    "eng": "which; that (formal relative)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "สิ่ง",
+    "eng": "thing (abstract)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ของฟรี",
+    "eng": "free stuff",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "หมวกกันน็อก",
+    "eng": "helmet",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "สากล",
+    "eng": "international; universal",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "โลก",
+    "eng": "world",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ควร",
+    "eng": "should; ought to",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ติดตัว",
+    "eng": "to carry on one's person",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ด่านตรวจ",
+    "eng": "checkpoint",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ตำรวจ",
+    "eng": "police",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "คุณตำรวจ",
+    "eng": "officer (polite address)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "มีสติ",
+    "eng": "to be mindful; to stay conscious",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สติ",
+    "eng": "consciousness; mindfulness",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ประมาท",
+    "eng": "careless; negligent",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ชมวิว",
+    "eng": "to enjoy the view",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ความทรงจำ",
+    "eng": "memory (a remembrance)",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ทรงจำ",
+    "eng": "to remember (formal)",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "อย่าง",
+    "eng": "like; such as; kind; in a ... manner",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ต้นตำรับ",
+    "eng": "original recipe; authentic",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "สูตร",
+    "eng": "recipe; formula",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "สองที่",
+    "eng": "for two (seats, servings)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "โค้ด",
+    "eng": "code",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "คุณตา",
+    "eng": "grandpa (maternal); polite address for an elderly man",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "คุณปู่",
+    "eng": "grandpa (paternal)",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เหล้า",
+    "eng": "liquor; alcohol",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ปั๊ม",
+    "eng": "gas station; pump",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ล้วนๆ",
+    "eng": "purely; entirely",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "มากกว่า",
+    "eng": "more than",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ฟุตบอล",
+    "eng": "football",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เมื่อกี้",
+    "eng": "just now",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เมื่อก่อน",
+    "eng": "before; formerly",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "สมัยก่อน",
+    "eng": "in the old days",
+    "tier": 2,
     "complexity": 2
   }
 ]
