@@ -5,9 +5,10 @@ import { playClip, preloadClip } from './speech'
 import { useKeys } from './ui'
 import { choicesFor, isReported, toggleReport } from './store'
 
-export type Vocab = { ch: string; meaning: string; tier?: number; complexity?: number; category?: string }
-const toCards = (xs: { thai: string; eng: string; tier?: number; complexity?: number; category?: string }[]): Vocab[] =>
-  xs.map((w) => ({ ch: w.thai, meaning: w.eng, tier: w.tier, complexity: w.complexity, category: w.category }))
+/** `ex`: an example sentence using the word, [Thai, English]. */
+export type Vocab = { ch: string; meaning: string; tier?: number; complexity?: number; category?: string; ex?: string[] }
+const toCards = (xs: { thai: string; eng: string; tier?: number; complexity?: number; category?: string; ex?: string[] }[]): Vocab[] =>
+  xs.map((w) => ({ ch: w.thai, meaning: w.eng, tier: w.tier, complexity: w.complexity, category: w.category, ex: w.ex }))
 export const VOCAB = toCards(words)
 export const PHRASES = toCards(phrases)
 
@@ -75,6 +76,12 @@ export function VocabMode({ word: w, reverse, choice, onDone }: { word: Vocab; r
         {!reverse && shown && <div className="info-name">{w.meaning}</div>}
         {thaiShown && <button className="btn icon" aria-label="Play word" onClick={play}>🔊 <kbd>␣</kbd></button>}
       </div>
+      {bothShown && w.ex && (
+        <p className="example">
+          <span className="thai">{w.ex[0].split(w.ch).flatMap((part, i) => (i ? [<mark key={i}>{w.ch}</mark>, part] : [part]))}</span>
+          <span className="muted">{w.ex[1]}</span>
+        </p>
+      )}
       {choice ? (
         <>
           <div className="options">

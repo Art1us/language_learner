@@ -37,6 +37,8 @@ kbd { font: inherit; font-size: .7em; opacity: .6; border: 1px solid currentColo
 .card { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 16px; margin-top: 12px; }
 .flag { position: absolute; top: 4px; right: 4px; min-width: 48px; }
 .flag[aria-pressed="true"] { color: var(--bad); }
+.example { display: grid; gap: 2px; margin: 12px 0 0; text-align: center; }
+.example .thai { font-size: 1.2rem; }
 .modal { width: min(90vw, 360px); padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); color: var(--fg); text-align: center; }
 .modal::backdrop { background: rgb(0 0 0 / .5); }
 .paused { text-align: center; padding: 60px 16px; cursor: pointer; }
