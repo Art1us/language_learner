@@ -111,6 +111,7 @@ export default function App() {
   const [cats, setCats] = useState([''])
   const [learnRev, setLearnRev] = useState(false)
   const [missN, setMissN] = useState(10)
+  const [choice, setChoice] = useState(false) // flashcards: pick from 4 options instead of grading yourself
   const [textbook, setTextbook] = useState(false)
   // saved choice is applied by the inline script in index.html; no choice = follow the system
   const [dark, setDark] = useState(() => { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches })
@@ -265,6 +266,11 @@ export default function App() {
         )}
         {(m === 'learn' || m === 'failed') && <Seg label="Direction" opts={[false, true]} on={(r) => r === learnRev} pick={setLearnRev} name={(r) => (r ? 'English → Thai' : 'Thai → English')} />}
         {!progressive && <Seg label={m === 'failed' ? 'How many of the worst' : 'Cards per round'} opts={SIZES} on={(n) => n === size} pick={setSize} name={(n) => (n === Infinity ? 'All' : String(n))} />}
+        {FLASH[m] && (
+          <label className="toggle">
+            <input type="checkbox" checked={choice} onChange={(e) => setChoice(e.target.checked)} /> Multiple choice: pick from 4 options
+          </label>
+        )}
         {m === 'names' && (
           <label className="toggle">
             <input type="checkbox" checked={reverse} onChange={(e) => setReverse(e.target.checked)} /> Show name, pick the letter
@@ -354,7 +360,7 @@ export default function App() {
             {inPlay(pool, mode).length} / {pool.length} in play
           </span>
         </header>
-        {mode === 'drill' ? <DrillMode key={n} letter={letter as Letter} onDone={onDone} /> : <VocabMode key={n} word={letter as Vocab} reverse={learnRev} onDone={onDone} />}
+        {mode === 'drill' ? <DrillMode key={n} letter={letter as Letter} onDone={onDone} /> : <VocabMode key={n} word={letter as Vocab} reverse={learnRev} choice={choice} onDone={onDone} />}
       </main>
     )
   }
@@ -417,7 +423,7 @@ export default function App() {
             {mode === 'tones' && <ToneMode key={key} word={letter as ToneWord} onDone={onDone} />}
             {mode === 'vowels' && <VowelMode key={key} vowel={letter as Vowel} onDone={onDone} />}
             {mode === 'split' && <SplitMode key={key} sentence={letter as Sentence} onDone={onDone} />}
-            {FLASH[mode] && <VocabMode key={key} word={letter as Vocab} reverse={mode === 'learn' || mode === 'failed' ? learnRev : mode.endsWith('rev')} onDone={onDone} />}
+            {FLASH[mode] && <VocabMode key={key} word={letter as Vocab} reverse={mode === 'learn' || mode === 'failed' ? learnRev : mode.endsWith('rev')} choice={choice} onDone={onDone} />}
           </>
         )}
       </main>

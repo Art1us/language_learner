@@ -157,3 +157,15 @@ export const shuffle = <T,>(xs: T[]) => {
   }
   return a
 }
+
+const senses = (eng: string) => eng.toLowerCase().replace(/\([^)]*\)/g, '').split(/[;,/]/).map((s) => s.replace(/^\s*(to|a|an|the)\s+/, '').trim()).filter(Boolean)
+/**
+ * The word and 3 wrong answers, shuffled. Wrong answers come from the same deck and, where possible, the same
+ * category (General words: the same tier), so they are plausible; none shares an English sense with the word.
+ */
+export function choicesFor<T extends Item & { meaning: string; category?: string; tier?: number }>(w: T, deck: T[]): T[] {
+  const mine = senses(w.meaning)
+  const ok = deck.filter((d) => d !== w && !senses(d.meaning).some((s) => mine.includes(s)))
+  const near = ok.filter((d) => d.category === w.category && (!!w.category || d.tier === w.tier))
+  return shuffle([w, ...[...new Set([...shuffle(near), ...shuffle(ok)])].slice(0, 3)])
+}
