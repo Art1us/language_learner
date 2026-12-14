@@ -354,13 +354,6 @@
     "category": "food"
   },
   {
-    "thai": "ดำ",
-    "eng": "black",
-    "tier": 2,
-    "complexity": 1,
-    "category": "colour"
-  },
-  {
     "thai": "สีดำ",
     "eng": "black (color)",
     "tier": 2,
@@ -912,13 +905,6 @@
     "complexity": 2
   },
   {
-    "thai": "ศุกร์",
-    "eng": "Friday",
-    "tier": 2,
-    "complexity": 3,
-    "category": "date"
-  },
-  {
     "thai": "ศิลปะ",
     "eng": "art",
     "tier": 3,
@@ -1129,13 +1115,6 @@
     "category": "food"
   },
   {
-    "thai": "ขาว",
-    "eng": "white",
-    "tier": 2,
-    "complexity": 1,
-    "category": "colour"
-  },
-  {
     "thai": "ขายบ้าน",
     "eng": "house for sale",
     "tier": 3,
@@ -1303,12 +1282,6 @@
     "tier": 4,
     "complexity": 1,
     "category": "food"
-  },
-  {
-    "thai": "มั้ย",
-    "eng": "question particle (colloquial)",
-    "tier": 1,
-    "complexity": 1
   },
   {
     "thai": "จะ",
@@ -1934,12 +1907,6 @@
   {
     "thai": "กิ่ง",
     "eng": "branch",
-    "tier": 4,
-    "complexity": 1
-  },
-  {
-    "thai": "ยิน",
-    "eng": "to hear",
     "tier": 4,
     "complexity": 1
   },
@@ -3198,13 +3165,6 @@
     "category": "location"
   },
   {
-    "thai": "กรุงเทพ",
-    "eng": "Bangkok",
-    "tier": 2,
-    "complexity": 2,
-    "category": "location"
-  },
-  {
     "thai": "มหา",
     "eng": "great",
     "tier": 4,
@@ -3590,18 +3550,6 @@
     "complexity": 2
   },
   {
-    "thai": "ไม่ค่อยดีเท่าไร",
-    "eng": "not that good",
-    "tier": 3,
-    "complexity": 2
-  },
-  {
-    "thai": "เท่าไร",
-    "eng": "how much",
-    "tier": 2,
-    "complexity": 1
-  },
-  {
     "thai": "กี่เปอร์เซ็นต์",
     "eng": "what percent?",
     "tier": 3,
@@ -3705,13 +3653,6 @@
     "eng": "sleeping",
     "tier": 4,
     "complexity": 1
-  },
-  {
-    "thai": "การออกกำลังกาย",
-    "eng": "exercise",
-    "tier": 2,
-    "complexity": 2,
-    "category": "body"
   },
   {
     "thai": "การประชุม",
@@ -4298,18 +4239,6 @@
     "complexity": 1
   },
   {
-    "thai": "ใช่มั้ย",
-    "eng": "right? (colloquial)",
-    "tier": 2,
-    "complexity": 1
-  },
-  {
-    "thai": "ใช่ไหมครับ",
-    "eng": "right? (polite)",
-    "tier": 2,
-    "complexity": 1
-  },
-  {
     "thai": "ครับผม",
     "eng": "yes (polite, male)",
     "tier": 2,
@@ -4398,12 +4327,6 @@
   {
     "thai": "ไหม",
     "eng": "question particle",
-    "tier": 1,
-    "complexity": 1
-  },
-  {
-    "thai": "ได้ไหมครับ",
-    "eng": "can I? / is it possible? (polite)",
     "tier": 1,
     "complexity": 1
   },
@@ -5080,13 +5003,6 @@
     "category": "number"
   },
   {
-    "thai": "หนึ่งหมื่น",
-    "eng": "ten thousand",
-    "tier": 3,
-    "complexity": 2,
-    "category": "number"
-  },
-  {
     "thai": "ห้าหมื่น",
     "eng": "fifty thousand",
     "tier": 3,
@@ -5195,13 +5111,6 @@
     "tier": 1,
     "complexity": 1,
     "category": "food"
-  },
-  {
-    "thai": "เหลือง",
-    "eng": "yellow",
-    "tier": 2,
-    "complexity": 2,
-    "category": "colour"
   },
   {
     "thai": "สูง",
@@ -6227,13 +6136,6 @@
     "complexity": 2
   },
   {
-    "thai": "หิวข้าว",
-    "eng": "hungry",
-    "tier": 1,
-    "complexity": 1,
-    "category": "food"
-  },
-  {
     "thai": "ว่ายน้ำ",
     "eng": "to swim",
     "tier": 2,
@@ -6317,13 +6219,6 @@
   {
     "thai": "สีฟ้า",
     "eng": "blue",
-    "tier": 1,
-    "complexity": 1,
-    "category": "colour"
-  },
-  {
-    "thai": "แดง",
-    "eng": "red",
     "tier": 1,
     "complexity": 1,
     "category": "colour"
@@ -6546,13 +6441,6 @@
     "eng": "traffic",
     "tier": 3,
     "complexity": 3,
-    "category": "transport"
-  },
-  {
-    "thai": "จราจร",
-    "eng": "traffic",
-    "tier": 3,
-    "complexity": 2,
     "category": "transport"
   },
   {
@@ -10134,13 +10022,6 @@
     "complexity": 2
   },
   {
-    "thai": "เมื่อคืนนี้",
-    "eng": "last night",
-    "tier": 2,
-    "complexity": 3,
-    "category": "time"
-  },
-  {
     "thai": "แถม",
     "eng": "plus, as a bonus",
     "tier": 2,
@@ -10868,13 +10749,6 @@
     "complexity": 1
   },
   {
-    "thai": "ทวีปเอเชีย",
-    "eng": "Asia (continent)",
-    "tier": 3,
-    "complexity": 3,
-    "category": "location"
-  },
-  {
     "thai": "ทวีปยุโรป",
     "eng": "Europe",
     "tier": 3,
@@ -10968,13 +10842,6 @@
   {
     "thai": "ประเทศโปแลนด์",
     "eng": "Poland",
-    "tier": 3,
-    "complexity": 3,
-    "category": "location"
-  },
-  {
-    "thai": "ประเทศตุรกี",
-    "eng": "Turkey (country)",
     "tier": 3,
     "complexity": 3,
     "category": "location"
@@ -12255,13 +12122,6 @@
     "complexity": 1
   },
   {
-    "thai": "ครู่",
-    "eng": "a moment (as in สักครู่)",
-    "tier": 3,
-    "complexity": 1,
-    "category": "time"
-  },
-  {
     "thai": "สักพัก",
     "eng": "a while",
     "tier": 2,
@@ -12920,13 +12780,6 @@
     "eng": "union",
     "tier": 4,
     "complexity": 3
-  },
-  {
-    "thai": "สหรัฐ",
-    "eng": "United States (short)",
-    "tier": 3,
-    "complexity": 2,
-    "category": "location"
   },
   {
     "thai": "ทรัพย์สินของรัฐ",
