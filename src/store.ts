@@ -63,6 +63,21 @@ export const worst = <T extends Item>(mode: Mode, pool: T[], n = 20) =>
     .sort((a, b) => stat(mode, b.ch)[1] - stat(mode, a.ch)[1])
     .slice(0, n)
 
+/** Cards reported for a bad translation, by Thai text. Feedback, not progress: a reset leaves them. */
+const RKEY = KEY + '-reported'
+let reported: string[] = (() => {
+  try {
+    const r = JSON.parse(localStorage.getItem(RKEY) ?? '')
+    if (Array.isArray(r)) return r
+  } catch { /* fresh */ }
+  return []
+})()
+export const isReported = (ch: string) => reported.includes(ch)
+export function toggleReport(ch: string) {
+  reported = isReported(ch) ? reported.filter((x) => x !== ch) : [...reported, ch]
+  try { localStorage.setItem(RKEY, JSON.stringify(reported)) } catch { /* no storage */ }
+}
+
 export const mastered = (mode: Mode) => Object.values(progress[mode]).filter((b) => b >= 4).length
 
 /** Forget one exercise's boxes, answer counts and in-memory spacing history. */

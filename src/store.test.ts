@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { LETTERS } from './data'
 import { clipFile } from './data'
-import { drillNext, inPlay, record, reset, resetMode, stat, worst } from './store'
+import { drillNext, inPlay, isReported, record, reset, resetMode, stat, toggleReport, worst } from './store'
 
 const pool = LETTERS.slice(0, 5)
 
@@ -69,6 +69,14 @@ it('worst lists items missed twice or more, most missed first, until they are kn
   expect(stat('vocab', b.ch)).toEqual([6, 3])
   resetMode('vocab')
   expect(worst('vocab', pool)).toEqual([])
+})
+
+it('a reported card stays reported through a progress reset, until toggled off', () => {
+  toggleReport('กา')
+  reset()
+  expect(isReported('กา')).toBe(true)
+  toggleReport('กา')
+  expect(isReported('กา')).toBe(false)
 })
 
 it('clipFile stays under the filename limit for long sentences', () => {

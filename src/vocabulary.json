@@ -207,7 +207,8 @@
     "thai": "ลาว",
     "eng": "Laos",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "country"
   },
   {
     "thai": "เกาะ",
@@ -711,7 +712,8 @@
     "thai": "ญี่ปุ่น",
     "eng": "Japan",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "country"
   },
   {
     "thai": "รวย",
@@ -1569,7 +1571,8 @@
     "thai": "เมืองไทย",
     "eng": "Thailand",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "country"
   },
   {
     "thai": "ประเทศ",
@@ -1581,7 +1584,8 @@
     "thai": "ประเทศไทย",
     "eng": "Thailand",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "ตัว",
@@ -1935,7 +1939,8 @@
     "thai": "กรุงเทพฯ",
     "eng": "Bangkok",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "กระเป๋า",
@@ -2937,13 +2942,15 @@
     "thai": "ประเทศจีน",
     "eng": "China",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "จีน",
     "eng": "Chinese; China",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "country"
   },
   {
     "thai": "ตอนนี้",
@@ -3033,13 +3040,15 @@
     "thai": "กรุงเทพมหานคร",
     "eng": "Bangkok (full name)",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "city"
   },
   {
     "thai": "กรุงเทพ",
     "eng": "Bangkok",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "มหา",
@@ -3897,7 +3906,8 @@
     "thai": "พม่า",
     "eng": "Myanmar",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "พระ",
@@ -4113,7 +4123,8 @@
     "thai": "อังกฤษ",
     "eng": "England; English",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "กุญแจรถ",
@@ -6081,7 +6092,8 @@
     "thai": "อเมริกา",
     "eng": "America",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "อเมริกัน",
@@ -6105,19 +6117,22 @@
     "thai": "บราซิล",
     "eng": "Brazil",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "แคนาดา",
     "eng": "Canada",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "นิวยอร์ก",
     "eng": "New York",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "city"
   },
   {
     "thai": "โตรอนโต",
@@ -6135,7 +6150,8 @@
     "thai": "อยุธยา",
     "eng": "Ayutthaya",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "city"
   },
   {
     "thai": "ทั่วโลก",
@@ -6567,7 +6583,8 @@
     "thai": "เชียงใหม่",
     "eng": "Chiang Mai",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "ทั้งหมด",
@@ -6765,7 +6782,8 @@
     "thai": "พัทยา",
     "eng": "Pattaya",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "ใช้เวลา",
@@ -6939,7 +6957,8 @@
     "thai": "สเปน",
     "eng": "Spain",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "country"
   },
   {
     "thai": "ภาษาสเปน",
@@ -7653,7 +7672,8 @@
     "thai": "สุรินทร์",
     "eng": "Surin (province)",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "นิดนึง",
@@ -8955,7 +8975,8 @@
     "thai": "ตุรกี",
     "eng": "Turkey",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "เทา",
@@ -9249,7 +9270,8 @@
     "thai": "สหรัฐอเมริกา",
     "eng": "United States",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "อเมริกาใต้",
@@ -9405,7 +9427,8 @@
     "thai": "ฮานอย",
     "eng": "Hanoi",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "ป่ะ",
@@ -10179,13 +10202,15 @@
     "thai": "ยูเครน",
     "eng": "Ukraine",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "เคียฟ",
     "eng": "Kyiv",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "แหละ",
@@ -10377,31 +10402,36 @@
     "thai": "รัสเซีย",
     "eng": "Russia",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "มาเลเซีย",
     "eng": "Malaysia",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "อินโดนีเซีย",
     "eng": "Indonesia",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "ประเทศเยอรมนี",
     "eng": "Germany",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "ประเทศอิตาลี",
     "eng": "Italy",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "ภาษาเยอรมัน",
@@ -10413,67 +10443,78 @@
     "thai": "ประเทศโปรตุเกส",
     "eng": "Portugal",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "ประเทศเนเธอร์แลนด์",
     "eng": "Netherlands",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "ประเทศโปแลนด์",
     "eng": "Poland",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "ประเทศตุรกี",
     "eng": "Turkey (country)",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "ประเทศเม็กซิโก",
     "eng": "Mexico",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "ประเทศนิวซีแลนด์",
     "eng": "New Zealand",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "country"
   },
   {
     "thai": "โตเกียว",
     "eng": "Tokyo",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "เวียงจันทน์",
     "eng": "Vientiane",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "city"
   },
   {
     "thai": "พนมเปญ",
     "eng": "Phnom Penh",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "กัวลาลัมเปอร์",
     "eng": "Kuala Lumpur",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "city"
   },
   {
     "thai": "ซิดนีย์",
     "eng": "Sydney",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "ภาค",
@@ -10509,19 +10550,22 @@
     "thai": "เชียงราย",
     "eng": "Chiang Rai",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "กาญจนบุรี",
     "eng": "Kanchanaburi",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "city"
   },
   {
     "thai": "กระบี่",
     "eng": "Krabi",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "city"
   },
   {
     "thai": "เกาะเต่า",
@@ -12027,7 +12071,8 @@
     "thai": "ฝรั่งเศส",
     "eng": "France; French",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "พริกหวาน",
@@ -12051,13 +12096,15 @@
     "thai": "ฉะเชิงเทรา",
     "eng": "Chachoengsao",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "city"
   },
   {
     "thai": "กำแพงเพชร",
     "eng": "Kamphaeng Phet",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "city"
   },
   {
     "thai": "ทั้ง",
@@ -12273,7 +12320,8 @@
     "thai": "สหรัฐ",
     "eng": "United States (short)",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "country"
   },
   {
     "thai": "ทรัพย์สินของรัฐ",

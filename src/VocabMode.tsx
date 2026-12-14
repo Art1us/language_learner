@@ -3,10 +3,11 @@ import words from './vocabulary.json'
 import phrases from './phrases.json'
 import { playClip, preloadClip } from './speech'
 import { useKeys } from './ui'
+import { isReported, toggleReport } from './store'
 
-export type Vocab = { ch: string; meaning: string; tier?: number; complexity?: number }
-const toCards = (xs: { thai: string; eng: string; tier?: number; complexity?: number }[]): Vocab[] =>
-  xs.map((w) => ({ ch: w.thai, meaning: w.eng, tier: w.tier, complexity: w.complexity }))
+export type Vocab = { ch: string; meaning: string; tier?: number; complexity?: number; category?: string }
+const toCards = (xs: { thai: string; eng: string; tier?: number; complexity?: number; category?: string }[]): Vocab[] =>
+  xs.map((w) => ({ ch: w.thai, meaning: w.eng, tier: w.tier, complexity: w.complexity, category: w.category }))
 export const VOCAB = toCards(words)
 export const PHRASES = toCards(phrases)
 
@@ -26,10 +27,14 @@ export function VocabMode({ word: w, reverse, onDone }: { word: Vocab; reverse: 
   const [answer, setAnswer] = useState<boolean>()
   const play = () => playClip(w.ch, w.ch)
   const thaiShown = !reverse || answer !== undefined
+  const bothShown = reverse ? thaiShown : shown // the translation can be judged only once both sides are up
+  const [flagged, setFlagged] = useState(() => isReported(w.ch))
+  const report = () => { toggleReport(w.ch); setFlagged(!flagged) }
   useEffect(() => { preloadClip(w.ch) }, [w.ch])
 
   useKeys((k, e) => {
     if (k === 'Space') { e.preventDefault(); if (thaiShown) play() }
+    else if (k === 'R') { if (bothShown) report() }
     else if (reverse) {
       if (answer === undefined) { if (k === '1') setAnswer(true); else if (k === '2') setAnswer(false) }
       else if (k === 'Enter') onDone(answer)
@@ -57,6 +62,13 @@ export function VocabMode({ word: w, reverse, onDone }: { word: Vocab; reverse: 
         )
       ) : shown ? <Buttons onDone={onDone} /> : (
         <button className="btn primary wide" onClick={() => setShown(true)}>Show meaning <kbd>↵</kbd></button>
+      )}
+      {bothShown && (
+        <div className="reset">
+          <button className="btn subtle small" aria-pressed={flagged} onClick={report}>
+            {flagged ? '⚑ Reported · undo' : '⚑ Bad translation'} <kbd>R</kbd>
+          </button>
+        </div>
       )}
     </div>
   )
