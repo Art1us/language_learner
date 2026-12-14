@@ -1129,7 +1129,7 @@
   },
   {
     "thai": "ถูก",
-    "eng": "cheap; correct",
+    "eng": "cheap; correct; passive marker (ถูก + verb)",
     "tier": 1,
     "complexity": 2
   },
@@ -1531,7 +1531,7 @@
   },
   {
     "thai": "เสีย",
-    "eng": "broken; to lose",
+    "eng": "broken; to lose; spoiled; to pass away",
     "tier": 2,
     "complexity": 2
   },
@@ -2419,7 +2419,7 @@
   },
   {
     "thai": "จน",
-    "eng": "poor",
+    "eng": "poor; until; to the point that",
     "tier": 3,
     "complexity": 2
   },
@@ -7687,7 +7687,7 @@
   },
   {
     "thai": "พอ",
-    "eng": "enough",
+    "eng": "enough; as soon as (พอ...ก็)",
     "tier": 1,
     "complexity": 1
   },
@@ -10941,6 +10941,1416 @@
     "thai": "สมัยก่อน",
     "eng": "in the old days",
     "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ของชำร่วย",
+    "eng": "wedding favour; souvenir gift",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "โปรยทาน",
+    "eng": "coins scattered as alms (ordination custom)",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "รูป",
+    "eng": "classifier for monks; picture",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "พระสงฆ์",
+    "eng": "Buddhist monk (formal)",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "เจดีย์",
+    "eng": "chedi; stupa",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ดอก",
+    "eng": "classifier for flowers and keys",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ลำ",
+    "eng": "classifier for boats and planes",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เส้น",
+    "eng": "classifier for noodles, roads, lines; line",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ฉบับ",
+    "eng": "classifier for letters, documents; edition",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ตู้เสื้อผ้า",
+    "eng": "wardrobe",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ตู้",
+    "eng": "cabinet; cupboard",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "กระเป๋าเป้",
+    "eng": "backpack",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "พัดลม",
+    "eng": "fan (electric)",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "พัดลมเพดาน",
+    "eng": "ceiling fan",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ดาดฟ้า",
+    "eng": "rooftop",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "บาร์บนดาดฟ้า",
+    "eng": "rooftop bar",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "กินข้าว",
+    "eng": "to eat (a meal)",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "บ้านเกิด",
+    "eng": "hometown",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ต่างจังหวัด",
+    "eng": "the provinces (outside Bangkok); upcountry",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ถอยออก",
+    "eng": "to step back; to back out",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "คม",
+    "eng": "sharp",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "น้องชาย",
+    "eng": "younger brother",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "สระว่ายน้ำ",
+    "eng": "swimming pool",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "สระผม",
+    "eng": "to wash one's hair",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สร้อย",
+    "eng": "necklace",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ทรุด",
+    "eng": "to sink; to collapse; to deteriorate",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "แทรก",
+    "eng": "to insert; to squeeze in",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "แทรกคิว",
+    "eng": "to cut in line",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "พุทรา",
+    "eng": "jujube",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "โน่น",
+    "eng": "over there (far)",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "โน้น",
+    "eng": "that (far away, after a noun)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ทางโน่น",
+    "eng": "over that way",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ที่นั่งว่าง",
+    "eng": "vacant seat",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "น้ำนม",
+    "eng": "milk",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ชานม",
+    "eng": "milk tea",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ปลอม",
+    "eng": "fake; counterfeit",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ดอกไม้ปลอม",
+    "eng": "artificial flowers",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "กฎ",
+    "eng": "rule",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ข้อ",
+    "eng": "item; clause; classifier for rules, questions",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ได้ยิน",
+    "eng": "to hear",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "บิลเลียด",
+    "eng": "billiards",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "วิศวกร",
+    "eng": "engineer",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เพิ่ง",
+    "eng": "just (recently)",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เจ้าของ",
+    "eng": "owner",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ลูกค้าประจำ",
+    "eng": "regular customer",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เป็นหวัด",
+    "eng": "to have a cold",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "วันเวย์",
+    "eng": "one-way (street)",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ตื่น",
+    "eng": "to wake up",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "บะหมี่",
+    "eng": "egg noodles",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "แผนก",
+    "eng": "department (of a company)",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "เป้าหมาย",
+    "eng": "goal; target",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ย้ายมา",
+    "eng": "to move here",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สับ",
+    "eng": "to mince; to chop",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "โปรด",
+    "eng": "favourite; please (formal)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "นัดพบ",
+    "eng": "meeting point; to meet by appointment",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ชายหาด",
+    "eng": "beach",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สุขุมวิท",
+    "eng": "Sukhumvit",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "อินเทอร์เน็ต",
+    "eng": "internet",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "ตั้งแต่",
+    "eng": "since; from (a time)",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ลงจอด",
+    "eng": "to land (aircraft)",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ร้องเพลง",
+    "eng": "to sing",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "สมัคร",
+    "eng": "to apply; to register",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สมัครสมาชิก",
+    "eng": "to sign up; to register as a member",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ระยะ",
+    "eng": "distance; period; stage",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "ระยะทาง",
+    "eng": "distance (of a journey)",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ค่าไฟ",
+    "eng": "electricity bill",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "นาฬิกา",
+    "eng": "clock; watch",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "อนาคต",
+    "eng": "future",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "อดีต",
+    "eng": "past",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เจ็บคอ",
+    "eng": "sore throat",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ประโยค",
+    "eng": "sentence",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ประหยัด",
+    "eng": "economical; to save (money, fuel)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สุก",
+    "eng": "ripe; cooked",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "นวดเท้า",
+    "eng": "foot massage",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "จอง",
+    "eng": "to book; to reserve",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ข้อมูล",
+    "eng": "information; data",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เดือด",
+    "eng": "boiling",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ตัดสินใจ",
+    "eng": "to decide",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เตรียม",
+    "eng": "to prepare",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เต็ม",
+    "eng": "full",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "เต็มถัง",
+    "eng": "full tank",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "แบต",
+    "eng": "battery (short)",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "อิ่ม",
+    "eng": "full (from eating)",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "สวนลุมฯ",
+    "eng": "Lumphini Park",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "คล่อง",
+    "eng": "fluent; skilful",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เช้าตรู่",
+    "eng": "early morning; dawn",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ดอย",
+    "eng": "mountain (northern Thai)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "อำเภอ",
+    "eng": "district",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "อำเภอดอยสะเก็ด",
+    "eng": "Doi Saket district",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "ออกบิณฑบาต",
+    "eng": "to go on the alms round",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "บัญชี",
+    "eng": "account",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ปฏิเสธ",
+    "eng": "to refuse; to deny",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "บังคับ",
+    "eng": "to force; to compel",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "โดน",
+    "eng": "to get hit by; to suffer (passive, bad)",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ท้าย",
+    "eng": "rear; end",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "วันสุดท้าย",
+    "eng": "the last day",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เอง",
+    "eng": "oneself; just; only (softener)",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ดึก",
+    "eng": "late at night",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ดึกแล้ว",
+    "eng": "it's late",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "นอนดึก",
+    "eng": "to stay up late",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ทำงานดึก",
+    "eng": "to work late",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เถอะ",
+    "eng": "particle: go ahead; let's",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "เสียเงิน",
+    "eng": "to waste money; to spend money",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เสียเวลา",
+    "eng": "waste of time",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เสียดาย",
+    "eng": "what a pity; to regret",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เสียสุขภาพ",
+    "eng": "bad for one's health",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เสียแล้ว",
+    "eng": "broken; spoiled",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เสียชีวิต",
+    "eng": "to pass away",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ทำเสีย",
+    "eng": "to break something; to ruin",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เผลอ",
+    "eng": "accidentally; absent-mindedly",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ปิ้ง",
+    "eng": "to toast; to grill",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ขนมปังปิ้ง",
+    "eng": "toast",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "คลายร้อน",
+    "eng": "to cool off",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "เวลานอก",
+    "eng": "time-out",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "งีบ",
+    "eng": "nap",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ซัก",
+    "eng": "to wash (clothes); colloquial spelling of สัก",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ครู่",
+    "eng": "a moment (as in สักครู่)",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "สักพัก",
+    "eng": "a while",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สักวัน",
+    "eng": "someday",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "คริสต์มาส",
+    "eng": "Christmas",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ละเอียด",
+    "eng": "detailed; meticulous",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "แถวๆ",
+    "eng": "around; roughly near",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เสาร์นี้",
+    "eng": "this Saturday",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เท่ากัน",
+    "eng": "equal; the same",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "อะไรก็ได้",
+    "eng": "anything is fine",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "ที่ไหนก็ได้",
+    "eng": "anywhere is fine",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "เมื่อไหร่ก็ได้",
+    "eng": "anytime is fine",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "ใครก็ได้",
+    "eng": "anyone is fine",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ยังไงก็ได้",
+    "eng": "any way is fine",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "กี่โมงก็ได้",
+    "eng": "any time of day is fine",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "แบบไหนก็ได้",
+    "eng": "any kind is fine",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "สีชมพู",
+    "eng": "pink",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "สีม่วง",
+    "eng": "purple",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "หมวกแก็ป",
+    "eng": "cap (hat)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "บรรยากาศ",
+    "eng": "atmosphere; ambience",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "อบอุ่น",
+    "eng": "warm; cozy",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "อบอุ่นดี",
+    "eng": "nice and warm",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ขึ้นไป",
+    "eng": "to go up",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "อยู่ชั้นไหน",
+    "eng": "on which floor",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "เบนซ์",
+    "eng": "Mercedes-Benz",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ปอร์เช่",
+    "eng": "Porsche",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "วอลโว่",
+    "eng": "Volvo",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "บีเอ็มดับเบิลยู",
+    "eng": "BMW",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ฮุนได",
+    "eng": "Hyundai",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "เกีย",
+    "eng": "Kia",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "โตโยต้า",
+    "eng": "Toyota",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "มาสด้า",
+    "eng": "Mazda",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ซูซูกิ",
+    "eng": "Suzuki",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "กำแพง",
+    "eng": "wall (outer, fence)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "หลังคา",
+    "eng": "roof",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ป้ายทะเบียน",
+    "eng": "licence plate",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "ทะเบียน",
+    "eng": "registration",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ทะเบียนสมรส",
+    "eng": "marriage certificate",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "สมรส",
+    "eng": "to marry (formal)",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "ทะเบียนบ้าน",
+    "eng": "house registration book",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ผนัง",
+    "eng": "wall (interior)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "กำแพงเมืองจีน",
+    "eng": "the Great Wall of China",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "เท่",
+    "eng": "cool; stylish",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "กระเบื้อง",
+    "eng": "tile",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "สีเงิน",
+    "eng": "silver (colour)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สีทอง",
+    "eng": "gold (colour)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ครึ้มๆ",
+    "eng": "overcast; gloomy",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "เงียบสงบ",
+    "eng": "peaceful; tranquil",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เรียบง่าย",
+    "eng": "simple; plain",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เก๋ง",
+    "eng": "sedan (รถเก๋ง)",
+    "tier": 3,
+    "complexity": 1
+  },
+  {
+    "thai": "ชิลดี",
+    "eng": "nice and chill",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สวยดี",
+    "eng": "quite pretty",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "บรรยากาศดี",
+    "eng": "nice atmosphere",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เงียบสงบดี",
+    "eng": "nicely peaceful",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "อร่อยดี",
+    "eng": "quite tasty",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เย็นดี",
+    "eng": "nice and cool",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สะดวกดี",
+    "eng": "quite convenient",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ง่ายดี",
+    "eng": "nice and easy",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "คุ้มดี",
+    "eng": "good value",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "น่าสนใจดี",
+    "eng": "quite interesting",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "มะขาม",
+    "eng": "tamarind",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "มะกอก",
+    "eng": "olive",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "มะกรูด",
+    "eng": "kaffir lime",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "มะเขือ",
+    "eng": "eggplant",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "มันฝรั่ง",
+    "eng": "potato",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ฝรั่งเศส",
+    "eng": "France; French",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "พริกหวาน",
+    "eng": "bell pepper",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ต้นหอม",
+    "eng": "spring onion",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "เห็ดหอม",
+    "eng": "shiitake mushroom",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ฉะเชิงเทรา",
+    "eng": "Chachoengsao",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "กำแพงเพชร",
+    "eng": "Kamphaeng Phet",
+    "tier": 3,
+    "complexity": 3
+  },
+  {
+    "thai": "ทั้ง",
+    "eng": "both; whole; all of",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ทั้งบ้าน",
+    "eng": "the whole house",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "พร้อมกัน",
+    "eng": "at the same time; together",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ขยัน",
+    "eng": "hardworking",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "แม้",
+    "eng": "even though (formal)",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "แม้แต่",
+    "eng": "even (not even)",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สำเร็จ",
+    "eng": "to succeed; accomplished",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ทำสำเร็จ",
+    "eng": "to accomplish",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "รับสาย",
+    "eng": "to answer the phone",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "กินหมด",
+    "eng": "to eat it all",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "แบตหมด",
+    "eng": "battery dead",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เวลาหมด",
+    "eng": "time's up",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ของหมด",
+    "eng": "sold out",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เงินหมด",
+    "eng": "out of money",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "หมดแรง",
+    "eng": "exhausted",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "หมดหวัง",
+    "eng": "hopeless",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "หมดอารมณ์",
+    "eng": "lost the mood",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "เงินเดือน",
+    "eng": "salary",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "ปลายเดือน",
+    "eng": "end of the month",
+    "tier": 2,
+    "complexity": 3
+  },
+  {
+    "thai": "จบ",
+    "eng": "to end; to finish; to graduate",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ไม่ต้องเกรงใจ",
+    "eng": "don't feel you're imposing",
+    "tier": 1,
+    "complexity": 3
+  },
+  {
+    "thai": "รบกวน",
+    "eng": "to bother; to disturb",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "กล้า",
+    "eng": "to dare",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ไม่กล้า",
+    "eng": "don't dare",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "บ่น",
+    "eng": "to complain; to grumble",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "ลื่น",
+    "eng": "slippery",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เลี้ยง",
+    "eng": "to treat (pay for someone); to raise",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "ลบ",
+    "eng": "to delete; to erase",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "เกลือ",
+    "eng": "salt",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "แทน",
+    "eng": "instead of; in place of",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "เหยียบ",
+    "eng": "to step on",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "โอนเงิน",
+    "eng": "to transfer money",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "น้ำผึ้ง",
+    "eng": "honey",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ซาฮารา",
+    "eng": "Sahara",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "สหภาพ",
+    "eng": "union",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "สหรัฐ",
+    "eng": "United States (short)",
+    "tier": 3,
+    "complexity": 2
+  },
+  {
+    "thai": "ทรัพย์สินของรัฐ",
+    "eng": "state property",
+    "tier": 4,
+    "complexity": 3
+  },
+  {
+    "thai": "แกล้ง",
+    "eng": "to tease; to pretend",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ติด",
+    "eng": "stuck; attached; addicted; next to",
+    "tier": 1,
+    "complexity": 1
+  },
+  {
+    "thai": "ติดกัน",
+    "eng": "adjacent; stuck together",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ติดฝน",
+    "eng": "caught in the rain",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ติดงาน",
+    "eng": "tied up with work",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ติดกาแฟ",
+    "eng": "addicted to coffee",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ติดเกม",
+    "eng": "addicted to games",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "สมัย",
+    "eng": "era; period",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "สมัยนี้",
+    "eng": "these days",
+    "tier": 2,
+    "complexity": 2
+  },
+  {
+    "thai": "ไฟแดง",
+    "eng": "red light",
+    "tier": 1,
+    "complexity": 2
+  },
+  {
+    "thai": "เศษ",
+    "eng": "scraps; bits; remainder",
+    "tier": 2,
+    "complexity": 1
+  },
+  {
+    "thai": "มัธยม",
+    "eng": "secondary school",
+    "tier": 3,
     "complexity": 2
   }
 ]
