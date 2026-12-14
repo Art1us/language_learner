@@ -21,20 +21,54 @@ const empty = (): Progress => ({ class: {}, names: {}, speak: {}, tones: {}, vow
 
 let progress = load()
 
-const save = () => { try { localStorage.setItem(KEY, JSON.stringify(progress)) } catch { /* no storage (private mode, tests) */ } }
+/** Answer counts per item, kept apart from the boxes: a miss resets the box but adds up here. */
+type Stats = Partial<Record<Mode, Record<string, [seen: number, missed: number]>>>
+const SKEY = KEY + '-stats'
+const loadStats = (): Stats => {
+  try {
+    const s = JSON.parse(localStorage.getItem(SKEY) ?? '')
+    if (s && typeof s === 'object') return s
+  } catch { /* fresh */ }
+  return {}
+}
+let stats = loadStats()
+
+const save = () => {
+  try {
+    localStorage.setItem(KEY, JSON.stringify(progress))
+    localStorage.setItem(SKEY, JSON.stringify(stats))
+  } catch { /* no storage (private mode, tests) */ }
+}
 
 export const getBox = (mode: Mode, ch: string) => progress[mode][ch] ?? 1
 
 export function record(mode: Mode, ch: string, ok: boolean) {
   progress[mode][ch] = ok ? Math.min(BOXES, getBox(mode, ch) + 1) : 1
+  const s = ((stats[mode] ??= {})[ch] ??= [0, 0])
+  s[0]++
+  if (!ok) s[1]++
   save()
 }
 
+/** [times answered, times missed] */
+export const stat = (mode: Mode, ch: string) => stats[mode]?.[ch] ?? [0, 0]
+
+/**
+ * Most-missed items, worst first: missed at least twice (one miss is normal for a new item)
+ * and still below box 4, so an item drops out once it is known again.
+ */
+export const worst = <T extends Item>(mode: Mode, pool: T[], n = 20) =>
+  pool
+    .filter((l) => stat(mode, l.ch)[1] >= 2 && getBox(mode, l.ch) < 4)
+    .sort((a, b) => stat(mode, b.ch)[1] - stat(mode, a.ch)[1])
+    .slice(0, n)
+
 export const mastered = (mode: Mode) => Object.values(progress[mode]).filter((b) => b >= 4).length
 
-/** Forget one exercise's boxes (and its in-memory spacing history). */
+/** Forget one exercise's boxes, answer counts and in-memory spacing history. */
 export function resetMode(mode: Mode) {
   progress[mode] = {}
+  delete stats[mode]
   delete lastSeen[mode]
   save()
 }
@@ -42,7 +76,8 @@ export function resetMode(mode: Mode) {
 export function reset() {
   progress = empty()
   lastSeen = {}
-  try { localStorage.removeItem(KEY) } catch { /* no storage */ }
+  stats = {}
+  try { localStorage.removeItem(KEY); localStorage.removeItem(SKEY) } catch { /* no storage */ }
 }
 
 /** Weighted draw without replacement: box 1 is 16x more likely than box 5. */

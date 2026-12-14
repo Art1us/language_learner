@@ -12,7 +12,7 @@ import { LETTERS, TONE_WORDS, VOWELS, filterLetters, filterToneWords, type Filte
 import { useKeys } from './ui'
 import { playClip } from './speech'
 import { lang, setLang } from './lang'
-import { MODES, drawRound, shuffle, drillNext, inPlay, mastered, getBox, record, reset, resetMode, type Mode } from './store'
+import { MODES, drawRound, shuffle, drillNext, inPlay, mastered, getBox, record, reset, resetMode, stat, worst, type Mode } from './store'
 
 const MODE_INFO: Record<Mode, [string, string]> = {
   class: ['Class & sounds', 'Middle, high or low? Then the start and end sounds.'],
@@ -224,6 +224,7 @@ export default function App() {
     const m = screen.mode
     const progressive = m === 'drill' || m === 'learn'
     const pool: Item[] = progressive ? drillPool(m) : poolOf(m)
+    const bad = worst(m, FLASH[m] ?? []) // flashcard exercises only, whatever the tier filter
     const go = () => (progressive ? setScreen({ s: 'drill', mode: m, letter: drillNext(pool as (Letter | Vocab)[], undefined, m === 'learn' ? LEARN : {}), n: 0 }) : start(m))
     return (
       <main className="home">
@@ -254,6 +255,23 @@ export default function App() {
         <button className="btn primary wide" disabled={!pool.length} onClick={go}>
           Start
         </button>
+        {bad.length > 0 && (
+          <>
+            <button className="btn wide" onClick={() => start(m, bad)}>
+              Drill {bad.length} most missed
+            </button>
+            <details className="times">
+              <summary>Most missed</summary>
+              <ol>
+                {bad.map((w) => (
+                  <li key={w.ch} title={w.meaning}>
+                    <span className="thai">{w.ch}</span> <span className="muted">{stat(m, w.ch)[1]} of {stat(m, w.ch)[0]}</span>
+                  </li>
+                ))}
+              </ol>
+            </details>
+          </>
+        )}
         {inPlay(pool, m).length > 0 && (
           <div className="reset">
             {confirm ? (
@@ -360,7 +378,7 @@ export default function App() {
             {mode === 'tones' && <ToneMode key={key} word={letter as ToneWord} onDone={onDone} />}
             {mode === 'vowels' && <VowelMode key={key} vowel={letter as Vowel} onDone={onDone} />}
             {mode === 'split' && <SplitMode key={key} sentence={letter as Sentence} onDone={onDone} />}
-            {FLASH[mode] && <VocabMode key={key} word={letter as Vocab} reverse={mode.endsWith('rev')} onDone={onDone} />}
+            {FLASH[mode] && <VocabMode key={key} word={letter as Vocab} reverse={mode === 'learn' ? learnRev : mode.endsWith('rev')} onDone={onDone} />}
           </>
         )}
       </main>
@@ -426,9 +444,11 @@ export default function App() {
             Retry missed
           </button>
         )}
-        <button className="btn primary" onClick={() => start(mode)}>
-          New round
-        </button>
+        {mode !== 'learn' && ( // learn only gets here from the most-missed drill; a full round would put every word in play
+          <button className="btn primary" onClick={() => start(mode)}>
+            New round
+          </button>
+        )}
         <button className="btn" onClick={() => setScreen({ s: 'setup', mode })}>
           Settings
         </button>

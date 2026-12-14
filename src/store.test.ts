@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { LETTERS } from './data'
 import { clipFile } from './data'
-import { drillNext, inPlay, record, reset, resetMode } from './store'
+import { drillNext, inPlay, record, reset, resetMode, stat, worst } from './store'
 
 const pool = LETTERS.slice(0, 5)
 
@@ -55,6 +55,20 @@ it('resetMode forgets one mode only', () => {
   resetMode('learn')
   expect(inPlay([{ ch: 'ก' }], 'learn')).toEqual([])
   expect(inPlay([{ ch: 'ก' }], 'drill')).toHaveLength(1)
+})
+
+it('worst lists items missed twice or more, most missed first, until they are known again', () => {
+  reset()
+  const [a, b, c] = pool
+  record('vocab', a.ch, false); record('vocab', a.ch, false)
+  for (let i = 0; i < 3; i++) record('vocab', b.ch, false)
+  record('vocab', c.ch, false) // one miss: normal for a new item
+  expect(worst('vocab', pool)).toEqual([b, a])
+  for (let i = 0; i < 3; i++) record('vocab', b.ch, true) // box 4
+  expect(worst('vocab', pool)).toEqual([a])
+  expect(stat('vocab', b.ch)).toEqual([6, 3])
+  resetMode('vocab')
+  expect(worst('vocab', pool)).toEqual([])
 })
 
 it('clipFile stays under the filename limit for long sentences', () => {
