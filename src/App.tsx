@@ -48,11 +48,13 @@ const LEARN = { mode: 'learn' as const, start: 5, maxWeak: 3 } // 5 words to sta
 const LEARN_ORDER = shuffle(VOCAB).sort((a, b) => a.tier! - b.tier! || a.complexity! - b.complexity!)
 const usesFilter = (m: Mode) => m !== 'vowels' && m !== 'split' && !FLASH[m]
 
-function Seg<T>({ label, opts, on, pick, name = String }: { label: string; opts: T[]; on: (o: T) => boolean; pick: (o: T) => void; name?: (o: T) => string }) {
+/** `all` adds an All button and lays the options out as separate pills: for multi-selects with many options. */
+function Seg<T>({ label, opts, on, pick, name = String, all }: { label: string; opts: T[]; on: (o: T) => boolean; pick: (o: T) => void; name?: (o: T) => string; all?: () => void }) {
   return (
     <>
       <p className="muted small">{label}</p>
-      <div className="seg" role="group" aria-label={label}>
+      <div className={all ? 'seg chips' : 'seg'} role="group" aria-label={label}>
+        {all && <button className={opts.every(on) ? 'on' : ''} aria-pressed={opts.every(on)} onClick={all}>All</button>}
         {opts.map((o) => (
           <button key={String(o)} className={on(o) ? 'on' : ''} aria-pressed={on(o)} onClick={() => pick(o)}>
             {name(o)}
@@ -258,7 +260,7 @@ export default function App() {
         <h1>{MODE_INFO[m][0]}</h1>
         <p className="muted">{MODE_INFO[m][1]}</p>
         {usesFilter(m) && <Seg label="Letter class" opts={FILTERS} on={(f) => f === filter} pick={setFilter} name={(f) => FILTER_LABEL[f]} />}
-        {VOCAB_MODES.includes(m) && <Seg label="Category" opts={Object.keys(CATS)} on={(c) => cats.includes(c)} pick={(c) => setCats(toggle(cats, c))} name={(c) => CATS[c]} />}
+        {VOCAB_MODES.includes(m) && <Seg label="Category" opts={Object.keys(CATS)} on={(c) => cats.includes(c)} pick={(c) => setCats(toggle(cats, c))} name={(c) => CATS[c]} all={() => setCats(cats.length < Object.keys(CATS).length ? Object.keys(CATS) : [''])} />}
         {VOCAB_MODES.includes(m) && cats.includes('') && (
           <>
             <Seg label="Tier (most important first)" opts={[1, 2, 3, 4]} on={(t) => tiers.includes(t)} pick={(t) => setTiers(toggle(tiers, t))} name={(t) => TIERS[t - 1]} />
