@@ -113,7 +113,7 @@ export default function App() {
   const [cats, setCats] = useState([''])
   const [learnRev, setLearnRev] = useState(false)
   const [missN, setMissN] = useState(10)
-  const [choice, setChoice] = useState(false) // flashcards: pick from 4 options instead of grading yourself
+  const [choice, setChoice] = useState(false) // flashcards: "Don't know" falls back to picking from 4 options
   const [textbook, setTextbook] = useState(false)
   // saved choice is applied by the inline script in index.html; no choice = follow the system
   const [dark, setDark] = useState(() => { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches })
@@ -274,7 +274,7 @@ export default function App() {
         {!progressive && <Seg label={m === 'failed' ? 'How many of the worst' : 'Cards per round'} opts={SIZES} on={(n) => n === size} pick={setSize} name={(n) => (n === Infinity ? 'All' : String(n))} />}
         {FLASH[m] && (
           <label className="toggle">
-            <input type="checkbox" checked={choice} onChange={(e) => setChoice(e.target.checked)} /> Multiple choice: pick from 4 options
+            <input type="checkbox" checked={choice} onChange={(e) => setChoice(e.target.checked)} /> Multiple choice: 4 options when you don't know
           </label>
         )}
         {m === 'names' && (

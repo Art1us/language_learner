@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import words from './vocabulary.json'
 import phrases from './phrases.json'
-import { playClip, preloadClip, speakThai } from './speech'
+import { playClip, preloadClip } from './speech'
 import { useKeys } from './ui'
 import { choicesFor, isReported, toggleReport } from './store'
 
@@ -22,34 +22,37 @@ const Buttons = ({ onDone }: { onDone: (ok: boolean) => void }) => (
 /**
  * Flashcard. Thai → English: reveal the meaning, then Remember / Don't remember.
  * English → Thai: answer Remember / Don't remember first, then the Thai is shown; Enter goes on.
+ * `choice`: "Don't know" before the answer is shown falls back to picking from 4 options; counts as a miss either way.
  */
 export function VocabMode({ word: w, reverse, choice, onDone }: { word: Vocab; reverse: boolean; choice?: boolean; onDone: (ok: boolean) => void }) {
   const [shown, setShown] = useState(false)
   const [answer, setAnswer] = useState<boolean>()
-  const [picked, setPicked] = useState<Vocab>() // multiple choice
+  const [opting, setOpting] = useState(false) // fell back to multiple choice
+  const [picked, setPicked] = useState<Vocab>()
   const [opts] = useState(() => (choice ? choicesFor(w, VOCAB.includes(w) ? VOCAB : PHRASES) : []))
   const play = () => playClip(w.ch, w.ch)
   const thaiShown = !reverse || answer !== undefined || !!picked
-  const bothShown = choice ? !!picked : reverse ? thaiShown : shown // the translation can be judged only once both sides are up
+  const bothShown = opting ? !!picked : reverse ? thaiShown : shown // the translation can be judged only once both sides are up
   const [flagged, setFlagged] = useState(() => isReported(w.ch))
   const dlg = useRef<HTMLDialogElement>(null)
   const report = () => { toggleReport(w.ch); setFlagged(!flagged); dlg.current?.close() }
   useEffect(() => { preloadClip(w.ch) }, [w.ch])
+  const dontKnow = () => (choice ? setOpting(true) : setAnswer(false))
 
   useKeys((k, e) => {
     if (dlg.current?.open) return // the dialog handles its own keys
     if (k === 'Space') { e.preventDefault(); if (thaiShown) play() }
     else if (k === 'R') { if (bothShown) dlg.current?.showModal() }
-    else if (choice) {
-      if (picked) { if (k === 'Enter') onDone(picked === w) }
+    else if (opting) {
+      if (picked) { if (k === 'Enter') onDone(false) }
       else if (opts[Number(k) - 1]) setPicked(opts[Number(k) - 1])
     }
     else if (reverse) {
-      if (answer === undefined) { if (k === '1') setAnswer(true); else if (k === '2') setAnswer(false) }
+      if (answer === undefined) { if (k === '1') setAnswer(true); else if (k === '2') dontKnow() }
       else if (k === 'Enter') onDone(answer)
       else if (k === '2' && answer) onDone(false)
     }
-    else if (!shown) { if (k === 'Enter') setShown(true) }
+    else if (!shown) { if (k === 'Enter') setShown(true); else if (k === '2' && choice) setOpting(true) }
     else if (k === '1') onDone(true)
     else if (k === '2') onDone(false)
   })
@@ -79,12 +82,10 @@ export function VocabMode({ word: w, reverse, choice, onDone }: { word: Vocab; r
       {bothShown && w.ex && (
         <p className="example">
           <span className="thai">{w.ex[0].split(w.ch).flatMap((part, i) => (i ? [<mark key={i}>{w.ch}</mark>, part] : [part]))}</span>
-          {/* device voice: no recorded clips for sentences */}
-          <button className="btn subtle" aria-label="Play example" onClick={() => speakThai(w.ex![0])}>🔊</button>
           <span className="muted">{w.ex[1]}</span>
         </p>
       )}
-      {choice ? (
+      {opting ? (
         <>
           <div className="options">
             {opts.map((o, i) => (
@@ -94,16 +95,21 @@ export function VocabMode({ word: w, reverse, choice, onDone }: { word: Vocab; r
               </button>
             ))}
           </div>
-          {picked && <button className="btn primary wide" onClick={() => onDone(picked === w)}>Next <kbd>↵</kbd></button>}
+          {picked && <button className="btn primary wide" onClick={() => onDone(false)}>Next <kbd>↵</kbd></button>}
         </>
       ) : reverse ? (
-        answer === undefined ? <Buttons onDone={setAnswer} /> : (
+        answer === undefined ? <Buttons onDone={(ok) => (ok ? setAnswer(true) : dontKnow())} /> : (
           <div className="row">
             {answer && <button className="btn" onClick={() => onDone(false)}>Mistake <kbd>2</kbd></button>}
             <button className="btn primary" onClick={() => onDone(answer)}>Next <kbd>↵</kbd></button>
           </div>
         )
-      ) : shown ? <Buttons onDone={onDone} /> : (
+      ) : shown ? <Buttons onDone={onDone} /> : choice ? (
+        <div className="row">
+          <button className="btn primary" onClick={() => setShown(true)}>Show meaning <kbd>↵</kbd></button>
+          <button className="btn" onClick={() => setOpting(true)}>Don't know <kbd>2</kbd></button>
+        </div>
+      ) : (
         <button className="btn primary wide" onClick={() => setShown(true)}>Show meaning <kbd>↵</kbd></button>
       )}
     </div>
