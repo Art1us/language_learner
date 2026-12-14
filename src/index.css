@@ -34,7 +34,11 @@ kbd { font: inherit; font-size: .7em; opacity: .6; border: 1px solid currentColo
 @keyframes pulse { 50% { opacity: .7; } }
 .row { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; margin-top: 12px; }
 
-.card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 16px; margin-top: 12px; }
+.card { position: relative; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 20px 16px; margin-top: 12px; }
+.flag { position: absolute; top: 4px; right: 4px; min-width: 48px; font-size: 1.3rem; }
+.flag[aria-pressed="true"] { color: var(--bad); }
+.modal { width: min(90vw, 360px); padding: 20px; border: 1px solid var(--line); border-radius: 18px; background: var(--card); color: var(--fg); text-align: center; }
+.modal::backdrop { background: rgb(0 0 0 / .5); }
 .paused { text-align: center; padding: 60px 16px; cursor: pointer; }
 .bar { display: flex; align-items: center; justify-content: space-between; gap: 8px; white-space: nowrap; }
 .bar > span { min-width: 0; overflow: hidden; text-overflow: ellipsis; }

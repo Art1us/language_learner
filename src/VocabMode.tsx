@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react'
+import { useEffect, useRef, useState } from 'react'
 import words from './vocabulary.json'
 import phrases from './phrases.json'
 import { playClip, preloadClip } from './speech'
@@ -29,12 +29,14 @@ export function VocabMode({ word: w, reverse, onDone }: { word: Vocab; reverse: 
   const thaiShown = !reverse || answer !== undefined
   const bothShown = reverse ? thaiShown : shown // the translation can be judged only once both sides are up
   const [flagged, setFlagged] = useState(() => isReported(w.ch))
-  const report = () => { toggleReport(w.ch); setFlagged(!flagged) }
+  const dlg = useRef<HTMLDialogElement>(null)
+  const report = () => { toggleReport(w.ch); setFlagged(!flagged); dlg.current?.close() }
   useEffect(() => { preloadClip(w.ch) }, [w.ch])
 
   useKeys((k, e) => {
+    if (dlg.current?.open) return // the dialog handles its own keys
     if (k === 'Space') { e.preventDefault(); if (thaiShown) play() }
-    else if (k === 'R') { if (bothShown) report() }
+    else if (k === 'R') { if (bothShown) dlg.current?.showModal() }
     else if (reverse) {
       if (answer === undefined) { if (k === '1') setAnswer(true); else if (k === '2') setAnswer(false) }
       else if (k === 'Enter') onDone(answer)
@@ -47,6 +49,19 @@ export function VocabMode({ word: w, reverse, onDone }: { word: Vocab; reverse: 
 
   return (
     <div className="card">
+      {bothShown && (
+        <button className="btn subtle flag" aria-label={flagged ? 'Reported as a bad translation' : 'Report a bad translation'} aria-pressed={flagged} onClick={() => dlg.current?.showModal()}>
+          ⚑
+        </button>
+      )}
+      <dialog ref={dlg} className="modal">
+        <p>{flagged ? 'Reported as a bad translation' : 'Report a bad translation?'}</p>
+        <p><span className="thai">{w.ch}</span> <span className="muted">{w.meaning}</span></p>
+        <div className="row">
+          <button className="btn primary" onClick={report}>{flagged ? 'Remove report' : 'Report'}</button>
+          <button className="btn" onClick={() => dlg.current?.close()}>Cancel</button>
+        </div>
+      </dialog>
       <div className="prompt-name">
         {reverse && <div className="info-name">{w.meaning}</div>}
         {thaiShown && <div className={`thai tone-word ${w.ch.length > 12 ? 'long' : ''}`}>{w.ch}</div>}
@@ -62,13 +77,6 @@ export function VocabMode({ word: w, reverse, onDone }: { word: Vocab; reverse: 
         )
       ) : shown ? <Buttons onDone={onDone} /> : (
         <button className="btn primary wide" onClick={() => setShown(true)}>Show meaning <kbd>↵</kbd></button>
-      )}
-      {bothShown && (
-        <div className="reset">
-          <button className="btn subtle small" aria-pressed={flagged} onClick={report}>
-            {flagged ? '⚑ Reported · undo' : '⚑ Bad translation'} <kbd>R</kbd>
-          </button>
-        </div>
       )}
     </div>
   )
