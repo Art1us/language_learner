@@ -91,8 +91,6 @@ export function toggleReport(ch: string) {
   try { localStorage.setItem(RKEY, JSON.stringify(reported)) } catch { /* no storage */ }
 }
 
-export const mastered = (mode: Mode) => Object.values(progress[mode]).filter((b) => b >= 4).length
-
 /** Forget one exercise's boxes, answer counts and in-memory spacing history. */
 export function resetMode(mode: Mode) {
   progress[mode] = {}

@@ -8,11 +8,11 @@ import { VowelMode } from './VowelMode'
 import { SplitMode } from './SplitMode'
 import { VocabMode, VOCAB, PHRASES, type Vocab } from './VocabMode'
 import { GLOSSARY, SENTENCES, type Sentence } from './split'
-import { LETTERS, TONE_WORDS, VOWELS, filterLetters, filterToneWords, type Filter, type Letter, type ToneWord, type Vowel } from './data'
+import { VOWELS, filterLetters, filterToneWords, type Filter, type Letter, type ToneWord, type Vowel } from './data'
 import { useKeys } from './ui'
 import { playClip } from './speech'
 import { lang, setLang } from './lang'
-import { MODES, drawRound, shuffle, drillNext, inPlay, mastered, getBox, record, reset, resetMode, stat, worst, wordStat, failedWords, isReported, toggleReport, type Mode } from './store'
+import { MODES, drawRound, shuffle, drillNext, inPlay, record, reset, resetMode, stat, worst, wordStat, failedWords, isReported, toggleReport, type Mode } from './store'
 
 const MODE_INFO: Record<Mode, [string, string]> = {
   class: ['Class & sounds', 'Middle, high or low? Then the start and end sounds.'],
@@ -183,9 +183,7 @@ export default function App() {
             <button key={m} className="mode" onClick={() => setScreen({ s: 'setup', mode: m })}>
               <strong>{MODE_INFO[m][0]}</strong>
               <span className="muted">{MODE_INFO[m][1]}</span>
-              <span className="mastery">
-                {m === 'failed' ? `${failedWords(VOCAB).length} words` : `${mastered(m)} / ${(m === 'tones' ? TONE_WORDS : m === 'vowels' ? VOWELS : m === 'split' ? SENTENCES : FLASH[m] ?? LETTERS).length} mastered`}
-              </span>
+              {m === 'failed' && <span className="mastery">{failedWords(VOCAB).length} words</span>}
             </button>
           ))}
         </div>
@@ -195,9 +193,6 @@ export default function App() {
         >
           <strong>{MODE_INFO.drill[0]}</strong>
           <span className="muted">{MODE_INFO.drill[1]}</span>
-          <span className="mastery">
-            {mastered('drill')} / {LETTERS.length} mastered
-          </span>
         </button>}
         {!km && <label className="toggle">
           <input type="checkbox" checked={textbook} onChange={(e) => setTextbook(e.target.checked)} /> Textbook font (looped, as on school charts)
@@ -275,7 +270,7 @@ export default function App() {
           </label>
         )}
         <p className="muted">
-          {m === 'failed' ? `${pool.length} failed words` : <>{pool.length} cards{progressive && ` · ${inPlay(pool, m).length} in play`} · {pool.filter((x) => getBox(m, x.ch) >= 4).length} mastered</>}
+          {m === 'failed' ? `${pool.length} failed words` : <>{pool.length} cards{progressive && ` · ${inPlay(pool, m).length} in play`}</>}
         </p>
         <button className="btn primary wide" disabled={!pool.length} onClick={go}>
           Start
