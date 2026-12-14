@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import words from './vocabulary.json'
 import phrases from './phrases.json'
-import { playClip, preloadClip } from './speech'
+import { playClip, preloadClip, speakThai } from './speech'
 import { useKeys } from './ui'
 import { choicesFor, isReported, toggleReport } from './store'
 
@@ -79,6 +79,8 @@ export function VocabMode({ word: w, reverse, choice, onDone }: { word: Vocab; r
       {bothShown && w.ex && (
         <p className="example">
           <span className="thai">{w.ex[0].split(w.ch).flatMap((part, i) => (i ? [<mark key={i}>{w.ch}</mark>, part] : [part]))}</span>
+          {/* device voice: no recorded clips for sentences */}
+          <button className="btn subtle" aria-label="Play example" onClick={() => speakThai(w.ex![0])}>🔊</button>
           <span className="muted">{w.ex[1]}</span>
         </p>
       )}

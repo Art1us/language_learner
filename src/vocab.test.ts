@@ -15,3 +15,7 @@ it('choicesFor gives the word and 3 different-meaning options, from its category
     expect(c.filter((o) => o.meaning.includes('yellow'))).toEqual([w])
   }
 })
+
+it('every word has an example sentence that uses it', () => {
+  expect(words.filter((w) => !w.ex || w.ex.length !== 2 || !w.ex[0].includes(w.thai)).map((w) => w.thai)).toEqual([])
+})

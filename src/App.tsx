@@ -153,7 +153,7 @@ export default function App() {
   /** A worst-words round: Failed words, or Most missed within the selected categories, worst first. */
   const ranked = (mode: Mode): Item[] => (mode === 'failed' ? poolOf(mode) : worst(mode, poolOf(mode), Infinity))
   // failed words: the worst `size`, not a random draw, and they start a chain
-  const start = (mode: Mode, queue: Item[] = drawRound(mode, (mode === 'failed' ? poolOf(mode) : shuffle(poolOf(mode))).slice(0, size)), chain = mode === 'failed' ? [] : undefined) =>
+  const start = (mode: Mode, queue: Item[] = drawRound(mode, (mode === 'failed' ? poolOf(mode) : shuffle(poolOf(mode))).slice(0, size)), chain: string[] | undefined = mode === 'failed' ? [] : undefined) =>
     setScreen({
       chain: chain && [...chain, ...queue.map((l) => l.ch)],
       s: 'round',
