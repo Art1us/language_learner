@@ -355,8 +355,8 @@
   },
   {
     "thai": "สีดำ",
-    "eng": "black (color)",
-    "tier": 2,
+    "eng": "black",
+    "tier": 1,
     "complexity": 1,
     "category": "colour"
   },
@@ -1088,9 +1088,9 @@
     "complexity": 1
   },
   {
-    "thai": "เขียว",
+    "thai": "สีเขียว",
     "eng": "green",
-    "tier": 2,
+    "tier": 1,
     "complexity": 1,
     "category": "colour"
   },
@@ -2403,13 +2403,13 @@
   },
   {
     "thai": "ทอง",
-    "eng": "gold",
+    "eng": "gold (metal)",
     "tier": 3,
     "complexity": 1
   },
   {
     "thai": "เงิน",
-    "eng": "money; silver",
+    "eng": "money; silver (metal)",
     "tier": 1,
     "complexity": 1
   },
@@ -4220,7 +4220,7 @@
   },
   {
     "thai": "ส้ม",
-    "eng": "orange",
+    "eng": "orange (fruit)",
     "tier": 3,
     "complexity": 1,
     "category": "food"
@@ -6225,7 +6225,7 @@
   },
   {
     "thai": "สีแดง",
-    "eng": "red (color)",
+    "eng": "red",
     "tier": 1,
     "complexity": 1,
     "category": "colour"
@@ -8016,7 +8016,7 @@
     "thai": "สีขาว",
     "eng": "white",
     "tier": 1,
-    "complexity": 2,
+    "complexity": 1,
     "category": "colour"
   },
   {
@@ -9295,10 +9295,10 @@
     "category": "location"
   },
   {
-    "thai": "เทา",
+    "thai": "สีเทา",
     "eng": "grey",
-    "tier": 2,
-    "complexity": 1,
+    "tier": 1,
+    "complexity": 2,
     "category": "colour"
   },
   {
@@ -9562,7 +9562,7 @@
     "thai": "สีเหลือง",
     "eng": "yellow",
     "tier": 1,
-    "complexity": 2,
+    "complexity": 1,
     "category": "colour"
   },
   {
@@ -12393,15 +12393,29 @@
   },
   {
     "thai": "สีเงิน",
-    "eng": "silver (colour)",
+    "eng": "silver",
     "tier": 2,
     "complexity": 2,
     "category": "colour"
   },
   {
     "thai": "สีทอง",
-    "eng": "gold (colour)",
+    "eng": "gold",
     "tier": 2,
+    "complexity": 2,
+    "category": "colour"
+  },
+  {
+    "thai": "สีส้ม",
+    "eng": "orange",
+    "tier": 1,
+    "complexity": 2,
+    "category": "colour"
+  },
+  {
+    "thai": "สีน้ำเงิน",
+    "eng": "dark blue",
+    "tier": 1,
     "complexity": 2,
     "category": "colour"
   },
