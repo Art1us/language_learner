@@ -53,28 +53,25 @@ export function record(mode: Mode, ch: string, ok: boolean) {
 /** [times answered, times missed] */
 export const stat = (mode: Mode, ch: string) => stats[mode]?.[ch] ?? [0, 0]
 
-/**
- * Most-missed items, worst first: missed at least twice (one miss is normal for a new item)
- * and still below box 4, so an item drops out once it is known again.
- */
-export const worst = <T extends Item>(mode: Mode, pool: T[], n = 20) =>
-  pool
-    .filter((l) => stat(mode, l.ch)[1] >= 2 && getBox(mode, l.ch) < 4)
-    .sort((a, b) => stat(mode, b.ch)[1] - stat(mode, a.ch)[1])
-    .slice(0, n)
-
 /** A word's answers summed over the vocabulary exercises, so each word has one miss rate: [times answered, times missed]. */
 const WORD_MODES: Mode[] = ['learn', 'vocab', 'vocabrev', 'failed']
 export const wordStat = (ch: string) =>
   WORD_MODES.reduce<[number, number]>(([n, x], m) => [n + stat(m, ch)[0], x + stat(m, ch)[1]], [0, 0])
 
-/** Words missed at least once, highest miss rate first; on a tie the one missed more often. */
-export const failedWords = <T extends Item>(pool: T[]) =>
+/** Items missed at least once, highest miss rate first; on a tie the one missed more often. */
+const byMissRate = <T extends Item>(pool: T[], st: (ch: string) => [number, number]) =>
   pool
-    .map((l) => [l, ...wordStat(l.ch)] as const)
+    .map((l) => [l, ...st(l.ch)] as const)
     .filter(([, , x]) => x > 0)
     .sort(([, an, ax], [, bn, bx]) => bx / bn - ax / an || bx - ax)
     .map(([l]) => l)
+
+/** Words missed in any vocabulary exercise, worst first. */
+export const failedWords = <T extends Item>(pool: T[]) => byMissRate(pool, wordStat)
+
+/** One exercise's worst items, by its own answers; an item drops out once it is known again (box 4). */
+export const worst = <T extends Item>(mode: Mode, pool: T[], n = 50) =>
+  byMissRate(pool.filter((l) => getBox(mode, l.ch) < 4), (ch) => stat(mode, ch)).slice(0, n)
 
 /** Cards reported for a bad translation, by Thai text. Feedback, not progress: a reset leaves them. */
 const RKEY = KEY + '-reported'

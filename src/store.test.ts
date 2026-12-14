@@ -57,12 +57,13 @@ it('resetMode forgets one mode only', () => {
   expect(inPlay([{ ch: 'ก' }], 'drill')).toHaveLength(1)
 })
 
-it('worst lists items missed twice or more, most missed first, until they are known again', () => {
+it('worst ranks one exercise by miss rate, until an item is known again', () => {
   reset()
-  const [a, b, c] = pool
-  record('vocab', a.ch, false); record('vocab', a.ch, false)
-  for (let i = 0; i < 3; i++) record('vocab', b.ch, false)
-  record('vocab', c.ch, false) // one miss: normal for a new item
+  const [a, b, c, d] = pool
+  record('vocab', a.ch, false); record('vocab', a.ch, true) // 1 of 2
+  for (let i = 0; i < 3; i++) record('vocab', b.ch, false) // 3 of 3
+  record('vocab', c.ch, true) // never missed
+  record('vocabrev', d.ch, false) // another exercise
   expect(worst('vocab', pool)).toEqual([b, a])
   for (let i = 0; i < 3; i++) record('vocab', b.ch, true) // box 4
   expect(worst('vocab', pool)).toEqual([a])

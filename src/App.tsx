@@ -110,6 +110,7 @@ export default function App() {
   const [levels, setLevels] = useState([1, 2, 3])
   const [cats, setCats] = useState([''])
   const [learnRev, setLearnRev] = useState(false)
+  const [missN, setMissN] = useState(10)
   const [textbook, setTextbook] = useState(false)
   // saved choice is applied by the inline script in index.html; no choice = follow the system
   const [dark, setDark] = useState(() => { const t = document.documentElement.dataset.theme; return t ? t === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches })
@@ -243,7 +244,7 @@ export default function App() {
     const m = screen.mode
     const progressive = m === 'drill' || m === 'learn'
     const pool: Item[] = progressive ? drillPool(m) : poolOf(m)
-    const bad = m === 'failed' ? [] : worst(m, FLASH[m] ?? []) // flashcard exercises only, whatever the tier filter
+    const bad = m === 'failed' || !FLASH[m] ? [] : worst(m, pool) // flashcard exercises only, within the selected categories
     const go = () => (progressive ? setScreen({ s: 'drill', mode: m, letter: drillNext(pool as (Letter | Vocab)[], undefined, m === 'learn' ? LEARN : {}), n: 0 }) : start(m))
     return (
       <main className="home">
@@ -291,21 +292,24 @@ export default function App() {
           </details>
         )}
         {bad.length > 0 && (
-          <>
-            <button className="btn wide" onClick={() => start(m, bad)}>
-              Drill {bad.length} most missed
+          <details className="missed">
+            <summary className="btn wide">Most missed</summary>
+            <Seg label="Words to train" opts={[5, 10, 25, 50]} on={(n) => n === missN} pick={setMissN} />
+            <button className="btn primary wide" onClick={() => start(m, shuffle(bad.slice(0, missN)))}>
+              Train {Math.min(missN, bad.length)} worst
             </button>
-            <details className="times">
-              <summary>Most missed</summary>
-              <ol>
-                {bad.map((w) => (
-                  <li key={w.ch} title={w.meaning}>
-                    <span className="thai">{w.ch}</span> <span className="muted">{stat(m, w.ch)[1]} of {stat(m, w.ch)[0]}</span>
+            <ol className="times">
+              {bad.map((w, i) => {
+                const [n, x] = stat(m, w.ch)
+                return (
+                  <li key={w.ch} className={i < missN ? '' : 'muted'}>
+                    <span><span className="thai">{w.ch}</span> <span className="muted">{w.meaning}</span></span>
+                    <span>{Math.round((100 * (n - x)) / n)}% · {n - x}/{n}</span>
                   </li>
-                ))}
-              </ol>
-            </details>
-          </>
+                )
+              })}
+            </ol>
+          </details>
         )}
         {m !== 'failed' && inPlay(pool, m).length > 0 && ( // a failed-words reset would clear only its own answers, not the list
           <div className="reset">
