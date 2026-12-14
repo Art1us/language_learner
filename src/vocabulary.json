@@ -9,7 +9,8 @@
     "thai": "หัว",
     "eng": "head",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "หิน",
@@ -33,31 +34,36 @@
     "thai": "ยา",
     "eng": "medicine",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ไทย",
     "eng": "Thai",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "lang"
   },
   {
     "thai": "คนไทย",
     "eng": "Thai person",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "lang"
   },
   {
     "thai": "คน",
     "eng": "person",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "รถ",
     "eng": "car; vehicle",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "รัก",
@@ -69,7 +75,8 @@
     "thai": "มะละกอ",
     "eng": "papaya",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ครับ",
@@ -141,31 +148,36 @@
     "thai": "ไก่",
     "eng": "chicken",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "โดนัท",
     "eng": "donut",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ไดโนเสาร์",
     "eng": "dinosaur",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "animal"
   },
   {
     "thai": "สตรอว์เบอร์รี",
     "eng": "strawberry",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "โยเกิร์ต",
     "eng": "yogurt",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ดิสโก้",
@@ -177,7 +189,8 @@
     "thai": "แอปเปิล",
     "eng": "apple",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ดรามา",
@@ -208,7 +221,7 @@
     "eng": "Laos",
     "tier": 3,
     "complexity": 1,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "เกาะ",
@@ -220,31 +233,36 @@
     "thai": "เวลา",
     "eng": "time",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ตลอดเวลา",
     "eng": "all the time",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ใบขับขี่",
     "eng": "driver's license",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ขับ",
     "eng": "to drive",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "ขี่มอเตอร์ไซค์",
     "eng": "to ride a motorcycle",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "วัด",
@@ -256,7 +274,8 @@
     "thai": "อาหาร",
     "eng": "food",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ร้าน",
@@ -268,13 +287,15 @@
     "thai": "ร้านอาหาร",
     "eng": "restaurant",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ร้านอาหารไทย",
     "eng": "Thai restaurant",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "จิ๋ม",
@@ -286,7 +307,8 @@
     "thai": "น้ำจิ้ม",
     "eng": "dipping sauce",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ยีนส์",
@@ -328,25 +350,29 @@
     "thai": "ดื่ม",
     "eng": "to drink",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ดำ",
     "eng": "black",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "colour"
   },
   {
     "thai": "สีดำ",
     "eng": "black (color)",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "colour"
   },
   {
     "thai": "เครื่องดื่ม",
     "eng": "beverage",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ตรง",
@@ -358,19 +384,22 @@
     "thai": "เครื่องบิน",
     "eng": "airplane",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "บิน",
     "eng": "to fly",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "สนามบิน",
     "eng": "airport",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "สนาม",
@@ -430,7 +459,8 @@
     "thai": "กะทิ",
     "eng": "coconut milk",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "สะพาน",
@@ -454,7 +484,8 @@
     "thai": "เด็ก",
     "eng": "child",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "ใกล้",
@@ -484,7 +515,8 @@
     "thai": "คุกกี้",
     "eng": "cookie",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "สแตมป์",
@@ -496,7 +528,8 @@
     "thai": "สแน็ค",
     "eng": "snack",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "สระ",
@@ -514,13 +547,15 @@
     "thai": "ฝรั่ง",
     "eng": "Westerner; guava",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "lang"
   },
   {
     "thai": "อร่อย",
     "eng": "delicious",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ขโมย",
@@ -544,19 +579,22 @@
     "thai": "ฟักเขียว",
     "eng": "winter melon",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ฟัน",
     "eng": "tooth",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ทำฟัน",
     "eng": "dental work",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ฝัน",
@@ -592,25 +630,29 @@
     "thai": "รถไฟ",
     "eng": "train",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "รถตู้",
     "eng": "van",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "รถเมล์",
     "eng": "city bus",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "รถบัส",
     "eng": "bus",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "ไฟฟ้า",
@@ -682,13 +724,15 @@
     "thai": "เดือน",
     "eng": "month",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ผู้หญิง",
     "eng": "woman",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "สัญญา",
@@ -706,14 +750,15 @@
     "thai": "สัญชาติ",
     "eng": "nationality",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "lang"
   },
   {
     "thai": "ญี่ปุ่น",
     "eng": "Japan",
     "tier": 3,
     "complexity": 1,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "รวย",
@@ -737,31 +782,36 @@
     "thai": "ภาษา",
     "eng": "language",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "lang"
   },
   {
     "thai": "ภาษาไทย",
     "eng": "Thai language",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "lang"
   },
   {
     "thai": "พูดภาษาไทย",
     "eng": "to speak Thai",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "lang"
   },
   {
     "thai": "พูดภาษาไทยเป็น",
     "eng": "can speak Thai (know how)",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "lang"
   },
   {
     "thai": "พูดภาษาไทยได้",
     "eng": "can speak Thai",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "lang"
   },
   {
     "thai": "บริษัท",
@@ -779,31 +829,36 @@
     "thai": "นักเรียน",
     "eng": "student (school)",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "นักศึกษา",
     "eng": "university student",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "ศีรษะ",
     "eng": "head (formal)",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "body"
   },
   {
     "thai": "นักร้อง",
     "eng": "singer",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "นักบิน",
     "eng": "pilot",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "อักษร",
@@ -815,7 +870,8 @@
     "thai": "มนุษย์",
     "eng": "human",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "family"
   },
   {
     "thai": "วิว",
@@ -827,13 +883,15 @@
     "thai": "ไวน์",
     "eng": "wine",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "วานิลา",
     "eng": "vanilla",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "วอลเลย์บอล",
@@ -857,7 +915,8 @@
     "thai": "ศุกร์",
     "eng": "Friday",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "ศิลปะ",
@@ -911,7 +970,8 @@
     "thai": "ของหวาน",
     "eng": "dessert",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ฝูง",
@@ -929,37 +989,43 @@
     "thai": "ผลไม้",
     "eng": "fruit",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "น้ำผลไม้",
     "eng": "fruit juice",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "น้ำ",
     "eng": "water",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "เผ็ด",
     "eng": "spicy",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ผัด",
     "eng": "to stir-fry",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ผัก",
     "eng": "vegetable",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ตัดผม",
@@ -971,7 +1037,8 @@
     "thai": "ช่างตัดผม",
     "eng": "barber",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "ร้านตัดผม",
@@ -983,7 +1050,8 @@
     "thai": "ผึ้ง",
     "eng": "bee",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "ผิด",
@@ -1037,13 +1105,15 @@
     "thai": "เขียว",
     "eng": "green",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "colour"
   },
   {
     "thai": "ไข่",
     "eng": "egg",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ขวา",
@@ -1055,13 +1125,15 @@
     "thai": "ไข่ดาว",
     "eng": "fried egg",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ขาว",
     "eng": "white",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "colour"
   },
   {
     "thai": "ขายบ้าน",
@@ -1085,7 +1157,8 @@
     "thai": "แท็กซี่",
     "eng": "taxi",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "เทนนิส",
@@ -1103,7 +1176,8 @@
     "thai": "อาหารทะเล",
     "eng": "seafood",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ถ้า",
@@ -1163,13 +1237,15 @@
     "thai": "ช้าง",
     "eng": "elephant",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "ช่างเครื่อง",
     "eng": "mechanic",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "โฆษณา",
@@ -1193,13 +1269,15 @@
     "thai": "หมา",
     "eng": "dog",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "animal"
   },
   {
     "thai": "ม้า",
     "eng": "horse",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "รุ่งเรือง",
@@ -1223,7 +1301,8 @@
     "thai": "ซาลาเปา",
     "eng": "steamed bun",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "มั้ย",
@@ -1247,25 +1326,29 @@
     "thai": "วัน",
     "eng": "day",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "วันนี้",
     "eng": "today",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "วันจันทร์",
     "eng": "Monday",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "ทุกวัน",
     "eng": "every day",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ไปซื้อของทุกวัน",
@@ -1289,25 +1372,29 @@
     "thai": "ทุกๆวัน",
     "eng": "every single day",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "สิบ",
     "eng": "ten",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "กิน",
     "eng": "to eat",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "กินน้ำ",
     "eng": "to drink water",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "เสียหน้า",
@@ -1325,7 +1412,8 @@
     "thai": "ไม่มีเวลา",
     "eng": "no time",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ตึก",
@@ -1349,7 +1437,8 @@
     "thai": "มือ",
     "eng": "hand",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "มือถือ",
@@ -1421,7 +1510,8 @@
     "thai": "เลข",
     "eng": "number",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "โต๊ะ",
@@ -1523,7 +1613,8 @@
     "thai": "เปี๊ยะ",
     "eng": "Chinese pastry (bia)",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "เหี้ย",
@@ -1541,25 +1632,29 @@
     "thai": "เมีย",
     "eng": "wife (informal)",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "เบียร์",
     "eng": "beer",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "เสือ",
     "eng": "tiger",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "เรือ",
     "eng": "boat",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "เมือง",
@@ -1572,7 +1667,7 @@
     "eng": "Thailand",
     "tier": 2,
     "complexity": 1,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ประเทศ",
@@ -1585,7 +1680,7 @@
     "eng": "Thailand",
     "tier": 2,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ตัว",
@@ -1633,7 +1728,8 @@
     "thai": "ชาย",
     "eng": "man; male",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "สบาย",
@@ -1645,7 +1741,8 @@
     "thai": "ข้าว",
     "eng": "rice",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ยาว",
@@ -1729,13 +1826,15 @@
     "thai": "กา",
     "eng": "crow; kettle",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "ตา",
     "eng": "eye; maternal grandfather",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "นา",
@@ -1747,7 +1846,8 @@
     "thai": "ขา",
     "eng": "leg",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "พา",
@@ -1771,7 +1871,8 @@
     "thai": "ชา",
     "eng": "tea",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ปา",
@@ -1795,13 +1896,15 @@
     "thai": "ทาน",
     "eng": "to eat (polite)",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "นาน",
     "eng": "long time",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "จาน",
@@ -1819,7 +1922,8 @@
     "thai": "สาว",
     "eng": "young woman",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "กาว",
@@ -1861,7 +1965,8 @@
     "thai": "พัน",
     "eng": "thousand",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "มัน",
@@ -1891,7 +1996,8 @@
     "thai": "จอด",
     "eng": "to park (a car)",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "ตอด",
@@ -1903,7 +2009,8 @@
     "thai": "บอด",
     "eng": "blind",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "คอม",
@@ -1940,7 +2047,7 @@
     "eng": "Bangkok",
     "tier": 1,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "กระเป๋า",
@@ -1952,7 +2059,8 @@
     "thai": "กระต่าย",
     "eng": "rabbit",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "animal"
   },
   {
     "thai": "กระเป๋าใบนี้",
@@ -1964,7 +2072,8 @@
     "thai": "รถคันนี้",
     "eng": "this car",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "หนังสือเล่มนี้",
@@ -1988,7 +2097,8 @@
     "thai": "กล้วย",
     "eng": "banana",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "กลัว",
@@ -2006,19 +2116,22 @@
     "thai": "ครู",
     "eng": "teacher",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "ครึ่ง",
     "eng": "half",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "ลูกครึ่ง",
     "eng": "mixed-race person",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "lang"
   },
   {
     "thai": "เครื่อง",
@@ -2084,7 +2197,8 @@
     "thai": "น่ากิน",
     "eng": "looks tasty",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "เบื่อ",
@@ -2114,7 +2228,8 @@
     "thai": "คนแปลกหน้า",
     "eng": "stranger",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "หน้า",
@@ -2126,7 +2241,8 @@
     "thai": "ควาย",
     "eng": "buffalo",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "animal"
   },
   {
     "thai": "ตรงไป",
@@ -2156,7 +2272,8 @@
     "thai": "ปลา",
     "eng": "fish",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "ปลุก",
@@ -2276,7 +2393,8 @@
     "thai": "ชง",
     "eng": "to brew",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ยอม",
@@ -2300,13 +2418,15 @@
     "thai": "เอว",
     "eng": "waist",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "คอ",
     "eng": "neck",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "เงา",
@@ -2336,7 +2456,8 @@
     "thai": "แกง",
     "eng": "curry",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ลม",
@@ -2348,7 +2469,8 @@
     "thai": "เบอร์",
     "eng": "number",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "กางเกง",
@@ -2360,13 +2482,15 @@
     "thai": "แตงโม",
     "eng": "watermelon",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "กาแฟ",
     "eng": "coffee",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ดนตรี",
@@ -2420,7 +2544,8 @@
     "thai": "เค็ม",
     "eng": "salty",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "จน",
@@ -2552,7 +2677,8 @@
     "thai": "แกงเขียว",
     "eng": "green curry",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "หาม",
@@ -2582,13 +2708,15 @@
     "thai": "หิว",
     "eng": "hungry",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "หุง",
     "eng": "to cook (rice)",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "หมุน",
@@ -2642,67 +2770,78 @@
     "thai": "สอง",
     "eng": "two",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "สาม",
     "eng": "three",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "ศูนย์",
     "eng": "zero; center",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "number"
   },
   {
     "thai": "โหล",
     "eng": "dozen; jar",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "แสน",
     "eng": "hundred thousand",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "หมู",
     "eng": "pork; pig",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "หมี",
     "eng": "bear",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "animal"
   },
   {
     "thai": "หนู",
     "eng": "mouse; rat",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "animal"
   },
   {
     "thai": "หอย",
     "eng": "shellfish",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "แขน",
     "eng": "arm",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ขน",
     "eng": "body hair; fur",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ขวัญ",
@@ -2714,7 +2853,8 @@
     "thai": "หาง",
     "eng": "tail",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "หลัง",
@@ -2768,7 +2908,8 @@
     "thai": "ภรรยา",
     "eng": "wife (formal)",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "family"
   },
   {
     "thai": "รับ",
@@ -2822,7 +2963,8 @@
     "thai": "นับ",
     "eng": "to count",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "เช็ด",
@@ -2852,7 +2994,8 @@
     "thai": "ล้างรถ",
     "eng": "car wash",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "แห่ง",
@@ -2870,7 +3013,8 @@
     "thai": "เฉาก๊วย",
     "eng": "grass jelly",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "แห้ง",
@@ -2882,25 +3026,29 @@
     "thai": "เช้า",
     "eng": "morning",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ข้าวผัดสับปะรด",
     "eng": "pineapple fried rice",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ปังกระเทียม",
     "eng": "garlic bread",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ซุปมะเขือเทศ",
     "eng": "tomato soup",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ห้าม",
@@ -2912,7 +3060,8 @@
     "thai": "ห้ามจอดรถ",
     "eng": "no parking",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "ห้ามสูบบุหรี่",
@@ -2924,7 +3073,8 @@
     "thai": "กุ้งชุบแป้งทอด",
     "eng": "battered fried shrimp",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "จาก",
@@ -2943,20 +3093,21 @@
     "eng": "China",
     "tier": 3,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "จีน",
     "eng": "Chinese; China",
     "tier": 2,
     "complexity": 1,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ตอนนี้",
     "eng": "now",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "กับ",
@@ -2968,7 +3119,8 @@
     "thai": "แฟน",
     "eng": "girlfriend; boyfriend",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "อาศัย",
@@ -2998,7 +3150,8 @@
     "thai": "สถานี",
     "eng": "station",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ฟ้า",
@@ -3010,7 +3163,8 @@
     "thai": "รถของผม",
     "eng": "my car",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "พวกเรา",
@@ -3041,14 +3195,14 @@
     "eng": "Bangkok (full name)",
     "tier": 4,
     "complexity": 3,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "กรุงเทพ",
     "eng": "Bangkok",
     "tier": 2,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "มหา",
@@ -3066,7 +3220,8 @@
     "thai": "ทุกเช้า",
     "eng": "every morning",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ทุก",
@@ -3078,85 +3233,99 @@
     "thai": "ทุกเย็น",
     "eng": "every evening",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "อาหารเย็น",
     "eng": "dinner",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "อาหารเช้า",
     "eng": "breakfast",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "อาหารกลางวัน",
     "eng": "lunch",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "อาหารเที่ยง",
     "eng": "lunch (noon meal)",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "อาหารวีแกน",
     "eng": "vegan food",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "อาหารเจ",
     "eng": "Chinese vegan (jay) food",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "กาแฟเย็น",
     "eng": "iced coffee",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "กาแฟร้อน",
     "eng": "hot coffee",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ตอนเย็น",
     "eng": "in the evening",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ตอนเช้า",
     "eng": "in the morning",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ตอนบ่าย",
     "eng": "in the afternoon",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ตอน",
     "eng": "time; period",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "กลางวัน",
     "eng": "daytime",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ทำงาน",
@@ -3186,7 +3355,8 @@
     "thai": "ทำกับข้าว",
     "eng": "to cook",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ทำผม",
@@ -3282,7 +3452,8 @@
     "thai": "จะทำอาหาร",
     "eng": "will cook",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "จะไป",
@@ -3294,25 +3465,29 @@
     "thai": "พรุ่งนี้",
     "eng": "tomorrow",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "เมื่อวาน",
     "eng": "yesterday",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "หาหมอ",
     "eng": "to see a doctor",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "เดี๋ยว",
     "eng": "in a moment",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ส่ง",
@@ -3336,13 +3511,15 @@
     "thai": "สาย",
     "eng": "late",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "มาสาย",
     "eng": "to come late",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "เรียบร้อย",
@@ -3366,7 +3543,8 @@
     "thai": "รอบที่แล้ว",
     "eng": "last time",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ไปเที่ยว",
@@ -3378,7 +3556,8 @@
     "thai": "เมื่อคืน",
     "eng": "last night",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ไม่",
@@ -3444,7 +3623,8 @@
     "thai": "ร้านกาแฟ",
     "eng": "coffee shop",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ตุ๊กตาหมี",
@@ -3510,13 +3690,15 @@
     "thai": "การเดินทาง",
     "eng": "travel",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "การกิน",
     "eng": "eating",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "การนอน",
@@ -3528,7 +3710,8 @@
     "thai": "การออกกำลังกาย",
     "eng": "exercise",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "การประชุม",
@@ -3546,7 +3729,8 @@
     "thai": "การขับรถ",
     "eng": "driving",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "การจอง",
@@ -3558,7 +3742,8 @@
     "thai": "กาย",
     "eng": "body",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "ลูกค้า",
@@ -3576,13 +3761,15 @@
     "thai": "โรงพยาบาล",
     "eng": "hospital",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "รถพยาบาล",
     "eng": "ambulance",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "โรงงาน",
@@ -3612,7 +3799,8 @@
     "thai": "โรงรถ",
     "eng": "garage",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "โรงจำนำ",
@@ -3642,13 +3830,15 @@
     "thai": "นักเขียน",
     "eng": "writer",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "นักแสดง",
     "eng": "actor",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "นักท่องเที่ยว",
@@ -3660,31 +3850,36 @@
     "thai": "นักข่าว",
     "eng": "journalist",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "นักดนตรี",
     "eng": "musician",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "นักธุรกิจ",
     "eng": "businessperson",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "ผู้ใหญ่",
     "eng": "adult",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "ผู้ชาย",
     "eng": "man",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "ผู้ฟัง",
@@ -3702,7 +3897,8 @@
     "thai": "ผู้โดยสาร",
     "eng": "passenger",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ผู้สร้าง",
@@ -3714,7 +3910,8 @@
     "thai": "สัตว์",
     "eng": "animal",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "animal"
   },
   {
     "thai": "จริง",
@@ -3738,61 +3935,71 @@
     "thai": "ชาวบ้าน",
     "eng": "villagers; locals",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "ชาวเขา",
     "eng": "hill tribe people",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "ชาวประมง",
     "eng": "fisherman",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "ชาวนา",
     "eng": "rice farmer",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "ชาวเมือง",
     "eng": "city dwellers",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "ชาวพุทธ",
     "eng": "Buddhists",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "family"
   },
   {
     "thai": "ชาวต่างชาติ",
     "eng": "foreigner",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "lang"
   },
   {
     "thai": "ต่างชาติ",
     "eng": "foreign",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "lang"
   },
   {
     "thai": "นก",
     "eng": "bird",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "มด",
     "eng": "ant",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "ไม้",
@@ -3804,7 +4011,8 @@
     "thai": "ร้อย",
     "eng": "hundred",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "น้อย",
@@ -3816,7 +4024,8 @@
     "thai": "น้อง",
     "eng": "younger sibling",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "ร้อน",
@@ -3876,13 +4085,15 @@
     "thai": "เค้ก",
     "eng": "cake",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "โค้ก",
     "eng": "Coke",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "นัด",
@@ -3900,20 +4111,22 @@
     "thai": "ข้าวผัด",
     "eng": "fried rice",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "พม่า",
     "eng": "Myanmar",
     "tier": 3,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "พระ",
     "eng": "monk; holy",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "ศรี",
@@ -3931,13 +4144,15 @@
     "thai": "วินมอเตอร์ไซค์",
     "eng": "motorbike taxi",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ปาก",
     "eng": "mouth",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ซอย",
@@ -3949,7 +4164,8 @@
     "thai": "แป๊บ",
     "eng": "a moment",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ถึง",
@@ -4003,49 +4219,57 @@
     "thai": "พริก",
     "eng": "chili",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ผงชูรส",
     "eng": "MSG",
     "tier": 4,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "รสชาติ",
     "eng": "taste",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "food"
   },
   {
     "thai": "รส",
     "eng": "flavor",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ย่าง",
     "eng": "to grill",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ไก่ย่าง",
     "eng": "grilled chicken",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ส้มตำ",
     "eng": "papaya salad",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ต้มยำ",
     "eng": "tom yum",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ตำ",
@@ -4057,13 +4281,15 @@
     "thai": "ส้ม",
     "eng": "orange",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "น้ำปลา",
     "eng": "fish sauce",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ใช่ไหม",
@@ -4124,13 +4350,14 @@
     "eng": "England; English",
     "tier": 2,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "กุญแจรถ",
     "eng": "car key",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ที่ไหน",
@@ -4256,7 +4483,8 @@
     "thai": "อาหารซื้อกลับบ้าน",
     "eng": "takeaway food",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "วีซ่า",
@@ -4304,7 +4532,8 @@
     "thai": "มีเวลา",
     "eng": "to have time",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "เงินสด",
@@ -4316,7 +4545,8 @@
     "thai": "แม่",
     "eng": "mother",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "แพงที่สุด",
@@ -4328,7 +4558,8 @@
     "thai": "เป็นคนไทย",
     "eng": "is Thai",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "lang"
   },
   {
     "thai": "มีกลิ่นอับ",
@@ -4382,13 +4613,15 @@
     "thai": "หวัด",
     "eng": "a cold",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "ภาษาอังกฤษ",
     "eng": "English (language)",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "lang"
   },
   {
     "thai": "สอน",
@@ -4424,7 +4657,8 @@
     "thai": "สั่งอาหาร",
     "eng": "to order food",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "เข้า",
@@ -4532,7 +4766,8 @@
     "thai": "พิมพ์ภาษาไทยเร็วขึ้น",
     "eng": "to type Thai faster",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "lang"
   },
   {
     "thai": "แป้นพิมพ์",
@@ -4628,7 +4863,8 @@
     "thai": "มีปัญหาสุขภาพ",
     "eng": "to have health problems",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "เอา",
@@ -4640,25 +4876,29 @@
     "thai": "พูดภาษาไทยกับคนไทย",
     "eng": "to speak Thai with Thai people",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "lang"
   },
   {
     "thai": "อยากซื้อมอเตอร์ไซค์",
     "eng": "to want to buy a motorcycle",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ชอบอาหารไทย",
     "eng": "to like Thai food",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "กุ้ง",
     "eng": "shrimp",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "อาศัยอยู่ที่กรุงเทพฯ",
@@ -4670,7 +4910,8 @@
     "thai": "หนึ่งปีแล้ว",
     "eng": "one year already",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "พิพิธภัณฑ์",
@@ -4682,31 +4923,36 @@
     "thai": "สัปดาห์",
     "eng": "week",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "อาทิตย์",
     "eng": "week; sun; Sunday",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "อาทิตย์ที่แล้ว",
     "eng": "last week",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "เดือนที่แล้ว",
     "eng": "last month",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ปีที่แล้ว",
     "eng": "last year",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ครั้ง",
@@ -4718,127 +4964,148 @@
     "thai": "ครั้งที่แล้ว",
     "eng": "last time",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "วันอาทิตย์ที่แล้ว",
     "eng": "last Sunday",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "date"
   },
   {
     "thai": "วันพฤหัสบดี",
     "eng": "Thursday",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "วันอาทิตย์",
     "eng": "Sunday",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "เป็ด",
     "eng": "duck",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "แปด",
     "eng": "eight",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "หนึ่ง",
     "eng": "one",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "ห้า",
     "eng": "five",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "หก",
     "eng": "six",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "เจ็ด",
     "eng": "seven",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "เก้า",
     "eng": "nine",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "ยี่สิบ",
     "eng": "twenty",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "สิบเอ็ด",
     "eng": "eleven",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "สามสิบเอ็ด",
     "eng": "thirty-one",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "หนึ่งร้อย",
     "eng": "one hundred",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "หนึ่งพัน",
     "eng": "one thousand",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "หมื่น",
     "eng": "ten thousand",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "หนึ่งหมื่น",
     "eng": "ten thousand",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "ห้าหมื่น",
     "eng": "fifty thousand",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "หนึ่งแสน",
     "eng": "one hundred thousand",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "หนึ่งล้าน",
     "eng": "one million",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "น้ำเปล่าหนึ่งขวด",
@@ -4880,13 +5147,15 @@
     "thai": "สี่",
     "eng": "four",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "number"
   },
   {
     "thai": "หู",
     "eng": "ear",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "หูฟัง",
@@ -4910,25 +5179,29 @@
     "thai": "หวาน",
     "eng": "sweet",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ขนม",
     "eng": "snack; sweets",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ขนมปัง",
     "eng": "bread",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "เหลือง",
     "eng": "yellow",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "colour"
   },
   {
     "thai": "สูง",
@@ -4946,7 +5219,8 @@
     "thai": "ซุป",
     "eng": "soup",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "นิด",
@@ -4994,31 +5268,36 @@
     "thai": "ขับรถ",
     "eng": "to drive (a car)",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "ผัว",
     "eng": "husband (informal)",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "น้ำเปล่า",
     "eng": "plain water",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "น้ำร้อน",
     "eng": "hot water",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "น้ำเย็น",
     "eng": "cold water",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ตะวันออก",
@@ -5036,19 +5315,22 @@
     "thai": "แปรงสีฟัน",
     "eng": "toothbrush",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "แปรงสีฟันไฟฟ้า",
     "eng": "electric toothbrush",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "ยาสีฟัน",
     "eng": "toothpaste",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "ซักผ้า",
@@ -5102,7 +5384,8 @@
     "thai": "เพื่อน",
     "eng": "friend",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "ปากกา",
@@ -5114,7 +5397,8 @@
     "thai": "แมว",
     "eng": "cat",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "เสื้อ",
@@ -5132,7 +5416,8 @@
     "thai": "ตั๋ว",
     "eng": "ticket",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "กล่อง",
@@ -5162,19 +5447,22 @@
     "thai": "จักรยาน",
     "eng": "bicycle",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ผัดไทย",
     "eng": "pad thai",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ชาไทย",
     "eng": "Thai tea",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ปัญหา",
@@ -5330,7 +5618,8 @@
     "thai": "รู้สึกไม่สบาย",
     "eng": "to feel unwell",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "หลังจาก",
@@ -5750,31 +6039,36 @@
     "thai": "พี่ชาย",
     "eng": "older brother",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "น้องสาว",
     "eng": "younger sister",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "ลูก",
     "eng": "child (one's own)",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "พ่อ",
     "eng": "father",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "พ่อแม่",
     "eng": "parents",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "พวกเขา",
@@ -5792,25 +6086,29 @@
     "thai": "คนขับแท็กซี่",
     "eng": "taxi driver",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "พยาบาล",
     "eng": "nurse",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "หัวหน้า",
     "eng": "boss; head",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "ไม่สบาย",
     "eng": "sick; unwell",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "สบายดี",
@@ -5828,7 +6126,8 @@
     "thai": "ปี",
     "eng": "year",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "แดด",
@@ -5912,7 +6211,8 @@
     "thai": "ตรงเวลา",
     "eng": "on time",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ออกไป",
@@ -5930,7 +6230,8 @@
     "thai": "หิวข้าว",
     "eng": "hungry",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ว่ายน้ำ",
@@ -5942,13 +6243,15 @@
     "thai": "แต่งงาน",
     "eng": "to marry; married",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "โสด",
     "eng": "single (unmarried)",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "เสื้อโค้ท",
@@ -6008,25 +6311,29 @@
     "thai": "สี",
     "eng": "color",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "colour"
   },
   {
     "thai": "สีฟ้า",
     "eng": "blue",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "colour"
   },
   {
     "thai": "แดง",
     "eng": "red",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "colour"
   },
   {
     "thai": "สีแดง",
     "eng": "red (color)",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "colour"
   },
   {
     "thai": "หมด",
@@ -6068,77 +6375,85 @@
     "thai": "ยี่สิบสี่",
     "eng": "twenty-four",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "ยี่สิบห้า",
     "eng": "twenty-five",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "สามสิบ",
     "eng": "thirty",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "number"
   },
   {
     "thai": "เก้าสิบแปด",
     "eng": "ninety-eight",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "number"
   },
   {
     "thai": "อเมริกา",
     "eng": "America",
     "tier": 2,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "อเมริกัน",
     "eng": "American",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "lang"
   },
   {
     "thai": "คนอเมริกัน",
     "eng": "American person",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "lang"
   },
   {
     "thai": "คนจีน",
     "eng": "Chinese person",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "lang"
   },
   {
     "thai": "บราซิล",
     "eng": "Brazil",
     "tier": 3,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "แคนาดา",
     "eng": "Canada",
     "tier": 3,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "นิวยอร์ก",
     "eng": "New York",
     "tier": 3,
     "complexity": 3,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "โตรอนโต",
     "eng": "Toronto",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "เมืองหลวง",
@@ -6151,7 +6466,7 @@
     "eng": "Ayutthaya",
     "tier": 3,
     "complexity": 3,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "ทั่วโลก",
@@ -6175,7 +6490,8 @@
     "thai": "ผู้คน",
     "eng": "people",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "เป็นมิตร",
@@ -6229,25 +6545,29 @@
     "thai": "การจราจร",
     "eng": "traffic",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "จราจร",
     "eng": "traffic",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "รถติด",
     "eng": "traffic jam",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "ติดขัด",
     "eng": "to be jammed; stuck",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "แออัด",
@@ -6289,13 +6609,15 @@
     "thai": "ข้าวเช้า",
     "eng": "breakfast (colloquial)",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "เมนู",
     "eng": "menu",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "คิดถึง",
@@ -6325,43 +6647,50 @@
     "thai": "วันจันทร์หน้า",
     "eng": "next Monday",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "date"
   },
   {
     "thai": "วันจันทร์ที่แล้ว",
     "eng": "last Monday",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "date"
   },
   {
     "thai": "เดือนหน้า",
     "eng": "next month",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ปีหน้า",
     "eng": "next year",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ปีนี้",
     "eng": "this year",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "สัปดาห์นี้",
     "eng": "this week",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "อาทิตย์หน้า",
     "eng": "next week",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "แปล",
@@ -6385,13 +6714,15 @@
     "thai": "นานแล้ว",
     "eng": "a long time ago; for a long time now",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "มานานแล้ว",
     "eng": "for a long time (up to now)",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "อาศัยอยู่",
@@ -6403,7 +6734,8 @@
     "thai": "ข้าวเหนียว",
     "eng": "sticky rice",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ที่นี่",
@@ -6427,7 +6759,8 @@
     "thai": "ทุกคน",
     "eng": "everyone",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "ช้าๆ",
@@ -6559,13 +6892,15 @@
     "thai": "เวลาว่าง",
     "eng": "free time",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "เจ",
     "eng": "vegetarian (Chinese-style vegan)",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "กีตาร์",
@@ -6584,7 +6919,7 @@
     "eng": "Chiang Mai",
     "tier": 2,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "ทั้งหมด",
@@ -6662,31 +6997,36 @@
     "thai": "ปวด",
     "eng": "to ache; pain",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ปวดท้อง",
     "eng": "stomach ache",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ปวดหัว",
     "eng": "headache",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ปวดฟัน",
     "eng": "toothache",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ทั้งวัน",
     "eng": "all day",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "นอนหลับ",
@@ -6704,43 +7044,50 @@
     "thai": "ข้าวกลางวัน",
     "eng": "lunch (colloquial)",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ชั่วโมง",
     "eng": "hour",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ชม.",
     "eng": "hr. (abbreviation of ชั่วโมง)",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ออกกำลังกาย",
     "eng": "to exercise",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "body"
   },
   {
     "thai": "นาที",
     "eng": "minute",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "หมอ",
     "eng": "doctor",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "สักครู่",
     "eng": "a moment",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "รอสักครู่",
@@ -6776,20 +7123,22 @@
     "thai": "แบบไทย",
     "eng": "Thai style",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "lang"
   },
   {
     "thai": "พัทยา",
     "eng": "Pattaya",
     "tier": 2,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "ใช้เวลา",
     "eng": "to take (time)",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "เอกสาร",
@@ -6819,7 +7168,8 @@
     "thai": "ไปหาหมอ",
     "eng": "to go to the doctor",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ไปก่อน",
@@ -6843,7 +7193,8 @@
     "thai": "แป๊บหนึ่ง",
     "eng": "just a second",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ดีๆ",
@@ -6897,7 +7248,8 @@
     "thai": "กินยา",
     "eng": "to take medicine",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "รีบ",
@@ -6921,7 +7273,8 @@
     "thai": "เย็นนี้",
     "eng": "this evening",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "แพงขึ้น",
@@ -6945,7 +7298,8 @@
     "thai": "ภาษาญี่ปุ่น",
     "eng": "Japanese (language)",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "lang"
   },
   {
     "thai": "ต่างประเทศ",
@@ -6958,25 +7312,28 @@
     "eng": "Spain",
     "tier": 2,
     "complexity": 1,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ภาษาสเปน",
     "eng": "Spanish (language)",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "lang"
   },
   {
     "thai": "ขึ้นเครื่องบิน",
     "eng": "to board a plane",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ขึ้นรถ",
     "eng": "to get in a vehicle",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "ด้วยกัน",
@@ -6994,7 +7351,8 @@
     "thai": "ก๋วยเตี๋ยว",
     "eng": "noodle soup",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "food"
   },
   {
     "thai": "ถุงพลาสติก",
@@ -7186,13 +7544,15 @@
     "thai": "คนอื่น",
     "eng": "other people",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "วันอื่น",
     "eng": "another day",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "เรื่องอื่น",
@@ -7384,7 +7744,8 @@
     "thai": "ไข้",
     "eng": "fever",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "พูดไม่ทัน",
@@ -7486,13 +7847,15 @@
     "thai": "บางคน",
     "eng": "some people",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "บางวัน",
     "eng": "some days",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "บางสิ่ง",
@@ -7510,7 +7873,8 @@
     "thai": "รถยนต์",
     "eng": "car (automobile)",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ตอบ",
@@ -7522,7 +7886,8 @@
     "thai": "เดินทาง",
     "eng": "to travel",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "เดินเล่น",
@@ -7576,13 +7941,15 @@
     "thai": "นั่งรถ",
     "eng": "to ride (a vehicle)",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "รถไฟฟ้า",
     "eng": "skytrain, electric train",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "นั่งเล่น",
@@ -7600,25 +7967,29 @@
     "thai": "วันอังคาร",
     "eng": "Tuesday",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "วันพุธ",
     "eng": "Wednesday",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "date"
   },
   {
     "thai": "วันพฤหัส",
     "eng": "Thursday (short)",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "วันศุกร์",
     "eng": "Friday",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "date"
   },
   {
     "thai": "เปลี่ยน",
@@ -7636,7 +8007,8 @@
     "thai": "ยางรถ",
     "eng": "tyre",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "เปลี่ยนเงิน",
@@ -7673,7 +8045,7 @@
     "eng": "Surin (province)",
     "tier": 3,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "นิดนึง",
@@ -7691,13 +8063,15 @@
     "thai": "ผักชี",
     "eng": "coriander",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "น้ำตาล",
     "eng": "sugar",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "เม็ด",
@@ -7721,13 +8095,15 @@
     "thai": "น้ำแข็ง",
     "eng": "ice",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "น้ำตา",
     "eng": "tears",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "แว่นตา",
@@ -7745,13 +8121,15 @@
     "thai": "เลี้ยว",
     "eng": "to turn",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "สีขาว",
     "eng": "white",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "colour"
   },
   {
     "thai": "รหัสผ่าน",
@@ -7775,7 +8153,8 @@
     "thai": "เดี๋ยวนี้",
     "eng": "nowadays; right now",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "แรก",
@@ -7841,7 +8220,8 @@
     "thai": "เร็วๆ นี้",
     "eng": "soon",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "เกิน",
@@ -7919,7 +8299,8 @@
     "thai": "ผู้เฒ่า",
     "eng": "elder",
     "tier": 4,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "ประเสริฐ",
@@ -7973,91 +8354,106 @@
     "thai": "ปลาวาฬ",
     "eng": "whale",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "animal"
   },
   {
     "thai": "ฤดู",
     "eng": "season",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ฤดูหนาว",
     "eng": "winter",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "มกราคม",
     "eng": "January",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "กุมภาพันธ์",
     "eng": "February",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "มีนาคม",
     "eng": "March",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "เมษายน",
     "eng": "April",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "พฤษภาคม",
     "eng": "May",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "มิถุนายน",
     "eng": "June",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "กรกฎาคม",
     "eng": "July",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "สิงหาคม",
     "eng": "August",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "กันยายน",
     "eng": "September",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "ตุลาคม",
     "eng": "October",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "พฤศจิกายน",
     "eng": "November",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "ธันวาคม",
     "eng": "December",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "date"
   },
   {
     "thai": "หลาย",
@@ -8087,13 +8483,15 @@
     "thai": "ถั่ว",
     "eng": "bean, nut",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "วัว",
     "eng": "cow",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "ครัว",
@@ -8147,7 +8545,8 @@
     "thai": "สยาม",
     "eng": "Siam (station)",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "location"
   },
   {
     "thai": "ตื่นสาย",
@@ -8159,7 +8558,8 @@
     "thai": "เกาลัด",
     "eng": "chestnut",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "สุขา",
@@ -8177,13 +8577,15 @@
     "thai": "ญาติ",
     "eng": "relative",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "ไม่มีรสชาติ",
     "eng": "tasteless, bland",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "food"
   },
   {
     "thai": "สตางค์",
@@ -8213,7 +8615,8 @@
     "thai": "ทหาร",
     "eng": "soldier",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "ฉลาด",
@@ -8237,7 +8640,8 @@
     "thai": "หญิง",
     "eng": "female",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "family"
   },
   {
     "thai": "สัญญาณ",
@@ -8279,7 +8683,8 @@
     "thai": "ปฏิทิน",
     "eng": "calendar",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "กฎหมาย",
@@ -8375,7 +8780,8 @@
     "thai": "สรรพคุณ",
     "eng": "properties, benefits (of medicine)",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "body"
   },
   {
     "thai": "บรรยาย",
@@ -8399,13 +8805,15 @@
     "thai": "บรรพบุรุษ",
     "eng": "ancestors",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "family"
   },
   {
     "thai": "บรรณาธิการ",
     "eng": "editor",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "บรรทม",
@@ -8447,7 +8855,8 @@
     "thai": "ผิวพรรณ",
     "eng": "complexion",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "body"
   },
   {
     "thai": "สวรรค์",
@@ -8459,19 +8868,22 @@
     "thai": "ท่าอากาศยานสุวรรณภูมิ",
     "eng": "Suvarnabhumi Airport",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "อากาศยาน",
     "eng": "aircraft (formal)",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "ยานอวกาศ",
     "eng": "spacecraft",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "เลิกรา",
@@ -8495,7 +8907,8 @@
     "thai": "สุขภาพ",
     "eng": "health",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "พลเมือง",
@@ -8561,7 +8974,8 @@
     "thai": "รถขยะ",
     "eng": "garbage truck",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "เกษตรกรรม",
@@ -8597,7 +9011,8 @@
     "thai": "มะพร้าว",
     "eng": "coconut",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "จดจำ",
@@ -8633,7 +9048,8 @@
     "thai": "เจ็บ",
     "eng": "to hurt",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ใจอ่อน",
@@ -8681,7 +9097,8 @@
     "thai": "เจ้านาย",
     "eng": "boss",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "กวน",
@@ -8741,7 +9158,8 @@
     "thai": "กระดูก",
     "eng": "bone",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "กระโปรง",
@@ -8771,19 +9189,22 @@
     "thai": "งู",
     "eng": "snake",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "animal"
   },
   {
     "thai": "เงาะ",
     "eng": "rambutan",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "งานแต่งงาน",
     "eng": "wedding",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "family"
   },
   {
     "thai": "โง่เง่า",
@@ -8795,7 +9216,8 @@
     "thai": "กระทิงแดง",
     "eng": "Red Bull",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "food"
   },
   {
     "thai": "เร่ง",
@@ -8843,13 +9265,15 @@
     "thai": "กะเพรา",
     "eng": "holy basil",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ผัดกะเพรา",
     "eng": "stir-fried basil dish",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "food"
   },
   {
     "thai": "แค่ไหน",
@@ -8861,13 +9285,15 @@
     "thai": "เอเชีย",
     "eng": "Asia",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "location"
   },
   {
     "thai": "เอเชียตะวันออกเฉียงใต้",
     "eng": "Southeast Asia",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "ใต้",
@@ -8915,7 +9341,8 @@
     "thai": "จอดรถ",
     "eng": "to park",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "สะดวก",
@@ -8957,7 +9384,8 @@
     "thai": "ทะเลเดดซี",
     "eng": "the Dead Sea",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "ธง",
@@ -8976,13 +9404,14 @@
     "eng": "Turkey",
     "tier": 3,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "เทา",
     "eng": "grey",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "colour"
   },
   {
     "thai": "เสื้อแจ็คเก็ต",
@@ -9030,19 +9459,22 @@
     "thai": "ช่างภาพ",
     "eng": "photographer",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "ช่างถ่ายรูป",
     "eng": "photographer",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "ช่างซ่อม",
     "eng": "repairman",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "ซ่อม",
@@ -9072,43 +9504,50 @@
     "thai": "ช่าง",
     "eng": "technician, craftsman",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "job"
   },
   {
     "thai": "ช่างไฟฟ้า",
     "eng": "electrician",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "ช่างประปา",
     "eng": "plumber",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "ช่างแอร์",
     "eng": "AC technician",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "ช่างไม้",
     "eng": "carpenter",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "ช่างก่อสร้าง",
     "eng": "construction worker",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "ช่างกุญแจ",
     "eng": "locksmith",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "สัก",
@@ -9120,7 +9559,8 @@
     "thai": "ช่างสัก",
     "eng": "tattoo artist",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "ช่างคิด",
@@ -9138,25 +9578,29 @@
     "thai": "ผู้ขาย",
     "eng": "seller",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "อะโวคาโด",
     "eng": "avocado",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "องุ่น",
     "eng": "grapes",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "มะม่วง",
     "eng": "mango",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "หวี",
@@ -9168,49 +9612,57 @@
     "thai": "สับปะรด",
     "eng": "pineapple",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ทุเรียน",
     "eng": "durian",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "พู",
     "eng": "segment (durian)",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "มังคุด",
     "eng": "mangosteen",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ลำไย",
     "eng": "longan",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ลิ้นจี่",
     "eng": "lychee",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "มะนาว",
     "eng": "lime",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "มะเขือเทศ",
     "eng": "tomato",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "food"
   },
   {
     "thai": "กล้องถ่ายรูป",
@@ -9222,13 +9674,15 @@
     "thai": "สีเหลือง",
     "eng": "yellow",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "colour"
   },
   {
     "thai": "โปรแกรมเมอร์",
     "eng": "programmer",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "หน้าต่าง",
@@ -9246,13 +9700,15 @@
     "thai": "คนแก่",
     "eng": "old person",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "หนุ่ม",
     "eng": "young man",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "สูบบุหรี่",
@@ -9271,37 +9727,42 @@
     "eng": "United States",
     "tier": 3,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "อเมริกาใต้",
     "eng": "South America",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "อเมริกาเหนือ",
     "eng": "North America",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "อเมริกากลาง",
     "eng": "Central America",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "ภาษาอีสาน",
     "eng": "Isaan language",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "lang"
   },
   {
     "thai": "ภาษาลาว",
     "eng": "Lao language",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "lang"
   },
   {
     "thai": "หน้ากาก",
@@ -9319,13 +9780,15 @@
     "thai": "เที่ยวบิน",
     "eng": "flight",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "สีน้ำตาล",
     "eng": "brown",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "colour"
   },
   {
     "thai": "รูดบัตร",
@@ -9373,7 +9836,8 @@
     "thai": "เภสัช",
     "eng": "pharmacist (short)",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "มั่นใจ",
@@ -9428,7 +9892,7 @@
     "eng": "Hanoi",
     "tier": 2,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "ป่ะ",
@@ -9488,25 +9952,29 @@
     "thai": "ครูภาษาไทย",
     "eng": "Thai teacher",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "ครูสอนภาษาไทย",
     "eng": "Thai language teacher",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "ไวน์แดง",
     "eng": "red wine",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ครูมวยไทย",
     "eng": "Muay Thai coach",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "job"
   },
   {
     "thai": "วีซ่าไทย",
@@ -9578,7 +10046,8 @@
     "thai": "ชิมดู",
     "eng": "to have a taste",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "โทรขอ",
@@ -9668,7 +10137,8 @@
     "thai": "เมื่อคืนนี้",
     "eng": "last night",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "แถม",
@@ -9698,7 +10168,8 @@
     "thai": "ช่วง",
     "eng": "period, stretch",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "วิธี",
@@ -9764,7 +10235,8 @@
     "thai": "ผมสั้น",
     "eng": "short hair",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "เตี้ย",
@@ -9818,13 +10290,15 @@
     "thai": "สวนสัตว์",
     "eng": "zoo",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "animal"
   },
   {
     "thai": "ตุ๊กแก",
     "eng": "gecko",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "animal"
   },
   {
     "thai": "ผอม",
@@ -9842,13 +10316,15 @@
     "thai": "น้ำอุ่น",
     "eng": "warm water",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ลวก",
     "eng": "to scald, blanch",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ระวัง",
@@ -9860,7 +10336,8 @@
     "thai": "สะใภ้",
     "eng": "daughter-in-law",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "ใฝ่",
@@ -9896,7 +10373,8 @@
     "thai": "ใบ้",
     "eng": "mute",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "body"
   },
   {
     "thai": "ใย",
@@ -9950,7 +10428,8 @@
     "thai": "เขาชีจรรย์",
     "eng": "Khao Chi Chan (Buddha mountain)",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "ปฏิบัติธรรมภาวนา",
@@ -10046,151 +10525,176 @@
     "thai": "หกโมงเช้า",
     "eng": "6 am",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "เจ็ดโมงเช้า",
     "eng": "7 am",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "แปดโมงเช้า",
     "eng": "8 am",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "เก้าโมงเช้า",
     "eng": "9 am",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "สิบโมงเช้า",
     "eng": "10 am",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "สิบเอ็ดโมงเช้า",
     "eng": "11 am",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "เที่ยง",
     "eng": "noon",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "บ่าย",
     "eng": "afternoon",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "บ่ายโมง",
     "eng": "1 pm",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "บ่ายสองโมง",
     "eng": "2 pm",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "บ่ายสามโมง",
     "eng": "3 pm",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "สี่โมงเย็น",
     "eng": "4 pm",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "ห้าโมงเย็น",
     "eng": "5 pm",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "หกโมงเย็น",
     "eng": "6 pm",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "หนึ่งทุ่ม",
     "eng": "7 pm",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "สองทุ่ม",
     "eng": "8 pm",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "สามทุ่ม",
     "eng": "9 pm",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "สี่ทุ่ม",
     "eng": "10 pm",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ห้าทุ่ม",
     "eng": "11 pm",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "เที่ยงคืน",
     "eng": "midnight",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "ตีหนึ่ง",
     "eng": "1 am",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ตีสอง",
     "eng": "2 am",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ตีสาม",
     "eng": "3 am",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ตีสี่",
     "eng": "4 am",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ตีห้า",
     "eng": "5 am",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ทิศตะวันออก",
@@ -10203,14 +10707,14 @@
     "eng": "Ukraine",
     "tier": 2,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "เคียฟ",
     "eng": "Kyiv",
     "tier": 3,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "แหละ",
@@ -10270,7 +10774,8 @@
     "thai": "อาหารตามสั่ง",
     "eng": "made-to-order food",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "food"
   },
   {
     "thai": "ราคาหลักสิบ",
@@ -10366,155 +10871,162 @@
     "thai": "ทวีปเอเชีย",
     "eng": "Asia (continent)",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "ทวีปยุโรป",
     "eng": "Europe",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "ทวีปแอฟริกา",
     "eng": "Africa",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "ทวีปออสเตรเลีย",
     "eng": "Australia (continent)",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "ทวีปแอนตาร์กติกา",
     "eng": "Antarctica",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "สแกนดิเนเวีย",
     "eng": "Scandinavia",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "รัสเซีย",
     "eng": "Russia",
     "tier": 2,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "มาเลเซีย",
     "eng": "Malaysia",
     "tier": 2,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "อินโดนีเซีย",
     "eng": "Indonesia",
     "tier": 2,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ประเทศเยอรมนี",
     "eng": "Germany",
     "tier": 3,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ประเทศอิตาลี",
     "eng": "Italy",
     "tier": 3,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ภาษาเยอรมัน",
     "eng": "German (language)",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "lang"
   },
   {
     "thai": "ประเทศโปรตุเกส",
     "eng": "Portugal",
     "tier": 3,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ประเทศเนเธอร์แลนด์",
     "eng": "Netherlands",
     "tier": 3,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ประเทศโปแลนด์",
     "eng": "Poland",
     "tier": 3,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ประเทศตุรกี",
     "eng": "Turkey (country)",
     "tier": 3,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ประเทศเม็กซิโก",
     "eng": "Mexico",
     "tier": 3,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ประเทศนิวซีแลนด์",
     "eng": "New Zealand",
     "tier": 3,
     "complexity": 3,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "โตเกียว",
     "eng": "Tokyo",
     "tier": 3,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "เวียงจันทน์",
     "eng": "Vientiane",
     "tier": 3,
     "complexity": 3,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "พนมเปญ",
     "eng": "Phnom Penh",
     "tier": 3,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "กัวลาลัมเปอร์",
     "eng": "Kuala Lumpur",
     "tier": 3,
     "complexity": 3,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "ซิดนีย์",
     "eng": "Sydney",
     "tier": 3,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "ภาค",
@@ -10526,76 +11038,85 @@
     "thai": "ภาคเหนือ",
     "eng": "the North (of Thailand)",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "location"
   },
   {
     "thai": "ภาคกลาง",
     "eng": "the Central region",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "location"
   },
   {
     "thai": "ภาคอีสาน",
     "eng": "Isan; the Northeast",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "location"
   },
   {
     "thai": "ภาคใต้",
     "eng": "the South",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "location"
   },
   {
     "thai": "เชียงราย",
     "eng": "Chiang Rai",
     "tier": 3,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "กาญจนบุรี",
     "eng": "Kanchanaburi",
     "tier": 3,
     "complexity": 3,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "กระบี่",
     "eng": "Krabi",
     "tier": 3,
     "complexity": 2,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "เกาะเต่า",
     "eng": "Koh Tao",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "location"
   },
   {
     "thai": "เกาะพะงัน",
     "eng": "Koh Phangan",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "เกาะช้าง",
     "eng": "Koh Chang",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "location"
   },
   {
     "thai": "ดอยอินทนนท์",
     "eng": "Doi Inthanon",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "เกาะพีพี",
     "eng": "Koh Phi Phi",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "location"
   },
   {
     "thai": "แม่น้ำ",
@@ -10607,13 +11128,15 @@
     "thai": "แม่น้ำโขง",
     "eng": "Mekong River",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "แม่น้ำเจ้าพระยา",
     "eng": "Chao Phraya River",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "เพื่อ",
@@ -10673,7 +11196,8 @@
     "thai": "เนื้อ",
     "eng": "meat; flesh",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "เมื่อ",
@@ -10685,7 +11209,8 @@
     "thai": "เหงื่อ",
     "eng": "sweat",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "เลื่อน",
@@ -10697,7 +11222,8 @@
     "thai": "เลือด",
     "eng": "blood",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "นอนเล่น",
@@ -10709,13 +11235,15 @@
     "thai": "ขับรถเล่น",
     "eng": "to go for a drive",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "กินเล่น",
     "eng": "to snack; to eat for fun",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ถ่ายรูปเล่น",
@@ -10751,7 +11279,8 @@
     "thai": "ครอบครัว",
     "eng": "family",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "ประสบการณ์",
@@ -10775,7 +11304,8 @@
     "thai": "เปลี่ยนเลน",
     "eng": "to change lanes",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "กะทันหัน",
@@ -10817,7 +11347,8 @@
     "thai": "หมวกกันน็อก",
     "eng": "helmet",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "สากล",
@@ -10847,19 +11378,22 @@
     "thai": "ด่านตรวจ",
     "eng": "checkpoint",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ตำรวจ",
     "eng": "police",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "คุณตำรวจ",
     "eng": "officer (polite address)",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "มีสติ",
@@ -10907,7 +11441,8 @@
     "thai": "ต้นตำรับ",
     "eng": "original recipe; authentic",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "สูตร",
@@ -10931,25 +11466,29 @@
     "thai": "คุณตา",
     "eng": "grandpa (maternal); polite address for an elderly man",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "คุณปู่",
     "eng": "grandpa (paternal)",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "เหล้า",
     "eng": "liquor; alcohol",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ปั๊ม",
     "eng": "gas station; pump",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "ล้วนๆ",
@@ -10973,19 +11512,22 @@
     "thai": "เมื่อกี้",
     "eng": "just now",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "เมื่อก่อน",
     "eng": "before; formerly",
     "tier": 1,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "สมัยก่อน",
     "eng": "in the old days",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ของชำร่วย",
@@ -11009,7 +11551,8 @@
     "thai": "พระสงฆ์",
     "eng": "Buddhist monk (formal)",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "เจดีย์",
@@ -11087,7 +11630,8 @@
     "thai": "กินข้าว",
     "eng": "to eat (a meal)",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "บ้านเกิด",
@@ -11117,7 +11661,8 @@
     "thai": "น้องชาย",
     "eng": "younger brother",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "family"
   },
   {
     "thai": "สระว่ายน้ำ",
@@ -11159,7 +11704,8 @@
     "thai": "พุทรา",
     "eng": "jujube",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "โน่น",
@@ -11189,13 +11735,15 @@
     "thai": "น้ำนม",
     "eng": "milk",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ชานม",
     "eng": "milk tea",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ปลอม",
@@ -11237,7 +11785,8 @@
     "thai": "วิศวกร",
     "eng": "engineer",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "job"
   },
   {
     "thai": "เพิ่ง",
@@ -11261,13 +11810,15 @@
     "thai": "เป็นหวัด",
     "eng": "to have a cold",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "วันเวย์",
     "eng": "one-way (street)",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ตื่น",
@@ -11279,7 +11830,8 @@
     "thai": "บะหมี่",
     "eng": "egg noodles",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "แผนก",
@@ -11303,7 +11855,8 @@
     "thai": "สับ",
     "eng": "to mince; to chop",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "โปรด",
@@ -11327,7 +11880,8 @@
     "thai": "สุขุมวิท",
     "eng": "Sukhumvit",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "location"
   },
   {
     "thai": "อินเทอร์เน็ต",
@@ -11345,7 +11899,8 @@
     "thai": "ลงจอด",
     "eng": "to land (aircraft)",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ร้องเพลง",
@@ -11387,25 +11942,29 @@
     "thai": "นาฬิกา",
     "eng": "clock; watch",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "อนาคต",
     "eng": "future",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "อดีต",
     "eng": "past",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "เจ็บคอ",
     "eng": "sore throat",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "ประโยค",
@@ -11423,13 +11982,15 @@
     "thai": "สุก",
     "eng": "ripe; cooked",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "นวดเท้า",
     "eng": "foot massage",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "body"
   },
   {
     "thai": "จอง",
@@ -11471,7 +12032,8 @@
     "thai": "เต็มถัง",
     "eng": "full tank",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "แบต",
@@ -11483,13 +12045,15 @@
     "thai": "อิ่ม",
     "eng": "full (from eating)",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "สวนลุมฯ",
     "eng": "Lumphini Park",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "location"
   },
   {
     "thai": "คล่อง",
@@ -11501,7 +12065,8 @@
     "thai": "เช้าตรู่",
     "eng": "early morning; dawn",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ดอย",
@@ -11519,7 +12084,8 @@
     "thai": "อำเภอดอยสะเก็ด",
     "eng": "Doi Saket district",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "ออกบิณฑบาต",
@@ -11561,7 +12127,8 @@
     "thai": "วันสุดท้าย",
     "eng": "the last day",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "เอง",
@@ -11573,13 +12140,15 @@
     "thai": "ดึก",
     "eng": "late at night",
     "tier": 1,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "ดึกแล้ว",
     "eng": "it's late",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "นอนดึก",
@@ -11651,13 +12220,15 @@
     "thai": "ปิ้ง",
     "eng": "to toast; to grill",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "food"
   },
   {
     "thai": "ขนมปังปิ้ง",
     "eng": "toast",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "food"
   },
   {
     "thai": "คลายร้อน",
@@ -11687,19 +12258,22 @@
     "thai": "ครู่",
     "eng": "a moment (as in สักครู่)",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "สักพัก",
     "eng": "a while",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "สักวัน",
     "eng": "someday",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "คริสต์มาส",
@@ -11723,7 +12297,8 @@
     "thai": "เสาร์นี้",
     "eng": "this Saturday",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "date"
   },
   {
     "thai": "เท่ากัน",
@@ -11777,13 +12352,15 @@
     "thai": "สีชมพู",
     "eng": "pink",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "colour"
   },
   {
     "thai": "สีม่วง",
     "eng": "purple",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "colour"
   },
   {
     "thai": "หมวกแก็ป",
@@ -11825,55 +12402,64 @@
     "thai": "เบนซ์",
     "eng": "Mercedes-Benz",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ปอร์เช่",
     "eng": "Porsche",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "วอลโว่",
     "eng": "Volvo",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "บีเอ็มดับเบิลยู",
     "eng": "BMW",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "ฮุนได",
     "eng": "Hyundai",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "เกีย",
     "eng": "Kia",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "โตโยต้า",
     "eng": "Toyota",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "มาสด้า",
     "eng": "Mazda",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "ซูซูกิ",
     "eng": "Suzuki",
     "tier": 3,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "กำแพง",
@@ -11891,7 +12477,8 @@
     "thai": "ป้ายทะเบียน",
     "eng": "licence plate",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "transport"
   },
   {
     "thai": "ทะเบียน",
@@ -11903,13 +12490,15 @@
     "thai": "ทะเบียนสมรส",
     "eng": "marriage certificate",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "family"
   },
   {
     "thai": "สมรส",
     "eng": "to marry (formal)",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "family"
   },
   {
     "thai": "ทะเบียนบ้าน",
@@ -11927,7 +12516,8 @@
     "thai": "กำแพงเมืองจีน",
     "eng": "the Great Wall of China",
     "tier": 3,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "เท่",
@@ -11945,13 +12535,15 @@
     "thai": "สีเงิน",
     "eng": "silver (colour)",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "colour"
   },
   {
     "thai": "สีทอง",
     "eng": "gold (colour)",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "colour"
   },
   {
     "thai": "ครึ้มๆ",
@@ -11975,7 +12567,8 @@
     "thai": "เก๋ง",
     "eng": "sedan (รถเก๋ง)",
     "tier": 3,
-    "complexity": 1
+    "complexity": 1,
+    "category": "transport"
   },
   {
     "thai": "ชิลดี",
@@ -12041,70 +12634,78 @@
     "thai": "มะขาม",
     "eng": "tamarind",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "มะกอก",
     "eng": "olive",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "มะกรูด",
     "eng": "kaffir lime",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "มะเขือ",
     "eng": "eggplant",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "มันฝรั่ง",
     "eng": "potato",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ฝรั่งเศส",
     "eng": "France; French",
     "tier": 2,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "พริกหวาน",
     "eng": "bell pepper",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ต้นหอม",
     "eng": "spring onion",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "เห็ดหอม",
     "eng": "shiitake mushroom",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ฉะเชิงเทรา",
     "eng": "Chachoengsao",
     "tier": 3,
     "complexity": 3,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "กำแพงเพชร",
     "eng": "Kamphaeng Phet",
     "tier": 3,
     "complexity": 3,
-    "category": "city"
+    "category": "location"
   },
   {
     "thai": "ทั้ง",
@@ -12218,7 +12819,8 @@
     "thai": "ปลายเดือน",
     "eng": "end of the month",
     "tier": 2,
-    "complexity": 3
+    "complexity": 3,
+    "category": "time"
   },
   {
     "thai": "จบ",
@@ -12278,7 +12880,8 @@
     "thai": "เกลือ",
     "eng": "salt",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "แทน",
@@ -12302,13 +12905,15 @@
     "thai": "น้ำผึ้ง",
     "eng": "honey",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "food"
   },
   {
     "thai": "ซาฮารา",
     "eng": "Sahara",
     "tier": 4,
-    "complexity": 3
+    "complexity": 3,
+    "category": "location"
   },
   {
     "thai": "สหภาพ",
@@ -12321,7 +12926,7 @@
     "eng": "United States (short)",
     "tier": 3,
     "complexity": 2,
-    "category": "country"
+    "category": "location"
   },
   {
     "thai": "ทรัพย์สินของรัฐ",
@@ -12375,19 +12980,22 @@
     "thai": "สมัย",
     "eng": "era; period",
     "tier": 2,
-    "complexity": 1
+    "complexity": 1,
+    "category": "time"
   },
   {
     "thai": "สมัยนี้",
     "eng": "these days",
     "tier": 2,
-    "complexity": 2
+    "complexity": 2,
+    "category": "time"
   },
   {
     "thai": "ไฟแดง",
     "eng": "red light",
     "tier": 1,
-    "complexity": 2
+    "complexity": 2,
+    "category": "transport"
   },
   {
     "thai": "เศษ",

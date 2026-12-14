@@ -87,7 +87,7 @@ kbd { font: inherit; font-size: .7em; opacity: .6; border: 1px solid currentColo
 .playback audio { height: 40px; max-width: 100%; }
 
 .home { text-align: center; }
-.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 12px 0; }
+.seg { display: inline-flex; flex-wrap: wrap; border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 12px 0; }
 .seg button { font: inherit; min-height: 44px; padding: 8px 16px; border: 0; background: var(--card); color: var(--fg); cursor: pointer; }
 .seg button.on { background: var(--accent); color: var(--accent-fg); }
 .seg.lang { margin: 0 0 0 auto; flex: none; } .seg.lang button { min-height: 36px; padding: 4px 12px; font-size: .9rem; }

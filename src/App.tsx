@@ -34,10 +34,13 @@ const FILTERS: Filter[] = ['M', 'H', 'L', 'All']
 const SIZES = [5, 10, 20, 50, Infinity] // cards per round; Infinity = whole pool
 const TIERS = ['Core', 'Everyday', 'Broad', 'Niche'] // vocabulary tier 1..4
 const LEVELS = ['Easy', 'Medium', 'Hard'] // vocabulary complexity 1..3
-/** Vocabulary `category` values and their labels; '' = words with no category. A category is its own deck, outside the tier and complexity filters. */
-const CATS: Record<string, string> = { '': 'General', country: 'Countries', city: 'Cities' }
+/** Vocabulary `category` values and their labels; '' = words with no category. Only those are filtered by tier and complexity; a category comes in whole. */
+const CATS: Record<string, string> = {
+  '': 'General', location: 'Locations', date: 'Days & months', time: 'Time', number: 'Numbers', food: 'Food & drink', body: 'Body & health',
+  transport: 'Transport', lang: 'Languages & nationalities', family: 'Family & people', job: 'Jobs', animal: 'Animals', colour: 'Colours',
+}
 /** Multi-select toggle that never leaves the selection empty. */
-const toggle = (xs: number[], x: number) => (xs.includes(x) ? (xs.length > 1 ? xs.filter((y) => y !== x) : xs) : [...xs, x].sort())
+const toggle = <T,>(xs: T[], x: T) => (xs.includes(x) ? (xs.length > 1 ? xs.filter((y) => y !== x) : xs) : [...xs, x].sort())
 const VOCAB_MODES: Mode[] = ['learn', 'vocab', 'vocabrev'] // filtered by tier and complexity
 const LEARN = { mode: 'learn' as const, start: 5, maxWeak: 3 } // 5 words to start; a new one while < 3 are weak
 /** Learn-mode introduction order: by tier, then complexity, shuffled within each bucket once per page load. */
@@ -102,7 +105,7 @@ export default function App() {
   const [size, setSize] = useState(Infinity)
   const [tiers, setTiers] = useState([1])
   const [levels, setLevels] = useState([1, 2, 3])
-  const [cat, setCat] = useState('')
+  const [cats, setCats] = useState([''])
   const [learnRev, setLearnRev] = useState(false)
   const [textbook, setTextbook] = useState(false)
   // saved choice is applied by the inline script in index.html; no choice = follow the system
@@ -135,7 +138,7 @@ export default function App() {
     )
   })
 
-  const vocabFilter = (w: Vocab) => (cat ? w.category === cat : !w.category && tiers.includes(w.tier!) && levels.includes(w.complexity!))
+  const vocabFilter = (w: Vocab) => cats.includes(w.category ?? '') && (!!w.category || (tiers.includes(w.tier!) && levels.includes(w.complexity!)))
   const poolOf = (mode: Mode): Item[] => mode === 'tones' ? filterToneWords(filter) : mode === 'vowels' ? VOWELS : mode === 'split' ? SENTENCES : VOCAB_MODES.includes(mode) ? VOCAB.filter(vocabFilter) : FLASH[mode] ?? filterLetters(filter)
   // progressive pools, in the order new items are introduced
   const drillPool = (mode: 'drill' | 'learn'): (Letter | Vocab)[] =>
@@ -254,8 +257,8 @@ export default function App() {
         <h1>{MODE_INFO[m][0]}</h1>
         <p className="muted">{MODE_INFO[m][1]}</p>
         {usesFilter(m) && <Seg label="Letter class" opts={FILTERS} on={(f) => f === filter} pick={setFilter} name={(f) => FILTER_LABEL[f]} />}
-        {VOCAB_MODES.includes(m) && <Seg label="Category" opts={Object.keys(CATS)} on={(c) => c === cat} pick={setCat} name={(c) => CATS[c]} />}
-        {VOCAB_MODES.includes(m) && !cat && (
+        {VOCAB_MODES.includes(m) && <Seg label="Category" opts={Object.keys(CATS)} on={(c) => cats.includes(c)} pick={(c) => setCats(toggle(cats, c))} name={(c) => CATS[c]} />}
+        {VOCAB_MODES.includes(m) && cats.includes('') && (
           <>
             <Seg label="Tier (most important first)" opts={[1, 2, 3, 4]} on={(t) => tiers.includes(t)} pick={(t) => setTiers(toggle(tiers, t))} name={(t) => TIERS[t - 1]} />
             <Seg label="Complexity" opts={[1, 2, 3]} on={(c) => levels.includes(c)} pick={(c) => setLevels(toggle(levels, c))} name={(c) => LEVELS[c - 1]} />
