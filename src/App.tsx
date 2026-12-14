@@ -88,6 +88,7 @@ type Screen =
       times: number[]
       wrong: string[] // split mode: words not isolated correctly (unique)
       nWrong: number // split mode: every wrong word, counted per sentence
+      chain?: string[] // worst-words rounds: every word trained so far, so the next round takes the next N
       paused?: number
     }
   | {
@@ -99,6 +100,7 @@ type Screen =
       times: number[]
       wrong: string[]
       nWrong: number
+      chain?: string[]
     }
 
 export default function App() {
@@ -148,8 +150,12 @@ export default function App() {
   // progressive pools, in the order new items are introduced
   const drillPool = (mode: 'drill' | 'learn'): (Letter | Vocab)[] =>
     mode === 'drill' ? filterLetters(filter) : LEARN_ORDER.filter(vocabFilter)
-  const start = (mode: Mode, queue: Item[] = drawRound(mode, (mode === 'failed' ? poolOf(mode) : shuffle(poolOf(mode))).slice(0, size))) => // failed words: the worst `size`, not a random draw
+  /** A worst-words round: Failed words, or Most missed within the selected categories, worst first. */
+  const ranked = (mode: Mode): Item[] => (mode === 'failed' ? poolOf(mode) : worst(mode, poolOf(mode), Infinity))
+  // failed words: the worst `size`, not a random draw, and they start a chain
+  const start = (mode: Mode, queue: Item[] = drawRound(mode, (mode === 'failed' ? poolOf(mode) : shuffle(poolOf(mode))).slice(0, size)), chain = mode === 'failed' ? [] : undefined) =>
     setScreen({
+      chain: chain && [...chain, ...queue.map((l) => l.ch)],
       s: 'round',
       mode,
       queue,
@@ -301,7 +307,7 @@ export default function App() {
           <details className="missed">
             <summary className="btn wide">Most missed</summary>
             <Seg label="Words to train" opts={[5, 10, 25, 50]} on={(n) => n === missN} pick={setMissN} />
-            <button className="btn primary wide" onClick={() => start(m, shuffle(bad.slice(0, missN)))}>
+            <button className="btn primary wide" onClick={() => start(m, shuffle(bad.slice(0, missN)), [])}>
               Train {Math.min(missN, bad.length)} worst
             </button>
             <ol className="times">
@@ -378,7 +384,7 @@ export default function App() {
         nWrong: nWrong + words.length,
       }
       if (i + 1 < queue.length) setScreen({ ...screen, ...next, i: i + 1, t0: Date.now() })
-      else setScreen({ s: 'end', mode, queue, ...next })
+      else setScreen({ s: 'end', mode, queue, ...next, chain: screen.chain })
     }
     const key = letter.ch // key resets per-card state
     const props = { letter: letter as Letter, onDone, key }
@@ -404,7 +410,7 @@ export default function App() {
           <button className="btn subtle" onClick={screen.paused ? resume : pause} aria-label={screen.paused ? 'Resume' : 'Pause'}>
             {screen.paused ? '▶' : '⏸'}
           </button>
-          <button className="btn subtle" aria-label="Stop and show stats" onClick={() => (times.length ? setScreen({ s: 'end', mode, queue: queue.slice(0, times.length), right, missed, times, wrong, nWrong }) : setScreen({ s: 'setup', mode }))}>
+          <button className="btn subtle" aria-label="Stop and show stats" onClick={() => (times.length ? setScreen({ s: 'end', mode, queue: queue.slice(0, times.length), right, missed, times, wrong, nWrong, chain: screen.chain }) : setScreen({ s: 'setup', mode }))}>
             ⏹
           </button>
         </header>
@@ -430,7 +436,8 @@ export default function App() {
     )
   }
 
-  const { mode, queue, right, missed, times, wrong, nWrong } = screen // queue = answered cards only
+  const { mode, queue, right, missed, times, wrong, nWrong, chain } = screen // queue = answered cards only
+  const nextWorst = chain ? ranked(mode).filter((l) => !chain.includes(l.ch)).slice(0, mode === 'failed' ? size : missN) : []
   const sec = (ms: number) => (ms / 1000).toFixed(1) + ' s'
   const nWords = mode === 'split' ? (queue as Sentence[]).reduce((n, s) => n + s.split.length, 0) : 0
   const byTime = queue.map((l, i) => [l, times[i]] as const).sort((a, b) => b[1] - a[1])
@@ -485,11 +492,17 @@ export default function App() {
       </details>
       <div className="row">
         {missed.length > 0 && (
-          <button className="btn primary" onClick={() => start(mode, missed)}>
+          <button className="btn primary" onClick={() => start(mode, missed, chain)}>
             Retry missed
           </button>
         )}
-        {mode !== 'learn' && ( // learn only gets here from the most-missed drill; a full round would put every word in play
+        {chain ? (
+          nextWorst.length > 0 ? (
+            <button className="btn primary" onClick={() => start(mode, shuffle(nextWorst), chain)}>
+              Next {nextWorst.length} missed
+            </button>
+          ) : <p className="muted">No more missed words</p>
+        ) : mode !== 'learn' && ( // learn only gets here from the most-missed drill; a full round would put every word in play
           <button className="btn primary" onClick={() => start(mode)}>
             New round
           </button>
