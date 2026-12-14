@@ -1,7 +1,7 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { LETTERS } from './data'
 import { clipFile } from './data'
-import { drillNext, inPlay, isReported, record, reset, resetMode, stat, toggleReport, worst } from './store'
+import { drillNext, failedWords, inPlay, isReported, record, reset, resetMode, stat, toggleReport, wordStat, worst } from './store'
 
 const pool = LETTERS.slice(0, 5)
 
@@ -69,6 +69,18 @@ it('worst lists items missed twice or more, most missed first, until they are kn
   expect(stat('vocab', b.ch)).toEqual([6, 3])
   resetMode('vocab')
   expect(worst('vocab', pool)).toEqual([])
+})
+
+it('failedWords ranks by miss rate over every vocabulary exercise and skips words never missed', () => {
+  reset()
+  const [a, b, c] = pool
+  record('vocab', a.ch, false); record('vocabrev', a.ch, true) // 1 of 2
+  record('learn', b.ch, false) // 1 of 1
+  record('vocab', c.ch, true) // never missed
+  expect(wordStat(a.ch)).toEqual([2, 1])
+  expect(failedWords(pool)).toEqual([b, a])
+  record('failed', b.ch, true); record('failed', b.ch, true) // 1 of 3: training lowers the rate
+  expect(failedWords(pool)).toEqual([a, b])
 })
 
 it('a reported card stays reported through a progress reset, until toggled off', () => {

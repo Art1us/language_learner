@@ -12,7 +12,7 @@ import { LETTERS, TONE_WORDS, VOWELS, filterLetters, filterToneWords, type Filte
 import { useKeys } from './ui'
 import { playClip } from './speech'
 import { lang, setLang } from './lang'
-import { MODES, drawRound, shuffle, drillNext, inPlay, mastered, getBox, record, reset, resetMode, stat, worst, isReported, toggleReport, type Mode } from './store'
+import { MODES, drawRound, shuffle, drillNext, inPlay, mastered, getBox, record, reset, resetMode, stat, worst, wordStat, failedWords, isReported, toggleReport, type Mode } from './store'
 
 const MODE_INFO: Record<Mode, [string, string]> = {
   class: ['Class & sounds', 'Middle, high or low? Then the start and end sounds.'],
@@ -25,11 +25,12 @@ const MODE_INFO: Record<Mode, [string, string]> = {
   vocabrev: ['Vocabulary English → Thai', 'An English word: Remember or Don\'t remember first, then see the Thai.'],
   sent: ['Sentences Thai → English', 'A Thai sentence: recall the meaning, reveal, then Remember or Don\'t remember.'],
   sentrev: ['Sentences English → Thai', 'An English sentence: Remember or Don\'t remember first, then see the Thai.'],
+  failed: ['Failed words', 'The words you miss most, by miss rate over all vocabulary exercises. Pick how many of the worst to train.'],
   learn: ['Learn vocabulary', 'New words come in gradually, most important and easiest first. Words you miss come back often, known ones rarely.'],
   drill: ['Learn step by step', 'Letters come in one at a time. Recall class, sounds and name, reveal, then mark yourself right or wrong.'],
 }
 /** Self-graded flashcard modes and their card lists; '…rev' = English on the front. */
-const FLASH: Partial<Record<Mode, Vocab[]>> = { learn: VOCAB, vocab: VOCAB, vocabrev: VOCAB, sent: PHRASES, sentrev: PHRASES }
+const FLASH: Partial<Record<Mode, Vocab[]>> = { learn: VOCAB, vocab: VOCAB, vocabrev: VOCAB, failed: VOCAB, sent: PHRASES, sentrev: PHRASES }
 const FILTERS: Filter[] = ['M', 'H', 'L', 'All']
 const SIZES = [5, 10, 20, 50, Infinity] // cards per round; Infinity = whole pool
 const TIERS = ['Core', 'Everyday', 'Broad', 'Niche'] // vocabulary tier 1..4
@@ -139,11 +140,11 @@ export default function App() {
   })
 
   const vocabFilter = (w: Vocab) => cats.includes(w.category ?? '') && (!!w.category || (tiers.includes(w.tier!) && levels.includes(w.complexity!)))
-  const poolOf = (mode: Mode): Item[] => mode === 'tones' ? filterToneWords(filter) : mode === 'vowels' ? VOWELS : mode === 'split' ? SENTENCES : VOCAB_MODES.includes(mode) ? VOCAB.filter(vocabFilter) : FLASH[mode] ?? filterLetters(filter)
+  const poolOf = (mode: Mode): Item[] => mode === 'tones' ? filterToneWords(filter) : mode === 'vowels' ? VOWELS : mode === 'split' ? SENTENCES : mode === 'failed' ? failedWords(VOCAB) : VOCAB_MODES.includes(mode) ? VOCAB.filter(vocabFilter) : FLASH[mode] ?? filterLetters(filter)
   // progressive pools, in the order new items are introduced
   const drillPool = (mode: 'drill' | 'learn'): (Letter | Vocab)[] =>
     mode === 'drill' ? filterLetters(filter) : LEARN_ORDER.filter(vocabFilter)
-  const start = (mode: Mode, queue: Item[] = drawRound(mode, shuffle(poolOf(mode)).slice(0, size))) =>
+  const start = (mode: Mode, queue: Item[] = drawRound(mode, (mode === 'failed' ? poolOf(mode) : shuffle(poolOf(mode))).slice(0, size))) => // failed words: the worst `size`, not a random draw
     setScreen({
       s: 'round',
       mode,
@@ -181,7 +182,7 @@ export default function App() {
               <strong>{MODE_INFO[m][0]}</strong>
               <span className="muted">{MODE_INFO[m][1]}</span>
               <span className="mastery">
-                {mastered(m)} / {(m === 'tones' ? TONE_WORDS : m === 'vowels' ? VOWELS : m === 'split' ? SENTENCES : FLASH[m] ?? LETTERS).length} mastered
+                {m === 'failed' ? `${failedWords(VOCAB).length} words` : `${mastered(m)} / ${(m === 'tones' ? TONE_WORDS : m === 'vowels' ? VOWELS : m === 'split' ? SENTENCES : FLASH[m] ?? LETTERS).length} mastered`}
               </span>
             </button>
           ))}
@@ -245,7 +246,7 @@ export default function App() {
     const m = screen.mode
     const progressive = m === 'drill' || m === 'learn'
     const pool: Item[] = progressive ? drillPool(m) : poolOf(m)
-    const bad = worst(m, FLASH[m] ?? []) // flashcard exercises only, whatever the tier filter
+    const bad = m === 'failed' ? [] : worst(m, FLASH[m] ?? []) // flashcard exercises only, whatever the tier filter
     const go = () => (progressive ? setScreen({ s: 'drill', mode: m, letter: drillNext(pool as (Letter | Vocab)[], undefined, m === 'learn' ? LEARN : {}), n: 0 }) : start(m))
     return (
       <main className="home">
@@ -264,19 +265,34 @@ export default function App() {
             <Seg label="Complexity" opts={[1, 2, 3]} on={(c) => levels.includes(c)} pick={(c) => setLevels(toggle(levels, c))} name={(c) => LEVELS[c - 1]} />
           </>
         )}
-        {m === 'learn' && <Seg label="Direction" opts={[false, true]} on={(r) => r === learnRev} pick={setLearnRev} name={(r) => (r ? 'English → Thai' : 'Thai → English')} />}
-        {!progressive && <Seg label="Cards per round" opts={SIZES} on={(n) => n === size} pick={setSize} name={(n) => (n === Infinity ? 'All' : String(n))} />}
+        {(m === 'learn' || m === 'failed') && <Seg label="Direction" opts={[false, true]} on={(r) => r === learnRev} pick={setLearnRev} name={(r) => (r ? 'English → Thai' : 'Thai → English')} />}
+        {!progressive && <Seg label={m === 'failed' ? 'How many of the worst' : 'Cards per round'} opts={SIZES} on={(n) => n === size} pick={setSize} name={(n) => (n === Infinity ? 'All' : String(n))} />}
         {m === 'names' && (
           <label className="toggle">
             <input type="checkbox" checked={reverse} onChange={(e) => setReverse(e.target.checked)} /> Show name, pick the letter
           </label>
         )}
         <p className="muted">
-          {pool.length} cards{progressive && ` · ${inPlay(pool, m).length} in play`} · {pool.filter((x) => getBox(m, x.ch) >= 4).length} mastered
+          {m === 'failed' ? `${pool.length} failed words` : <>{pool.length} cards{progressive && ` · ${inPlay(pool, m).length} in play`} · {pool.filter((x) => getBox(m, x.ch) >= 4).length} mastered</>}
         </p>
         <button className="btn primary wide" disabled={!pool.length} onClick={go}>
           Start
         </button>
+        {m === 'failed' && pool.length > 0 && (
+          <details className="times">
+            <summary>Miss rate</summary>
+            <ol>
+              {pool.slice(0, size).map((w) => {
+                const [n, x] = wordStat(w.ch)
+                return (
+                  <li key={w.ch} title={w.meaning}>
+                    <span className="thai">{w.ch}</span> <span className="muted">{Math.round((100 * x) / n)}% · {x} of {n}</span>
+                  </li>
+                )
+              })}
+            </ol>
+          </details>
+        )}
         {bad.length > 0 && (
           <>
             <button className="btn wide" onClick={() => start(m, bad)}>
@@ -294,7 +310,7 @@ export default function App() {
             </details>
           </>
         )}
-        {inPlay(pool, m).length > 0 && (
+        {m !== 'failed' && inPlay(pool, m).length > 0 && ( // a failed-words reset would clear only its own answers, not the list
           <div className="reset">
             {confirm ? (
               <>
@@ -400,7 +416,7 @@ export default function App() {
             {mode === 'tones' && <ToneMode key={key} word={letter as ToneWord} onDone={onDone} />}
             {mode === 'vowels' && <VowelMode key={key} vowel={letter as Vowel} onDone={onDone} />}
             {mode === 'split' && <SplitMode key={key} sentence={letter as Sentence} onDone={onDone} />}
-            {FLASH[mode] && <VocabMode key={key} word={letter as Vocab} reverse={mode === 'learn' ? learnRev : mode.endsWith('rev')} onDone={onDone} />}
+            {FLASH[mode] && <VocabMode key={key} word={letter as Vocab} reverse={mode === 'learn' || mode === 'failed' ? learnRev : mode.endsWith('rev')} onDone={onDone} />}
           </>
         )}
       </main>

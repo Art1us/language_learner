@@ -2,9 +2,9 @@ import { lang } from './lang'
 
 type Item = { ch: string }
 
-export type Mode = 'class' | 'names' | 'speak' | 'tones' | 'vowels' | 'split' | 'vocab' | 'vocabrev' | 'sent' | 'sentrev' | 'drill' | 'learn'
+export type Mode = 'class' | 'names' | 'speak' | 'tones' | 'vowels' | 'split' | 'vocab' | 'vocabrev' | 'sent' | 'sentrev' | 'drill' | 'learn' | 'failed'
 /** Round-based modes shown as cards on the home screen; 'drill' has its own button. */
-export const MODES: Mode[] = lang === 'km' ? ['split'] : ['class', 'names', 'speak', 'tones', 'vowels', 'split', 'learn', 'vocab', 'vocabrev', 'sent', 'sentrev']
+export const MODES: Mode[] = lang === 'km' ? ['split'] : ['class', 'names', 'speak', 'tones', 'vowels', 'split', 'learn', 'vocab', 'vocabrev', 'failed', 'sent', 'sentrev']
 export const BOXES = 5
 
 type Progress = Record<Mode, Record<string, number>> // letter -> box (1..5)
@@ -17,7 +17,7 @@ const load = (): Progress => {
   } catch { /* fresh */ }
   return empty()
 }
-const empty = (): Progress => ({ class: {}, names: {}, speak: {}, tones: {}, vowels: {}, split: {}, vocab: {}, vocabrev: {}, sent: {}, sentrev: {}, drill: {}, learn: {} })
+const empty = (): Progress => ({ class: {}, names: {}, speak: {}, tones: {}, vowels: {}, split: {}, vocab: {}, vocabrev: {}, sent: {}, sentrev: {}, drill: {}, learn: {}, failed: {} })
 
 let progress = load()
 
@@ -62,6 +62,19 @@ export const worst = <T extends Item>(mode: Mode, pool: T[], n = 20) =>
     .filter((l) => stat(mode, l.ch)[1] >= 2 && getBox(mode, l.ch) < 4)
     .sort((a, b) => stat(mode, b.ch)[1] - stat(mode, a.ch)[1])
     .slice(0, n)
+
+/** A word's answers summed over the vocabulary exercises, so each word has one miss rate: [times answered, times missed]. */
+const WORD_MODES: Mode[] = ['learn', 'vocab', 'vocabrev', 'failed']
+export const wordStat = (ch: string) =>
+  WORD_MODES.reduce<[number, number]>(([n, x], m) => [n + stat(m, ch)[0], x + stat(m, ch)[1]], [0, 0])
+
+/** Words missed at least once, highest miss rate first; on a tie the one missed more often. */
+export const failedWords = <T extends Item>(pool: T[]) =>
+  pool
+    .map((l) => [l, ...wordStat(l.ch)] as const)
+    .filter(([, , x]) => x > 0)
+    .sort(([, an, ax], [, bn, bx]) => bx / bn - ax / an || bx - ax)
+    .map(([l]) => l)
 
 /** Cards reported for a bad translation, by Thai text. Feedback, not progress: a reset leaves them. */
 const RKEY = KEY + '-reported'
