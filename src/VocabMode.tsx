@@ -51,7 +51,8 @@ export function VocabMode({ word: w, reverse, onDone }: { word: Vocab; reverse: 
     <div className="card">
       {bothShown && (
         <button className="btn subtle flag" aria-label={flagged ? 'Reported as a bad translation' : 'Report a bad translation'} aria-pressed={flagged} onClick={() => dlg.current?.showModal()}>
-          ⚑
+          {/* drawn, not the ⚑ character: that one depends on the device having a font for it */}
+          <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true"><path d="M5 2h2v2h12l-3 5 3 5H7v8H5z" /></svg>
         </button>
       )}
       <dialog ref={dlg} className="modal">
