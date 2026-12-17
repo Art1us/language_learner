@@ -6,7 +6,7 @@ import { SpeakMode } from './SpeakMode'
 import { ToneMode } from './ToneMode'
 import { VowelMode } from './VowelMode'
 import { SplitMode } from './SplitMode'
-import { VocabMode, VOCAB, PHRASES, type Vocab } from './VocabMode'
+import { VocabMode, VOCAB, PHRASES, GENERATED, type Vocab } from './VocabMode'
 import { GLOSSARY, SENTENCES, type Sentence } from './split'
 import { VOWELS, filterLetters, filterToneWords, type Filter, type Letter, type ToneWord, type Vowel } from './data'
 import { useKeys } from './ui'
@@ -25,12 +25,15 @@ const MODE_INFO: Record<Mode, [string, string]> = {
   vocabrev: ['Vocabulary English → Thai', 'An English word: Remember or Don\'t remember first, then see the Thai.'],
   sent: ['Sentences Thai → English', 'A Thai sentence: recall the meaning, reveal, then Remember or Don\'t remember.'],
   sentrev: ['Sentences English → Thai', 'An English sentence: Remember or Don\'t remember first, then see the Thai.'],
+  gen: ['Random sentences: reading', 'Sentences made up from vocabulary words. Read, recall the meaning, reveal, then Remember or Don\'t remember.'],
+  genlisten: ['Random sentences: listening', 'The same sentences, heard only. Listen (Space replays), recall the meaning, reveal, then Remember or Don\'t remember.'],
   failed: ['Failed words', 'The words you miss most, by miss rate over all vocabulary exercises. Pick how many of the worst to train.'],
   learn: ['Learn vocabulary', 'New words come in gradually, most important and easiest first. Words you miss come back often, known ones rarely.'],
   drill: ['Learn step by step', 'Letters come in one at a time. Recall class, sounds and name, reveal, then mark yourself right or wrong.'],
 }
 /** Self-graded flashcard modes and their card lists; '…rev' = English on the front. */
-const FLASH: Partial<Record<Mode, Vocab[]>> = { learn: VOCAB, vocab: VOCAB, vocabrev: VOCAB, failed: VOCAB, sent: PHRASES, sentrev: PHRASES }
+const FLASH: Partial<Record<Mode, Vocab[]>> = { learn: VOCAB, vocab: VOCAB, vocabrev: VOCAB, failed: VOCAB, sent: PHRASES, sentrev: PHRASES, gen: GENERATED, genlisten: GENERATED }
+const DIRECTED: Mode[] = ['learn', 'failed', 'gen'] // flashcard modes with a Direction choice
 const FILTERS: Filter[] = ['M', 'H', 'L', 'All']
 const SIZES = [5, 10, 20, 50, Infinity] // cards per round; Infinity = whole pool
 const TIERS = ['Core', 'Everyday', 'Broad', 'Niche'] // vocabulary tier 1..4
@@ -270,7 +273,7 @@ export default function App() {
             <Seg label="Complexity" opts={[1, 2, 3]} on={(c) => levels.includes(c)} pick={(c) => setLevels(toggle(levels, c))} name={(c) => LEVELS[c - 1]} />
           </>
         )}
-        {(m === 'learn' || m === 'failed') && <Seg label="Direction" opts={[false, true]} on={(r) => r === learnRev} pick={setLearnRev} name={(r) => (r ? 'English → Thai' : 'Thai → English')} />}
+        {DIRECTED.includes(m) && <Seg label="Direction" opts={[false, true]} on={(r) => r === learnRev} pick={setLearnRev} name={(r) => (r ? 'English → Thai' : 'Thai → English')} />}
         {!progressive && <Seg label={m === 'failed' ? 'How many of the worst' : 'Cards per round'} opts={SIZES} on={(n) => n === size} pick={setSize} name={(n) => (n === Infinity ? 'All' : String(n))} />}
         {FLASH[m] && (
           <label className="toggle">
@@ -366,7 +369,7 @@ export default function App() {
             {inPlay(pool, mode).length} / {pool.length} in play
           </span>
         </header>
-        {mode === 'drill' ? <DrillMode key={n} letter={letter as Letter} onDone={onDone} /> : <VocabMode key={n} word={letter as Vocab} reverse={learnRev} choice={choice} onDone={onDone} />}
+        {mode === 'drill' ? <DrillMode key={n} letter={letter as Letter} onDone={onDone} /> : <VocabMode key={n} word={letter as Vocab} deck={VOCAB} reverse={learnRev} choice={choice} onDone={onDone} />}
       </main>
     )
   }
@@ -429,7 +432,7 @@ export default function App() {
             {mode === 'tones' && <ToneMode key={key} word={letter as ToneWord} onDone={onDone} />}
             {mode === 'vowels' && <VowelMode key={key} vowel={letter as Vowel} onDone={onDone} />}
             {mode === 'split' && <SplitMode key={key} sentence={letter as Sentence} onDone={onDone} />}
-            {FLASH[mode] && <VocabMode key={key} word={letter as Vocab} reverse={mode === 'learn' || mode === 'failed' ? learnRev : mode.endsWith('rev')} choice={choice} onDone={onDone} />}
+            {FLASH[mode] && <VocabMode key={key} word={letter as Vocab} deck={FLASH[mode]} reverse={DIRECTED.includes(mode) ? learnRev : mode.endsWith('rev')} listen={mode === 'genlisten'} choice={choice} onDone={onDone} />}
           </>
         )}
       </main>

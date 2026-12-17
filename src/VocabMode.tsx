@@ -1,6 +1,7 @@
 import { useEffect, useRef, useState } from 'react'
 import words from './vocabulary.json'
 import phrases from './phrases.json'
+import generated from './gen-sentences.json'
 import { playClip, preloadClip } from './speech'
 import { useKeys } from './ui'
 import { choicesFor, isReported, toggleReport } from './store'
@@ -11,6 +12,8 @@ const toCards = (xs: { thai: string; eng: string; tier?: number; complexity?: nu
   xs.map((w) => ({ ch: w.thai, meaning: w.eng, tier: w.tier, complexity: w.complexity, category: w.category, ex: w.ex }))
 export const VOCAB = toCards(words)
 export const PHRASES = toCards(phrases)
+/** Random sentences, made in advance by `npm run sentences` (templates in gen.ts) so each has an audio clip. */
+export const GENERATED = toCards(generated)
 
 const Buttons = ({ onDone }: { onDone: (ok: boolean) => void }) => (
   <div className="row">
@@ -22,26 +25,28 @@ const Buttons = ({ onDone }: { onDone: (ok: boolean) => void }) => (
 /**
  * Flashcard. Thai → English: reveal the meaning, then Remember / Don't remember.
  * English → Thai: answer Remember / Don't remember first, then the Thai is shown; Enter goes on.
- * `choice`: "Don't know" before the answer is shown falls back to picking from 4 options; counts as a miss either way.
+ * `listen`: Thai → English by ear: the clip plays and the Thai stays hidden until revealed.
+ * `choice`: "Don't know" before the answer is shown falls back to picking from 4 options, wrong ones from `deck`; counts as a miss either way.
  */
-export function VocabMode({ word: w, reverse, choice, onDone }: { word: Vocab; reverse: boolean; choice?: boolean; onDone: (ok: boolean) => void }) {
+export function VocabMode({ word: w, deck, reverse, listen, choice, onDone }: { word: Vocab; deck: Vocab[]; reverse: boolean; listen?: boolean; choice?: boolean; onDone: (ok: boolean) => void }) {
   const [shown, setShown] = useState(false)
   const [answer, setAnswer] = useState<boolean>()
   const [opting, setOpting] = useState(false) // fell back to multiple choice
   const [picked, setPicked] = useState<Vocab>()
-  const [opts] = useState(() => (choice ? choicesFor(w, VOCAB.includes(w) ? VOCAB : PHRASES) : []))
+  const [opts] = useState(() => (choice ? choicesFor(w, deck) : []))
   const play = () => playClip(w.ch, w.ch)
-  const thaiShown = !reverse || answer !== undefined || !!picked
+  const thaiShown = listen ? shown || !!picked : !reverse || answer !== undefined || !!picked
+  const canPlay = listen || thaiShown
   const bothShown = opting ? !!picked : reverse ? thaiShown : shown // the translation can be judged only once both sides are up
   const [flagged, setFlagged] = useState(() => isReported(w.ch))
   const dlg = useRef<HTMLDialogElement>(null)
   const report = () => { toggleReport(w.ch); setFlagged(!flagged); dlg.current?.close() }
-  useEffect(() => { preloadClip(w.ch) }, [w.ch])
+  useEffect(() => { if (listen) playClip(w.ch, w.ch); else preloadClip(w.ch) }, [w.ch, listen])
   const dontKnow = () => (choice ? setOpting(true) : setAnswer(false))
 
   useKeys((k, e) => {
     if (dlg.current?.open) return // the dialog handles its own keys
-    if (k === 'Space') { e.preventDefault(); if (thaiShown) play() }
+    if (k === 'Space') { e.preventDefault(); if (canPlay) play() }
     else if (k === 'R') { if (bothShown) dlg.current?.showModal() }
     else if (opting) {
       if (picked) { if (k === 'Enter') onDone(false) }
@@ -77,7 +82,8 @@ export function VocabMode({ word: w, reverse, choice, onDone }: { word: Vocab; r
         {reverse && <div className="info-name">{w.meaning}</div>}
         {thaiShown && <div className={`thai tone-word ${w.ch.length > 12 ? 'long' : ''}`}>{w.ch}</div>}
         {!reverse && shown && <div className="info-name">{w.meaning}</div>}
-        {thaiShown && <button className="btn icon" aria-label="Play word" onClick={play}>🔊 <kbd>␣</kbd></button>}
+        {listen && !thaiShown && <div className="info-name muted">Listen</div>}
+        {canPlay && <button className="btn icon" aria-label="Play word" onClick={play}>🔊 <kbd>␣</kbd></button>}
       </div>
       {bothShown && w.ex && (
         <p className="example">

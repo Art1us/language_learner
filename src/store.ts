@@ -2,9 +2,9 @@ import { lang } from './lang'
 
 type Item = { ch: string }
 
-export type Mode = 'class' | 'names' | 'speak' | 'tones' | 'vowels' | 'split' | 'vocab' | 'vocabrev' | 'sent' | 'sentrev' | 'drill' | 'learn' | 'failed'
+export type Mode = 'class' | 'names' | 'speak' | 'tones' | 'vowels' | 'split' | 'vocab' | 'vocabrev' | 'sent' | 'sentrev' | 'drill' | 'learn' | 'failed' | 'gen' | 'genlisten'
 /** Round-based modes shown as cards on the home screen; 'drill' has its own button. */
-export const MODES: Mode[] = lang === 'km' ? ['split'] : ['class', 'names', 'speak', 'tones', 'vowels', 'split', 'learn', 'vocab', 'vocabrev', 'failed', 'sent', 'sentrev']
+export const MODES: Mode[] = lang === 'km' ? ['split'] : ['class', 'names', 'speak', 'tones', 'vowels', 'split', 'learn', 'vocab', 'vocabrev', 'failed', 'sent', 'sentrev', 'gen', 'genlisten']
 export const BOXES = 5
 
 type Progress = Record<Mode, Record<string, number>> // letter -> box (1..5)
@@ -17,7 +17,7 @@ const load = (): Progress => {
   } catch { /* fresh */ }
   return empty()
 }
-const empty = (): Progress => ({ class: {}, names: {}, speak: {}, tones: {}, vowels: {}, split: {}, vocab: {}, vocabrev: {}, sent: {}, sentrev: {}, drill: {}, learn: {}, failed: {} })
+const empty = (): Progress => ({ class: {}, names: {}, speak: {}, tones: {}, vowels: {}, split: {}, vocab: {}, vocabrev: {}, sent: {}, sentrev: {}, drill: {}, learn: {}, failed: {}, gen: {}, genlisten: {} })
 
 let progress = load()
 

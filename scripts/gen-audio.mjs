@@ -1,4 +1,4 @@
-// Pre-renders each letter name (keyed by the letter), each example word, each split-mode word/sentence and each vocabulary word/phrase (keyed by itself)
+// Pre-renders each letter name (keyed by the letter), each example word, each split-mode word/sentence and each vocabulary word/phrase/generated sentence (keyed by itself)
 // into public/audio/<codepoints>.mp3. Bundled clips are used because Chrome on macOS drops
 // Thai text passed to speechSynthesis.
 //
@@ -13,7 +13,7 @@ import { EXAMPLES, LETTERS, TONE_WORDS, VOWELS, clipFile } from '../src/data.ts'
 
 const KM = process.env.LANG === 'km'
 const { sentences, glossary } = JSON.parse(readFileSync(KM ? 'src/sentences.km.json' : 'src/sentences.json', 'utf8')) // split mode: every word + every sentence
-const vocab = KM ? [] : ['src/vocabulary.json', 'src/phrases.json'].flatMap((f) => JSON.parse(readFileSync(f, 'utf8')).map((w) => w.thai))
+const vocab = KM ? [] : ['src/vocabulary.json', 'src/phrases.json', 'src/gen-sentences.json'].flatMap((f) => JSON.parse(readFileSync(f, 'utf8')).map((w) => w.thai))
 
 const KEY = process.env.ELEVENLABS_API_KEY
 const EDGE_TTS = process.env.EDGE_TTS ?? edgeTts()
