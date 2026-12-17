@@ -21,19 +21,19 @@ export const SLOTS: Record<string, [string, string][]> = {
   animal: [['แมว', 'cats'], ['หมา', 'dogs'], ['ช้าง', 'elephants'], ['ม้า', 'horses'], ['นก', 'birds'], ['เสือ', 'tigers'], ['วัว', 'cows']],
 }
 
-/** [Thai, English]; {slot} is filled with the same word on both sides. */
+/** [Thai, English]; {slot} is filled with the same word on both sides. "I" is ผม (male) to match the male voice of the clips. */
 export const TEMPLATES: [string, string][] = [
-  ['ฉันอยากกิน{eat}', 'I want to eat {eat}.'],
-  ['ฉันไม่ชอบ{eat}', "I don't like {eat}."],
+  ['ผมอยากกิน{eat}', 'I want to eat {eat}.'],
+  ['ผมไม่ชอบ{eat}', "I don't like {eat}."],
   ['{kin}ชอบดื่ม{drink}', '{kin} likes to drink {drink}.'],
   ['{kin}เป็น{job}', '{kin} is {job}.'],
-  ['ฉันนั่ง{vehicle}ไป{place}', 'I go to {place} by {vehicle}.'],
+  ['ผมนั่ง{vehicle}ไป{place}', 'I go to {place} by {vehicle}.'],
   ['{when}{kin}จะไป{place}', '{when} {kin} will go to {place}.'],
-  ['ฉันปวด{body}', 'My {body} hurts.'],
-  ['ฉันอยากซื้อ{thing}{colour}', 'I want to buy a {colour} {thing}.'],
+  ['ผมปวด{body}', 'My {body} hurts.'],
+  ['ผมอยากซื้อ{thing}{colour}', 'I want to buy a {colour} {thing}.'],
   ['{eat}ที่นี่{adj}มาก', 'The {eat} here is very {adj}.'],
   ['{kin}พูด{lang}ได้', '{kin} can speak {lang}.'],
-  ['ฉันชอบ{animal}', 'I like {animal}.'],
+  ['ผมชอบ{animal}', 'I like {animal}.'],
 ]
 
 const pick = <T,>(xs: T[]) => xs[Math.floor(Math.random() * xs.length)]

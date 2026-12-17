@@ -9,6 +9,7 @@ it('every slot word is in the vocabulary', () => {
 
 it('every template slot exists and appears on both sides', () => {
   for (const [th, en] of TEMPLATES) {
+    expect(th).not.toContain('ฉัน') // the clips use a male voice: ผม
     const slots = (s: string) => [...s.matchAll(/\{(\w+)\}/g)].map((m) => m[1]).sort()
     expect(slots(th)).toEqual(slots(en))
     for (const k of slots(th)) expect(SLOTS[k]).toBeDefined()
